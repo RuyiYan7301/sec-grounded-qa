@@ -27,8 +27,11 @@ It covers Apple, Nvidia, Microsoft, Oracle, Cisco, Broadcom, Intel and AMD, fisc
 | Same 30 seeded test questions asked to Perplexity (web) | Perplexity 13/30 (16/30 counting three scorer artifacts) vs typed engine 26/30; paired 13 : 0 |
 | v0.4: frozen planner on 68 new S&P 100 companies, 160 generated questions | **144/160** (90.0%) final correct, 154/160 execution correct; only the company list in the prompt and schema was extended ([details](docs/v0.4-generalization.md)) |
 | v0.4: Qwen3-1.7B planner (LoRA SFT, then GRPO) vs the 8B planner, 160 questions on 15 held-out companies | **150/160** vs 144/160, not significant (paired 6 : 0, Holm p = 0.063); 3.5 GB GPU memory. GRPO did not change test results ([details](docs/v0.4-step2-results.md)) |
+| FinanceBench (public, answers written by people), all 150 questions | 6 inside this system's scope: 3 correct; out of scope: 128/144 refused, 11 answered wrongly, 6 of them for another company than the one asked about ([details](docs/external-financebench.md)) |
+| v0.5: company guard, questions naming 60 S&P 500 companies the system does not cover (fresh test, run once) | **60/60** refused, 19/20 two-company comparisons refused; without the guard the 8B planner refused 0/80 and answered for another company; 0 false refusals on 519 questions about covered companies ([details](docs/v0.5-company-guard-plan.md)) |
+| v0.5: data layer, 150 sampled values on 77 new companies (reviewed by Claude sub-agents, not people) | 143/147 verifiable values correct (97.3%); 3 of the 4 errors carry a warning. "Not reported" is right only 31/48 times ([details](docs/v0.5-datalayer-results.md)) |
 
-These are automated scores against references built with models (see [Limitations](#limitations)), not human-verified accuracy. What the 15 typed-engine misses are: [docs/failure-analysis.md](docs/failure-analysis.md). Why no public benchmark was run: [docs/external-benchmarks.md](docs/external-benchmarks.md).
+These are automated scores against references built with models (see [Limitations](#limitations)), not human-verified accuracy. What the 15 typed-engine misses are: [docs/failure-analysis.md](docs/failure-analysis.md). Why most public benchmarks do not fit: [docs/external-benchmarks.md](docs/external-benchmarks.md); FinanceBench is the one that partly does ([results](docs/external-financebench.md)).
 
 ![Ask: each figure in the answer links to its XBRL fact and filing; notes on the data; how the answer was checked](docs/screens/ask.png)
 
@@ -45,6 +48,7 @@ These are automated scores against references built with models (see [Limitation
 | **Ambiguous years** | "Apple's revenue in 2024": fiscal or calendar? | Detected before the model runs, for filers whose year is not the calendar year |
 | **Restatements** | AMD's FY2024 SG&A: $2,783M as first reported, $2,735M in the next 10-K | Every distinct value is kept with its filing. The answer uses the latest one and a warning names both |
 | **Untrusted text** | 10-K passages are company-written | Passages are quoted as data, never as instructions. Figures are never taken from text, only from XBRL |
+| **Companies it does not cover** | "Best Buy's inventory in FY2019" | Refused before any model call, by matching the question against every SEC registrant's name and ticker. Without this, a planner restricted to the covered tickers answered for another company |
 
 ## What an answer contains
 
@@ -412,6 +416,12 @@ regression test rescores every saved run and checks that the reported numbers do
 - Scoring is rule-based (regular expressions). It is identical across runs but can be wrong on
   a single answer. Every answer is saved in `results/` for checking.
 - Latency figures come from one desktop with shared load and are not a benchmark.
+- References built by the engine can inherit its bugs: one v0.4 held-out reference (J&J FY2022 R&D) was 0
+  because of a concept error found later by an anomaly sweep ([v0.5 plan](docs/v0.5-datalayer-plan.md)).
+- "Not reported" means "not found under the standard XBRL concepts": filers use a long tail of concepts for
+  standard lines, and about a third of sampled not-reported answers were wrong.
+- The company guard misses renamed companies (Schlumberger, now SLB), brand names (Wabtec) and short names made
+  only of common words (Take-Two Interactive).
 
 ## License
 
