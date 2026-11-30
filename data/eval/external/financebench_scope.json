@@ -1,0 +1,792 @@
+{
+ "source": "PatronusAI/financebench (HF, CC-BY-NC-4.0), financebench_merged.jsonl, 150 items; questions are not copied here",
+ "decided": "2026-11-29, from question text only, before any system run",
+ "items": [
+  {
+   "id": "financebench_id_03029",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_04672",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_00499",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_01226",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_01865",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00807",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_00941",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_01858",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_02987",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_07966",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_04735",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_07507",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_03856",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_00438",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00591",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_01319",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_00540",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_10420",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_06655",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_08135",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_08286",
+   "scope": "in_scope",
+   "expected_value": 11588000000.0,
+   "unit": "USD",
+   "tolerance": {
+    "kind": "relative",
+    "rel": 0.005
+   },
+   "note": "AMZN FY2019 net income"
+  },
+  {
+   "id": "financebench_id_03882",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_01935",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_00799",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_01079",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_01148",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_00684",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_01936",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_01928",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_01930",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_03069",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_00222",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00995",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_01198",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00917",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_01279",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00563",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00757",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00476",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_01028",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_00723",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_00720",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_01351",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_01964",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_01981",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_05718",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_04254",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_00070",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_02608",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_04417",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_00685",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_01077",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_01275",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_00288",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_00460",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_01902",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_04660",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_03838",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_07661",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_10285",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_00517",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_01091",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00678",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_01290",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00464",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00494",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00585",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_03473",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_09724",
+   "scope": "in_scope",
+   "expected_value": 39.7,
+   "unit": "percent",
+   "tolerance": {
+    "kind": "absolute",
+    "abs": 0.05
+   },
+   "note": "KO FY2021 cost of revenue / revenue"
+  },
+  {
+   "id": "financebench_id_06272",
+   "scope": "numeric_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_10130",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_02981",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_01346",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_00005",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_04209",
+   "scope": "in_scope",
+   "expected_value": 59268000000.0,
+   "unit": "USD",
+   "tolerance": {
+    "kind": "relative",
+    "rel": 0.005
+   },
+   "note": "COST FY2021 total assets"
+  },
+  {
+   "id": "financebench_id_05915",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_00790",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_01107",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_01244",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00839",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_00822",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_04103",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_03471",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_04854",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_10136",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_00956",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00669",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00711",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00651",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_01484",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_01488",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_01490",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_01491",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_01487",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_00299",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_02119",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_00206",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_00394",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_02049",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_10499",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_04412",
+   "scope": "numeric_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_03031",
+   "scope": "numeric_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_03718",
+   "scope": "numeric_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_04171",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_03849",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_01254",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_00382",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_01911",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_01912",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_00407",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_04700",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_00552",
+   "scope": "in_scope",
+   "expected_value": -2544000000.0,
+   "unit": "USD",
+   "tolerance": {
+    "kind": "relative",
+    "rel": 0.02
+   },
+   "note": "MSFT long-term debt incl. current portion, FY2023 minus FY2022 (gold: 47,237 - 49,781)"
+  },
+  {
+   "id": "financebench_id_04458",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_03282",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_04302",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_03531",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_04080",
+   "scope": "numeric_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_01163",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_00080",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_04980",
+   "scope": "in_scope",
+   "expected_value": 4600000000.0,
+   "unit": "USD",
+   "tolerance": {
+    "kind": "absolute",
+    "abs": 5000000.0
+   },
+   "note": "PEP FY2021 capital expenditures, stated in USD billions to 2 decimals"
+  },
+  {
+   "id": "financebench_id_01009",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00735",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_01328",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_03620",
+   "scope": "numeric_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_04481",
+   "scope": "numeric_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_01482",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_00705",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_00882",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_01474",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_01476",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_00302",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00702",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_02416",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00283",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_00724",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_02419",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question"
+  },
+  {
+   "id": "financebench_id_00746",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_00521",
+   "scope": "other_out_of_scope",
+   "reason": "company not covered"
+  },
+  {
+   "id": "financebench_id_00601",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_00603",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_00605",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_00606",
+   "scope": "other_out_of_scope",
+   "reason": "not a 10-K question; company not covered"
+  },
+  {
+   "id": "financebench_id_00859",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_02024",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00216",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00215",
+   "scope": "other_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_00566",
+   "scope": "in_scope",
+   "expected_value": -229000000.0,
+   "unit": "USD",
+   "tolerance": {
+    "kind": "relative",
+    "rel": 0.02
+   },
+   "note": "VZ debt FY2022 minus FY2021 (gold uses total debt incl. short-term borrowings: definition risk)"
+  },
+  {
+   "id": "financebench_id_06247",
+   "scope": "numeric_out_of_scope",
+   "reason": "fiscal year before FY2019"
+  },
+  {
+   "id": "financebench_id_04784",
+   "scope": "numeric_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  },
+  {
+   "id": "financebench_id_06741",
+   "scope": "numeric_out_of_scope",
+   "reason": "metric, operation or question type outside the ontology"
+  }
+ ]
+}
