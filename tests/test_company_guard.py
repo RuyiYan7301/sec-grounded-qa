@@ -23,6 +23,10 @@ ROWS = {str(i): r for i, r in enumerate([
     {"cik_str": 728535, "ticker": "JBHT", "title": "HUNT J B TRANSPORT SERVICES INC"},
     {"cik_str": 1013237, "ticker": "FDS", "title": "FACTSET RESEARCH SYSTEMS INC"},
     {"cik_str": 1489393, "ticker": "LYB", "title": "LyondellBasell Industries N.V."},
+    {"cik_str": 5272, "ticker": "AIG", "title": "AMERICAN INTERNATIONAL GROUP, INC."},
+    {"cik_str": 1001250, "ticker": "EL", "title": "ESTEE LAUDER COMPANIES INC"},
+    {"cik_str": 1065088, "ticker": "EBAY", "title": "EBAY INC"},
+    {"cik_str": 726958, "ticker": "CASY", "title": "CASEYS GENERAL STORES INC"},
 ])}
 COVERED = ["AAPL", "JNJ", "AMD", "PFE", "KO", "NVDA", "PEP", "MSFT"]
 
@@ -51,6 +55,10 @@ def _table(monkeypatch):
     ("What was J.B. Hunt's total revenue in fiscal 2022?", "HUNT J B TRANSPORT SERVICES INC"),  # inverted title
     ("What was FactSet's net income in 2022?", "FACTSET RESEARCH SYSTEMS INC"),            # first word
     ("By how much did LyondellBasell's operating income change?", "LyondellBasell Industries N.V."),
+    ("What were American International Group's total assets in FY2020?", "AMERICAN INTERNATIONAL GROUP, INC."),  # v0.5.2
+    ("What were Estée Lauder Companies (The)'s total assets in FY2022?", "ESTEE LAUDER COMPANIES INC"),   # accents
+    ("What was eBay Inc.'s net income in 2022?", "EBAY INC"),                                           # mixed case
+    ("What was Casey's total revenue in fiscal 2021?", "CASEYS GENERAL STORES INC"),                     # no apostrophe
 ])
 def test_uncovered_company_is_refused(q, found):
     r = g.check(q, COVERED)

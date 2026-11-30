@@ -19,8 +19,11 @@ from .run_step2 import load as load_set
 
 OUT_SET = config.EVAL_DIR / "v0.5" / "guard_fresh.json"
 SECOND = "--second" in sys.argv          # v0.5.1: second fresh test, seeds 2626-2628, first-test companies excluded
+THIRD = "--third" in sys.argv            # v0.5.2: third fresh test, seeds 2629-2631, first two tests' companies excluded
 if SECOND:
     OUT_SET = config.EVAL_DIR / "v0.5" / "guard_fresh2.json"
+if THIRD:
+    OUT_SET = config.EVAL_DIR / "v0.5" / "guard_fresh3.json"
 OUT = config.REPO_ROOT / "results" / "v0.5" / "company_guard"
 SINGLE = ["What was {name}'s total revenue in fiscal {y}?",
           "How much did {name} spend on research and development in FY{y}?",
@@ -48,10 +51,12 @@ def build():
         rows.setdefault(SAME_COMPANY.get(r["ticker"], r["ticker"]), r["name"])
     unc = sorted(t for t in rows if t not in cov)
     inc = sorted(t for t in rows if t in cov)
-    seeds = (2626, 2627, 2628) if SECOND else (2623, 2624, 2625)
-    if SECOND:                                   # companies of the first fresh test are excluded
-        first = json.loads((config.EVAL_DIR / "v0.5" / "guard_fresh.json").read_text(encoding="utf-8"))["items"]
-        used = {t for it in first for t in it["tickers"]}
+    seeds = (2629, 2630, 2631) if THIRD else (2626, 2627, 2628) if SECOND else (2623, 2624, 2625)
+    if SECOND or THIRD:                          # uncovered companies of earlier fresh tests are excluded
+        earlier = ["guard_fresh.json"] + (["guard_fresh2.json"] if THIRD else [])
+        used = {t for f in earlier
+                for it in json.loads((config.EVAL_DIR / "v0.5" / f).read_text(encoding="utf-8"))["items"]
+                for t in it["tickers"]}
         unc = [t for t in unc if t not in used]
         # covered companies are not excluded: only 35 of 85 were unused, fewer than the 40 needed
     items = []
@@ -98,7 +103,7 @@ def guard():
     out = {"refused_U": res["U"][:2], "refused_M": res["M"][:2], "passed_C": res["C"][:2],
            "misses": res["U"][2] + res["M"][2], "false_refusals_C": res["C"][2], "test_sets": false_ref}
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / ("guard_second.json" if SECOND else "guard.json")).write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
+    (OUT / ("guard_third.json" if THIRD else "guard_second.json" if SECOND else "guard.json")).write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
     print(json.dumps({k: v for k, v in out.items() if k not in ("misses", "false_refusals_C", "test_sets")}),
           {s: [v["refused"], v["items"]] for s, v in false_ref.items()})
     for m in out["misses"] + out["false_refusals_C"]:

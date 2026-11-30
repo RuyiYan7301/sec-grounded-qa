@@ -10,14 +10,17 @@ say, Best Buy can be answered for BMY.
 import functools
 import json
 import re
+import unicodedata
 
 from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
 
 from .. import config, edgar, universe
 
-SUFFIXES = {"inc", "incorporated", "corp", "corporation", "co", "company", "companies", "ltd", "limited", "plc",
-            "llc", "lp", "holdings", "holding", "group", "the", "sa", "nv", "ag", "se", "de", "new", "cl", "class",
-            "a", "b", "trust", "international", "intl", "enterprises", "technologies", "industries"}
+LEGAL = {"inc", "incorporated", "corp", "corporation", "co", "company", "ltd", "limited", "plc", "llc", "lp", "the",
+         "sa", "nv", "ag", "se", "de", "new", "cl", "class", "a", "b"}            # always removed at the end
+DESCRIPTIVE = {"companies", "holdings", "holding", "group", "trust", "international", "intl", "enterprises",
+               "technologies", "industries"}     # v0.5.2: removed only while two or more words remain
+SUFFIXES = LEGAL | DESCRIPTIVE
 # all-caps tokens that look like tickers but are financial or common abbreviations
 ABBREVIATIONS = {"FY", "FYE", "US", "USA", "USD", "EPS", "CEO", "CFO", "COO", "GAAP", "EBIT", "EBITDA", "COGS", "CAGR",
                  "ROE", "ROA", "ROI", "ROIC", "FCF", "PPE", "PPNE", "SGA", "TTM", "YOY", "QOQ", "IPO", "ETF", "AI", "SEC",
@@ -55,7 +58,9 @@ COMMON_FORMS = {  # covered companies: frequent forms the SEC titles and the pro
 
 
 def norm(text):
-    t = text.lower().replace("&", " & ").replace("’", "'")
+    t = unicodedata.normalize("NFKD", text)                      # v0.5.2: "Estée" -> "estee", not "est e"
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    t = t.lower().replace("&", " & ").replace("’", "'")
     t = re.sub(r"\s*/[a-z]{2,3}/?(?=\s|$)", " ", t)          # SEC state markers: "CORNING INC /NY", "/DE/"
     t = re.sub(r"'s\b", "", t)
     t = re.sub(r"[^a-z0-9& ]+", " ", t)
@@ -67,7 +72,7 @@ def norm(text):
         else:
             toks.append(w)
         run = single
-    while toks and toks[-1] in SUFFIXES:
+    while toks and (toks[-1] in LEGAL or (toks[-1] in DESCRIPTIVE and len(toks) >= 3)):
         toks.pop()
     while toks and toks[0] == "the":
         toks.pop(0)
@@ -114,8 +119,11 @@ def index():
                     continue                              # "m &" (from "M&A") is not a name
                 if not all(x in common for x in head):
                     prefixes.setdefault(" ".join(f[:k]), set()).add(cik)
-            if len(f) > 1 and len(f[0]) >= 4 and f[0].isalpha() and f[0] not in common:
-                firsts.setdefault(f[0], set()).add(cik)
+            if len(f) > 1:
+                heads = [f[0]] + ([f[0][:-1]] if f[0].endswith("s") and len(f[0]) >= 5 else [])   # "caseys" -> "casey"
+                for h in heads:
+                    if len(h) >= 4 and h.isalpha() and h not in common:
+                        firsts.setdefault(h, set()).add(cik)
     for table in (prefixes, firsts):
         for n, ciks in table.items():
             if n not in names and not ciks & covered.keys():
@@ -146,7 +154,7 @@ def mentions(question):
             words = n.split()
             if len(words) == 1:
                 raw = toks[i][2]
-                if (i == 0 or not raw[:1].isupper() or words[0] in STOP or words[0] in ENGLISH_STOP_WORDS
+                if (i == 0 or not any(c.isupper() for c in raw) or words[0] in STOP or words[0] in ENGLISH_STOP_WORDS
                         or len(words[0]) < 3 or re.sub(r"(['’]S)?\.?$", "", raw.upper()) in ABBREVIATIONS):
                     if not (words[0] in {norm(x) for xs in COMMON_FORMS.values() for x in xs}
                             and names[n][0] in covered):
