@@ -1,0 +1,1681 @@
+{
+ "counts": {
+  "jump": 162,
+  "zero": 2,
+  "part_gt_total": 3
+ },
+ "flags": [
+  {
+   "kind": "jump",
+   "ticker": "AMD",
+   "metric": "eps_basic",
+   "fy": 2020,
+   "value": 2.1,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "0.31 -> 2.1 (x6.77)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "AMD",
+   "metric": "eps_diluted",
+   "fy": 2020,
+   "value": 2.06,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "0.3 -> 2.06 (x6.87)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "AMD",
+   "metric": "total_assets",
+   "fy": 2022,
+   "value": 67580000000,
+   "concept": "Assets",
+   "warnings": [],
+   "detail": "12,419,000,000 -> 67,580,000,000 (x5.44)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "AMD",
+   "metric": "stockholders_equity",
+   "fy": 2022,
+   "value": 54750000000,
+   "concept": "StockholdersEquity",
+   "warnings": [],
+   "detail": "7,497,000,000 -> 54,750,000,000 (x7.30)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "AMD",
+   "metric": "goodwill",
+   "fy": 2022,
+   "value": 24177000000,
+   "concept": "Goodwill",
+   "warnings": [],
+   "detail": "289,000,000 -> 24,177,000,000 (x83.66)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "AMD",
+   "metric": "long_term_debt",
+   "fy": 2021,
+   "value": 1000000,
+   "concept": "LongTermDebt",
+   "warnings": [],
+   "detail": "330,000,000 -> 1,000,000 (x0.00)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "AMZN",
+   "metric": "eps_basic",
+   "fy": 2020,
+   "value": 2.13,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "23.46 -> 2.13 (x0.09)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "AMZN",
+   "metric": "eps_diluted",
+   "fy": 2020,
+   "value": 2.09,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "23.01 -> 2.09 (x0.09)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "AMZN",
+   "metric": "weighted_shares_basic",
+   "fy": 2020,
+   "value": 10005000000,
+   "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+   "warnings": [],
+   "detail": "494,000,000 -> 10,005,000,000 (x20.25)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "AMZN",
+   "metric": "weighted_shares_diluted",
+   "fy": 2020,
+   "value": 10198000000,
+   "concept": "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "warnings": [],
+   "detail": "504,000,000 -> 10,198,000,000 (x20.23)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "ANET",
+   "metric": "income_tax_expense",
+   "fy": 2020,
+   "value": 104306000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "2,403,000 -> 104,306,000 (x43.41)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "AVGO",
+   "metric": "income_tax_expense",
+   "fy": 2022,
+   "value": 939000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "29,000,000 -> 939,000,000 (x32.38)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "AVGO",
+   "metric": "eps_basic",
+   "fy": 2022,
+   "value": 2.74,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "15.7 -> 2.74 (x0.17)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "AVGO",
+   "metric": "eps_diluted",
+   "fy": 2022,
+   "value": 2.65,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "15 -> 2.65 (x0.18)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "AVGO",
+   "metric": "weighted_shares_basic",
+   "fy": 2022,
+   "value": 4089000000,
+   "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+   "warnings": [],
+   "detail": "410,000,000 -> 4,089,000,000 (x9.97)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "AVGO",
+   "metric": "weighted_shares_diluted",
+   "fy": 2022,
+   "value": 4232000000,
+   "concept": "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "warnings": [],
+   "detail": "429,000,000 -> 4,232,000,000 (x9.86)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BA",
+   "metric": "operating_income",
+   "fy": 2020,
+   "value": -12767000000,
+   "concept": "OperatingIncomeLoss",
+   "warnings": [],
+   "detail": "-1,975,000,000 -> -12,767,000,000 (x6.46)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BA",
+   "metric": "operating_income",
+   "fy": 2024,
+   "value": -10707000000,
+   "concept": "OperatingIncomeLoss",
+   "warnings": [],
+   "detail": "-773,000,000 -> -10,707,000,000 (x13.85)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BA",
+   "metric": "income_tax_expense",
+   "fy": 2023,
+   "value": 237000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "31,000,000 -> 237,000,000 (x7.65)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BA",
+   "metric": "eps_basic",
+   "fy": 2020,
+   "value": -20.88,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "-1.12 -> -20.88 (x18.64)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BA",
+   "metric": "eps_basic",
+   "fy": 2024,
+   "value": -18.36,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "-3.67 -> -18.36 (x5.00)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BA",
+   "metric": "eps_diluted",
+   "fy": 2020,
+   "value": -20.88,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "-1.12 -> -20.88 (x18.64)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BA",
+   "metric": "eps_diluted",
+   "fy": 2024,
+   "value": -18.36,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "-3.67 -> -18.36 (x5.00)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BA",
+   "metric": "operating_cash_flow",
+   "fy": 2020,
+   "value": -18410000000,
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "warnings": [],
+   "detail": "-2,446,000,000 -> -18,410,000,000 (x7.53)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BA",
+   "metric": "operating_cash_flow",
+   "fy": 2021,
+   "value": -3416000000,
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "warnings": [],
+   "detail": "-18,410,000,000 -> -3,416,000,000 (x0.19)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BKNG",
+   "metric": "eps_basic",
+   "fy": 2020,
+   "value": 1.45,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "112.93 -> 1.45 (x0.01)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BKNG",
+   "metric": "eps_basic",
+   "fy": 2021,
+   "value": 28.39,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "1.45 -> 28.39 (x19.58)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BKNG",
+   "metric": "eps_diluted",
+   "fy": 2020,
+   "value": 1.44,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "111.82 -> 1.44 (x0.01)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BKNG",
+   "metric": "eps_diluted",
+   "fy": 2021,
+   "value": 28.17,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "1.44 -> 28.17 (x19.56)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BKNG",
+   "metric": "operating_cash_flow",
+   "fy": 2020,
+   "value": 85000000,
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "warnings": [],
+   "detail": "4,865,000,000 -> 85,000,000 (x0.02)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "BKNG",
+   "metric": "operating_cash_flow",
+   "fy": 2021,
+   "value": 2820000000,
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "warnings": [],
+   "detail": "85,000,000 -> 2,820,000,000 (x33.18)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "COP",
+   "metric": "weighted_shares_basic",
+   "fy": 2020,
+   "value": 1078030000,
+   "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+   "warnings": [],
+   "detail": "1,117,260 -> 1,078,030,000 (x964.89)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "COP",
+   "metric": "weighted_shares_diluted",
+   "fy": 2020,
+   "value": 1078030000,
+   "concept": "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "warnings": [],
+   "detail": "1,123,536 -> 1,078,030,000 (x959.50)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "COST",
+   "metric": "goodwill",
+   "fy": 2020,
+   "value": 988000000,
+   "concept": "Goodwill",
+   "warnings": [],
+   "detail": "53,000,000 -> 988,000,000 (x18.64)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "CRM",
+   "metric": "income_tax_expense",
+   "fy": 2023,
+   "value": 452000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "88,000,000 -> 452,000,000 (x5.14)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "CRM",
+   "metric": "eps_basic",
+   "fy": 2020,
+   "value": 0.15,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "1.48 -> 0.15 (x0.10)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "CRM",
+   "metric": "eps_basic",
+   "fy": 2021,
+   "value": 4.48,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "0.15 -> 4.48 (x29.87)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "CRM",
+   "metric": "eps_basic",
+   "fy": 2023,
+   "value": 0.21,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "1.51 -> 0.21 (x0.14)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "CRM",
+   "metric": "eps_basic",
+   "fy": 2024,
+   "value": 4.25,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "0.21 -> 4.25 (x20.24)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "CRM",
+   "metric": "eps_diluted",
+   "fy": 2020,
+   "value": 0.15,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "1.43 -> 0.15 (x0.10)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "CRM",
+   "metric": "eps_diluted",
+   "fy": 2021,
+   "value": 4.38,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "0.15 -> 4.38 (x29.20)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "CRM",
+   "metric": "eps_diluted",
+   "fy": 2023,
+   "value": 0.21,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "1.48 -> 0.21 (x0.14)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "CRM",
+   "metric": "eps_diluted",
+   "fy": 2024,
+   "value": 4.2,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "0.21 -> 4.2 (x20.00)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "DELL",
+   "metric": "income_tax_expense",
+   "fy": 2022,
+   "value": 981000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "101,000,000 -> 981,000,000 (x9.71)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "DIS",
+   "metric": "income_tax_expense",
+   "fy": 2021,
+   "value": 25000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "699,000,000 -> 25,000,000 (x0.04)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "DIS",
+   "metric": "income_tax_expense",
+   "fy": 2022,
+   "value": 1732000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "25,000,000 -> 1,732,000,000 (x69.28)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "EMR",
+   "metric": "eps_basic",
+   "fy": 2024,
+   "value": 3.44,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "23 -> 3.44 (x0.15)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "EMR",
+   "metric": "eps_diluted",
+   "fy": 2024,
+   "value": 3.43,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "22.88 -> 3.43 (x0.15)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "EMR",
+   "metric": "operating_cash_flow",
+   "fy": 2024,
+   "value": 3332000000,
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "warnings": [],
+   "detail": "637,000,000 -> 3,332,000,000 (x5.23)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GE",
+   "metric": "income_tax_expense",
+   "fy": 2023,
+   "value": 994000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "169,000,000 -> 994,000,000 (x5.88)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GE",
+   "metric": "eps_basic",
+   "fy": 2023,
+   "value": 8.44,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "0.05 -> 8.44 (x168.80)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GE",
+   "metric": "eps_diluted",
+   "fy": 2023,
+   "value": 8.36,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "0.05 -> 8.36 (x167.20)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GEV",
+   "metric": "eps_basic",
+   "fy": 2023,
+   "value": -1.6,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "-10 -> -1.6 (x0.16)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GEV",
+   "metric": "eps_diluted",
+   "fy": 2023,
+   "value": -1.6,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "-10 -> -1.6 (x0.16)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GILD",
+   "metric": "operating_income",
+   "fy": 2025,
+   "value": 10022000000,
+   "concept": "OperatingIncomeLoss",
+   "warnings": [],
+   "detail": "1,662,000,000 -> 10,022,000,000 (x6.03)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GILD",
+   "metric": "income_tax_expense",
+   "fy": 2024,
+   "value": 211000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "1,247,000,000 -> 211,000,000 (x0.17)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GILD",
+   "metric": "income_tax_expense",
+   "fy": 2025,
+   "value": 1286000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "211,000,000 -> 1,286,000,000 (x6.09)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GILD",
+   "metric": "eps_basic",
+   "fy": 2020,
+   "value": 0.1,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "4.24 -> 0.1 (x0.02)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GILD",
+   "metric": "eps_basic",
+   "fy": 2021,
+   "value": 4.96,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "0.1 -> 4.96 (x49.60)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GILD",
+   "metric": "eps_basic",
+   "fy": 2024,
+   "value": 0.38,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "4.54 -> 0.38 (x0.08)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GILD",
+   "metric": "eps_basic",
+   "fy": 2025,
+   "value": 6.84,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "0.38 -> 6.84 (x18.00)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GILD",
+   "metric": "eps_diluted",
+   "fy": 2020,
+   "value": 0.1,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "4.22 -> 0.1 (x0.02)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GILD",
+   "metric": "eps_diluted",
+   "fy": 2021,
+   "value": 4.93,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "0.1 -> 4.93 (x49.30)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GILD",
+   "metric": "eps_diluted",
+   "fy": 2024,
+   "value": 0.38,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "4.5 -> 0.38 (x0.08)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GILD",
+   "metric": "eps_diluted",
+   "fy": 2025,
+   "value": 6.78,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "0.38 -> 6.78 (x17.84)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GM",
+   "metric": "income_tax_expense",
+   "fy": 2025,
+   "value": 338000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "2,556,000,000 -> 338,000,000 (x0.13)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GOOGL",
+   "metric": "eps_basic",
+   "fy": 2020,
+   "value": 2.96,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "49.59 -> 2.96 (x0.06)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "GOOGL",
+   "metric": "eps_diluted",
+   "fy": 2020,
+   "value": 2.93,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "49.16 -> 2.93 (x0.06)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "HD",
+   "metric": "stockholders_equity",
+   "fy": 2024,
+   "value": 6640000000,
+   "concept": "StockholdersEquity",
+   "warnings": [],
+   "detail": "1,044,000,000 -> 6,640,000,000 (x6.36)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "INTC",
+   "metric": "operating_income",
+   "fy": 2022,
+   "value": 2334000000,
+   "concept": "OperatingIncomeLoss",
+   "warnings": [],
+   "detail": "19,456,000,000 -> 2,334,000,000 (x0.12)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "INTC",
+   "metric": "operating_income",
+   "fy": 2023,
+   "value": 93000000,
+   "concept": "OperatingIncomeLoss",
+   "warnings": [],
+   "detail": "2,334,000,000 -> 93,000,000 (x0.04)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "INTC",
+   "metric": "operating_income",
+   "fy": 2025,
+   "value": -2214000000,
+   "concept": "OperatingIncomeLoss",
+   "warnings": [],
+   "detail": "-11,678,000,000 -> -2,214,000,000 (x0.19)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "INTC",
+   "metric": "income_tax_expense",
+   "fy": 2025,
+   "value": 1531000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "8,023,000,000 -> 1,531,000,000 (x0.19)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "INTC",
+   "metric": "eps_basic",
+   "fy": 2025,
+   "value": -0.06,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "-4.38 -> -0.06 (x0.01)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "INTC",
+   "metric": "eps_diluted",
+   "fy": 2025,
+   "value": -0.06,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "-4.38 -> -0.06 (x0.01)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "INTU",
+   "metric": "long_term_debt",
+   "fy": 2020,
+   "value": 2048000000,
+   "concept": "LongTermDebt",
+   "warnings": [],
+   "detail": "386,000,000 -> 2,048,000,000 (x5.31)"
+  },
+  {
+   "kind": "zero",
+   "ticker": "JNJ",
+   "metric": "research_and_development",
+   "fy": 2021,
+   "value": 0,
+   "concept": "ResearchAndDevelopmentExpense",
+   "warnings": [],
+   "detail": "0 while other years are nonzero"
+  },
+  {
+   "kind": "zero",
+   "ticker": "JNJ",
+   "metric": "research_and_development",
+   "fy": 2022,
+   "value": 0,
+   "concept": "ResearchAndDevelopmentExpense",
+   "warnings": [],
+   "detail": "0 while other years are nonzero"
+  },
+  {
+   "kind": "jump",
+   "ticker": "JNJ",
+   "metric": "research_and_development",
+   "fy": 2025,
+   "value": 109000000,
+   "concept": "ResearchAndDevelopmentExpense",
+   "warnings": [],
+   "detail": "1,841,000,000 -> 109,000,000 (x0.06)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "LOW",
+   "metric": "cash_and_equivalents",
+   "fy": 2020,
+   "value": 4690000000,
+   "concept": "CashAndCashEquivalentsAtCarryingValue",
+   "warnings": [],
+   "detail": "716,000,000 -> 4,690,000,000 (x6.55)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "LOW",
+   "metric": "goodwill",
+   "fy": 2025,
+   "value": 3945000000,
+   "concept": "Goodwill",
+   "warnings": [],
+   "detail": "311,000,000 -> 3,945,000,000 (x12.68)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "LRCX",
+   "metric": "eps_basic",
+   "fy": 2023,
+   "value": 3.33,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "32.92 -> 3.33 (x0.10)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "LRCX",
+   "metric": "eps_diluted",
+   "fy": 2023,
+   "value": 3.32,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "32.75 -> 3.32 (x0.10)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "LRCX",
+   "metric": "weighted_shares_basic",
+   "fy": 2023,
+   "value": 1354715000,
+   "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+   "warnings": [],
+   "detail": "139,899,000 -> 1,354,715,000 (x9.68)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "LRCX",
+   "metric": "weighted_shares_diluted",
+   "fy": 2023,
+   "value": 1358336000,
+   "concept": "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "warnings": [],
+   "detail": "140,628,000 -> 1,358,336,000 (x9.66)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "MCD",
+   "metric": "weighted_shares_basic",
+   "fy": 2021,
+   "value": 746.3,
+   "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+   "warnings": [],
+   "detail": "744,600,000 -> 746.3 (x0.00)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "MCD",
+   "metric": "weighted_shares_diluted",
+   "fy": 2021,
+   "value": 751.8,
+   "concept": "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "warnings": [],
+   "detail": "750,100,000 -> 751.8 (x0.00)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "MDLZ",
+   "metric": "income_tax_expense",
+   "fy": 2020,
+   "value": 1224000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "2,000,000 -> 1,224,000,000 (x612.00)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "MMM",
+   "metric": "income_tax_expense",
+   "fy": 2022,
+   "value": 188000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "1,285,000,000 -> 188,000,000 (x0.15)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "MRK",
+   "metric": "eps_basic",
+   "fy": 2023,
+   "value": 0.14,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "5.73 -> 0.14 (x0.02)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "MRK",
+   "metric": "eps_basic",
+   "fy": 2024,
+   "value": 6.76,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "0.14 -> 6.76 (x48.29)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "MRK",
+   "metric": "eps_diluted",
+   "fy": 2023,
+   "value": 0.14,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "5.71 -> 0.14 (x0.02)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "MRK",
+   "metric": "eps_diluted",
+   "fy": 2024,
+   "value": 6.74,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "0.14 -> 6.74 (x48.14)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "MU",
+   "metric": "operating_income",
+   "fy": 2025,
+   "value": 9770000000,
+   "concept": "OperatingIncomeLoss",
+   "warnings": [],
+   "detail": "1,304,000,000 -> 9,770,000,000 (x7.49)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "MU",
+   "metric": "income_tax_expense",
+   "fy": 2023,
+   "value": 177000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "888,000,000 -> 177,000,000 (x0.20)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "MU",
+   "metric": "eps_basic",
+   "fy": 2025,
+   "value": 7.65,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "0.7 -> 7.65 (x10.93)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "MU",
+   "metric": "eps_diluted",
+   "fy": 2025,
+   "value": 7.59,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "0.7 -> 7.59 (x10.84)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "MU",
+   "metric": "operating_cash_flow",
+   "fy": 2023,
+   "value": 1559000000,
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "warnings": [],
+   "detail": "15,181,000,000 -> 1,559,000,000 (x0.10)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "MU",
+   "metric": "operating_cash_flow",
+   "fy": 2024,
+   "value": 8507000000,
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "warnings": [],
+   "detail": "1,559,000,000 -> 8,507,000,000 (x5.46)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NEE",
+   "metric": "income_tax_expense",
+   "fy": 2020,
+   "value": 44000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "448,000,000 -> 44,000,000 (x0.10)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NEE",
+   "metric": "income_tax_expense",
+   "fy": 2021,
+   "value": 348000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "44,000,000 -> 348,000,000 (x7.91)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NFLX",
+   "metric": "eps_basic",
+   "fy": 2023,
+   "value": 1.22,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "10.1 -> 1.22 (x0.12)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NFLX",
+   "metric": "eps_diluted",
+   "fy": 2023,
+   "value": 1.2,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "9.95 -> 1.2 (x0.12)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NFLX",
+   "metric": "weighted_shares_basic",
+   "fy": 2023,
+   "value": 4415712000,
+   "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+   "warnings": [],
+   "detail": "444,698,000 -> 4,415,712,000 (x9.93)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NFLX",
+   "metric": "weighted_shares_diluted",
+   "fy": 2023,
+   "value": 4494966000,
+   "concept": "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "warnings": [],
+   "detail": "451,290,000 -> 4,494,966,000 (x9.96)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NFLX",
+   "metric": "operating_cash_flow",
+   "fy": 2021,
+   "value": 392610000,
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "warnings": [],
+   "detail": "2,427,077,000 -> 392,610,000 (x0.16)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NFLX",
+   "metric": "operating_cash_flow",
+   "fy": 2022,
+   "value": 2026257000,
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "warnings": [],
+   "detail": "392,610,000 -> 2,026,257,000 (x5.16)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NOW",
+   "metric": "eps_basic",
+   "fy": 2020,
+   "value": 0.61,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "3.36 -> 0.61 (x0.18)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NOW",
+   "metric": "eps_diluted",
+   "fy": 2020,
+   "value": 0.59,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "3.18 -> 0.59 (x0.19)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NOW",
+   "metric": "weighted_shares_basic",
+   "fy": 2023,
+   "value": 1020685000,
+   "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+   "warnings": [],
+   "detail": "201,430,000 -> 1,020,685,000 (x5.07)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NOW",
+   "metric": "weighted_shares_diluted",
+   "fy": 2023,
+   "value": 1027953000,
+   "concept": "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "warnings": [],
+   "detail": "203,535,000 -> 1,027,953,000 (x5.05)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NVDA",
+   "metric": "operating_income",
+   "fy": 2024,
+   "value": 32972000000,
+   "concept": "OperatingIncomeLoss",
+   "warnings": [],
+   "detail": "4,224,000,000 -> 32,972,000,000 (x7.81)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NVDA",
+   "metric": "eps_basic",
+   "fy": 2020,
+   "value": 1.15,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "6.81 -> 1.15 (x0.17)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NVDA",
+   "metric": "eps_basic",
+   "fy": 2023,
+   "value": 0.18,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "3.91 -> 0.18 (x0.05)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NVDA",
+   "metric": "eps_basic",
+   "fy": 2024,
+   "value": 1.21,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "0.18 -> 1.21 (x6.72)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NVDA",
+   "metric": "eps_diluted",
+   "fy": 2020,
+   "value": 1.13,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "6.63 -> 1.13 (x0.17)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NVDA",
+   "metric": "eps_diluted",
+   "fy": 2023,
+   "value": 0.17,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "3.85 -> 0.17 (x0.04)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NVDA",
+   "metric": "eps_diluted",
+   "fy": 2024,
+   "value": 1.19,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "0.17 -> 1.19 (x7.00)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NVDA",
+   "metric": "weighted_shares_basic",
+   "fy": 2023,
+   "value": 24870000000,
+   "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+   "warnings": [],
+   "detail": "2,496,000,000 -> 24,870,000,000 (x9.96)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NVDA",
+   "metric": "weighted_shares_diluted",
+   "fy": 2023,
+   "value": 25070000000,
+   "concept": "WeightedAverageNumberOfDilutedSharesOutstanding",
+   "warnings": [],
+   "detail": "2,535,000,000 -> 25,070,000,000 (x9.89)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NVDA",
+   "metric": "cash_and_equivalents",
+   "fy": 2020,
+   "value": 10896000000,
+   "concept": "CashAndCashEquivalentsAtCarryingValue",
+   "warnings": [],
+   "detail": "782,000,000 -> 10,896,000,000 (x13.93)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NVDA",
+   "metric": "cash_and_equivalents",
+   "fy": 2021,
+   "value": 847000000,
+   "concept": "CashAndCashEquivalentsAtCarryingValue",
+   "warnings": [],
+   "detail": "10,896,000,000 -> 847,000,000 (x0.08)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "NVDA",
+   "metric": "goodwill",
+   "fy": 2021,
+   "value": 4193000000,
+   "concept": "Goodwill",
+   "warnings": [],
+   "detail": "618,000,000 -> 4,193,000,000 (x6.78)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "ORCL",
+   "metric": "stockholders_equity",
+   "fy": 2024,
+   "value": 8704000000,
+   "concept": "StockholdersEquity",
+   "warnings": [],
+   "detail": "1,073,000,000 -> 8,704,000,000 (x8.11)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "PANW",
+   "metric": "eps_basic",
+   "fy": 2024,
+   "value": 4.04,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "0.73 -> 4.04 (x5.53)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "PANW",
+   "metric": "eps_diluted",
+   "fy": 2024,
+   "value": 3.64,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "0.64 -> 3.64 (x5.69)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "PANW",
+   "metric": "stockholders_equity",
+   "fy": 2023,
+   "value": 1748000000,
+   "concept": "StockholdersEquity",
+   "warnings": [],
+   "detail": "210,000,000 -> 1,748,000,000 (x8.32)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "PFE",
+   "metric": "income_tax_expense",
+   "fy": 2021,
+   "value": 1852000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "370,000,000 -> 1,852,000,000 (x5.01)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "PFE",
+   "metric": "income_tax_expense",
+   "fy": 2024,
+   "value": -28000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "-1,115,000,000 -> -28,000,000 (x0.03)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "PFE",
+   "metric": "income_tax_expense",
+   "fy": 2025,
+   "value": -266000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "-28,000,000 -> -266,000,000 (x9.50)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "PFE",
+   "metric": "eps_basic",
+   "fy": 2023,
+   "value": 0.38,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "5.59 -> 0.38 (x0.07)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "PFE",
+   "metric": "eps_diluted",
+   "fy": 2023,
+   "value": 0.37,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "5.47 -> 0.37 (x0.07)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "PFE",
+   "metric": "cash_and_equivalents",
+   "fy": 2023,
+   "value": 2853000000,
+   "concept": "CashAndCashEquivalentsAtCarryingValue",
+   "warnings": [],
+   "detail": "416,000,000 -> 2,853,000,000 (x6.86)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "PFE",
+   "metric": "long_term_debt",
+   "fy": 2020,
+   "value": 4000000000,
+   "concept": "LongTermDebt",
+   "warnings": [],
+   "detail": "37,417,000,000 -> 4,000,000,000 (x0.11)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "PFE",
+   "metric": "long_term_debt",
+   "fy": 2021,
+   "value": 37831000000,
+   "concept": "LongTermDebtNoncurrent+LongTermDebtCurrent",
+   "warnings": [
+    "derived_sum"
+   ],
+   "detail": "4,000,000,000 -> 37,831,000,000 (x9.46)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "PLTR",
+   "metric": "goodwill",
+   "fy": 2022,
+   "value": 37938000,
+   "concept": "Goodwill",
+   "warnings": [],
+   "detail": "1,869,000 -> 37,938,000 (x20.30)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "PLTR",
+   "metric": "share_based_compensation",
+   "fy": 2020,
+   "value": 1270702000,
+   "concept": "ShareBasedCompensation",
+   "warnings": [],
+   "detail": "241,970,000 -> 1,270,702,000 (x5.25)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "QCOM",
+   "metric": "income_tax_expense",
+   "fy": 2020,
+   "value": 521000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "3,095,000,000 -> 521,000,000 (x0.17)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "QCOM",
+   "metric": "income_tax_expense",
+   "fy": 2023,
+   "value": 104000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "2,012,000,000 -> 104,000,000 (x0.05)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "QCOM",
+   "metric": "income_tax_expense",
+   "fy": 2025,
+   "value": 7122000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "226,000,000 -> 7,122,000,000 (x31.51)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "T",
+   "metric": "cash_and_equivalents",
+   "fy": 2022,
+   "value": 3701000000,
+   "concept": "CashAndCashEquivalentsAtCarryingValue",
+   "warnings": [],
+   "detail": "19,223,000,000 -> 3,701,000,000 (x0.19)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "T",
+   "metric": "cash_and_equivalents",
+   "fy": 2025,
+   "value": 18234000000,
+   "concept": "CashAndCashEquivalentsAtCarryingValue",
+   "warnings": [],
+   "detail": "3,298,000,000 -> 18,234,000,000 (x5.53)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "TMUS",
+   "metric": "cash_and_equivalents",
+   "fy": 2020,
+   "value": 10385000000,
+   "concept": "CashAndCashEquivalentsAtCarryingValue",
+   "warnings": [],
+   "detail": "1,528,000,000 -> 10,385,000,000 (x6.80)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "TMUS",
+   "metric": "goodwill",
+   "fy": 2020,
+   "value": 11117000000,
+   "concept": "Goodwill",
+   "warnings": [],
+   "detail": "1,930,000,000 -> 11,117,000,000 (x5.76)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "TSLA",
+   "metric": "eps_basic",
+   "fy": 2021,
+   "value": 1.87,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "0.25 -> 1.87 (x7.48)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "TSLA",
+   "metric": "eps_diluted",
+   "fy": 2021,
+   "value": 1.63,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "0.21 -> 1.63 (x7.76)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UBER",
+   "metric": "eps_basic",
+   "fy": 2021,
+   "value": -0.26,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "-3.86 -> -0.26 (x0.07)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UBER",
+   "metric": "eps_basic",
+   "fy": 2022,
+   "value": -4.64,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "-0.26 -> -4.64 (x17.85)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UBER",
+   "metric": "eps_basic",
+   "fy": 2024,
+   "value": 4.71,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "0.93 -> 4.71 (x5.06)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UBER",
+   "metric": "eps_diluted",
+   "fy": 2021,
+   "value": -0.29,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "-3.86 -> -0.29 (x0.08)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UBER",
+   "metric": "eps_diluted",
+   "fy": 2022,
+   "value": -4.65,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "-0.29 -> -4.65 (x16.03)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UBER",
+   "metric": "eps_diluted",
+   "fy": 2024,
+   "value": 4.56,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "0.87 -> 4.56 (x5.24)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UBER",
+   "metric": "goodwill",
+   "fy": 2020,
+   "value": 6109000000,
+   "concept": "Goodwill",
+   "warnings": [],
+   "detail": "167,000,000 -> 6,109,000,000 (x36.58)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UBER",
+   "metric": "operating_cash_flow",
+   "fy": 2021,
+   "value": -445000000,
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "warnings": [],
+   "detail": "-2,745,000,000 -> -445,000,000 (x0.16)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UBER",
+   "metric": "operating_cash_flow",
+   "fy": 2023,
+   "value": 3585000000,
+   "concept": "NetCashProvidedByUsedInOperatingActivities",
+   "warnings": [],
+   "detail": "642,000,000 -> 3,585,000,000 (x5.58)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UBER",
+   "metric": "share_based_compensation",
+   "fy": 2020,
+   "value": 827000000,
+   "concept": "ShareBasedCompensation",
+   "warnings": [],
+   "detail": "4,596,000,000 -> 827,000,000 (x0.18)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UPS",
+   "metric": "income_tax_expense",
+   "fy": 2021,
+   "value": 3705000000,
+   "concept": "IncomeTaxExpenseBenefit",
+   "warnings": [],
+   "detail": "501,000,000 -> 3,705,000,000 (x7.40)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UPS",
+   "metric": "eps_basic",
+   "fy": 2021,
+   "value": 14.75,
+   "concept": "EarningsPerShareBasic",
+   "warnings": [],
+   "detail": "1.55 -> 14.75 (x9.52)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UPS",
+   "metric": "eps_diluted",
+   "fy": 2021,
+   "value": 14.68,
+   "concept": "EarningsPerShareDiluted",
+   "warnings": [],
+   "detail": "1.54 -> 14.68 (x9.53)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UPS",
+   "metric": "stockholders_equity",
+   "fy": 2021,
+   "value": 14253000000,
+   "concept": "StockholdersEquity",
+   "warnings": [],
+   "detail": "657,000,000 -> 14,253,000,000 (x21.69)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UPS",
+   "metric": "share_based_compensation",
+   "fy": 2023,
+   "value": 220000000,
+   "concept": "ShareBasedCompensation",
+   "warnings": [],
+   "detail": "1,568,000,000 -> 220,000,000 (x0.14)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "UPS",
+   "metric": "share_based_compensation",
+   "fy": 2024,
+   "value": 24000000,
+   "concept": "ShareBasedCompensation",
+   "warnings": [],
+   "detail": "220,000,000 -> 24,000,000 (x0.11)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "VZ",
+   "metric": "cash_and_equivalents",
+   "fy": 2020,
+   "value": 22171000000,
+   "concept": "CashAndCashEquivalentsAtCarryingValue",
+   "warnings": [],
+   "detail": "2,594,000,000 -> 22,171,000,000 (x8.55)"
+  },
+  {
+   "kind": "jump",
+   "ticker": "VZ",
+   "metric": "cash_and_equivalents",
+   "fy": 2021,
+   "value": 2921000000,
+   "concept": "CashAndCashEquivalentsAtCarryingValue",
+   "warnings": [],
+   "detail": "22,171,000,000 -> 2,921,000,000 (x0.13)"
+  },
+  {
+   "kind": "part_gt_total",
+   "ticker": "BA",
+   "metric": "cost_of_revenue",
+   "fy": 2020,
+   "value": 63843000000,
+   "concept": "CostOfRevenue",
+   "warnings": [],
+   "detail": "cost_of_revenue 63,843,000,000 > revenue 58,158,000,000"
+  },
+  {
+   "kind": "part_gt_total",
+   "ticker": "BA",
+   "metric": "cost_of_revenue",
+   "fy": 2024,
+   "value": 68508000000,
+   "concept": "CostOfRevenue",
+   "warnings": [],
+   "detail": "cost_of_revenue 68,508,000,000 > revenue 66,517,000,000"
+  },
+  {
+   "kind": "part_gt_total",
+   "ticker": "MU",
+   "metric": "cost_of_revenue",
+   "fy": 2023,
+   "value": 16956000000,
+   "concept": "CostOfGoodsAndServicesSold",
+   "warnings": [],
+   "detail": "cost_of_revenue 16,956,000,000 > revenue 15,540,000,000"
+  }
+ ]
+}
