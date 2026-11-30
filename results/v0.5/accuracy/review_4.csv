@@ -1,0 +1,51 @@
+id,outcome,filing_value,line_label,note
+A150,correct,"1,351.1 (millions)",Diluted weighted average shares outstanding,FY2020 column of income statement.
+A143,correct,"2,625.2 (millions)",Average shares outstanding - Basic,FY2022 column (year ended 2023-01-01).
+A036,correct,996 (millions),Goodwill balance at August 29 2021 (Total),Goodwill note table total at FY2021 end.
+N043,absent,,,"FedEx income statement lists operating expenses by nature (salaries, purchased transportation, fuel...); no cost of revenue/cost of sales line."
+A076,correct,"3,398 (millions)",Net cash provided by operating activities,2023 column of cash flow statement.
+A088,correct,"9,300 (millions)",Operating profit,2025 income statement.
+N004,present,"111,097 (millions)",Total Operating Expenses,Consolidated statement of income prints Total Operating Expenses for 2023.
+A004,correct,"16,448 (millions)",Capital expenditures,2024 column of cash flow statement.
+N031,absent,,,Only 'Total costs and expenses' (includes cost of revenue) is printed; no total operating expenses line.
+N042,absent,,,Only General and administrative expenses printed; no SG&A line in filing.
+A119,correct,"16,227 (millions)",Total Equity for Controlling Interests,Parent equity excl. NCI; total incl. NCI is 16255. Chose parent per NCI convention.
+A057,correct,"479,668 (thousands)",Inventories,2020 column of balance sheet.
+A027,correct,5.24,EPS Basic,2024 column.
+A146,correct,"1,290 (millions)",Weighted average shares outstanding Diluted,2023 column.
+A141,correct,"2,407.3 (millions)",Average shares outstanding - Basic,2024 column.
+A077,correct,"6,912 (millions)",Net cash provided by (used for) operating activities,2019 column.
+A145,correct,"2,507 (millions)",Average common shares outstanding assuming dilution,2025 column.
+A106,correct,"2,570 (millions)","Selling, general and administrative",FY2022 column.
+A014,correct,"7,616 (millions)",Cash and cash equivalents,Balance sheet at Dec 31 2024.
+N048,absent,,,Income statement shows 'Total Costs and Expenses' only; production and operating expenses is a component.
+N027,present,787 (millions),Materials and supplies,"Balance-sheet inventory-type asset at lower of cost or NRV; not labelled inventory, ambiguous, chose less favourable."
+A101,correct,"13,804 (millions)",Net sales,FY2022 column.
+A083,correct,"18,273 (millions)",Total operating expenses,FY ended Jan 31 2020 column.
+N045,cannot_verify,,,Text file omits financial statements (incorporated by reference); cannot confirm absence of operating income line.
+N032,absent,,,No gross profit line in CVS income statement; only 'gross profit rate' wording in risk factors.
+A047,correct,573.8 (millions),Income taxes,2021 column.
+A072,correct,(81.9) (millions),Net loss,FY2019 column.
+A099,correct,"200,966 (millions)",Revenue,2025 income statement.
+A098,correct,"17,202 (millions)",Net sales,FY2020 column.
+N050,absent,,,Only 'Total costs and expenses' including cost of revenues; segment 'Operating expenses' lines are not consolidated.
+A050,correct,(802) (millions),INCOME TAX EXPENSE (BENEFIT),2025 income tax benefit.
+A073,correct,"9,204 (millions)",Net cash provided by (used in) operating activities,2023 column.
+A029,correct,2.24,Earnings per share Diluted,2021 column.
+A043,correct,"13,771 (millions)",Gross profit,2022 column.
+A128,correct,"50,436 (millions)",Total Assets,2022 column of segment table (consolidated total).
+A131,correct,"11,020 (millions)",Total liabilities,FY2020 balance sheet column.
+A064,correct,"13,044 (millions)",Total long-term debt,2024 total including current portion.
+A052,correct,782 (millions),Income tax provision,2025.
+A081,wrong_concept,"117,680 (millions)",Total costs and expenses,2021 figure is total costs and expenses including cost of sales (CostsAndExpenses).
+A105,correct,"2,074 (millions)","Selling, general and administrative",FY2020 column.
+A114,correct,297 (millions),Stock-based compensation,FY2020 cash flow column.
+A082,correct,"18,092 (millions)",Total operating expenses,2025.
+A069,correct,"14,519 (millions)",Net Income Attributable to Merck & Co. Inc.,2022 column.
+N002,absent,,,No consolidated operating income line; 'Operating profit (cost)' only for corporate items; segment profit not consolidated.
+A003,correct,"(11,034) (millions)","Purchases of property and equipment, including capitalized interest",2020 column.
+A044,correct,"3,686,269 (thousands)",Gross profit,2025.
+A091,correct,"2,107 (millions)",Research and development expenses,2024 column.
+A028,correct,5.71,Net income available to common stockholders Basic and Diluted,2024.
+A130,cannot_verify,,,Text file omits financial statements (incorporated by reference); total assets not printed.
+A002,correct,363 (millions),Capital expenditures,FY2023 column.

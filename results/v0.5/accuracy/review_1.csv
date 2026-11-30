@@ -1,0 +1,51 @@
+id,outcome,filing_value,line_label,note
+A104,correct,"3,189 (millions)","Selling, general and administrative",Income statement 2021 column of FY2023 10-K.
+N021,present,"145,517 (millions)",Total operating expenses,Consolidated income statement prints Total operating expenses for 2021 (includes operations and support costs).
+A134,correct,"1,412,381 (thousands)",Total liabilities,Balance sheet at 2025-12-31.
+N037,present,"3,551.5 (millions)",Cash and cash equivalents,Balance sheet at Oct 1 2023 prints cash and cash equivalents.
+A115,correct,"545 (millions)",Share-based compensation expense,Cash flow statement FY2023 column.
+A005,correct,"24,306 (millions)","Additions to property, plant, and equipment",Cash flow investing line for 2024.
+A110,correct,"22,785 (millions)",Stock-based compensation expense,Cash flow statement; 2024 is middle column (2023/2024/2025 order).
+N017,absent,,,Balance sheet shows total current liabilities and Total Liabilities and Equity only; no consolidated total liabilities line.
+A019,correct,"14,991 (millions)",Cost of sales,Income statement 2025.
+A096,correct,"4,540 (millions)",Research and development,Income statement 2024 column.
+N041,present,"78,151 (millions)",Inventories,Consolidated balance sheet at Dec 31 2022 prints Inventories.
+A102,correct,"54,318 (millions)",Net revenues,Consolidated statements of earnings 2023 column.
+N040,absent,,,No consolidated gross profit line; only gross margin percentage and partner gross-profit sharing text.
+A012,correct,"73,387 (millions)",Cash and cash equivalents,Balance sheet at Dec 31 2023.
+N003,absent,,,Income statement has marketing/sales and other/personnel etc.; no cost of revenue or cost of sales line.
+A124,correct,"177,489 (millions)",Total assets (Total Consolidated column),Segment note 2023 Total Consolidated column; FY2025 balance sheet covers only 2025/2024.
+A095,correct,"162 (millions)",Research and development expense,Note 19 Additional Information 2022 column.
+A048,correct,"1,254,026 (thousands)",Provision for income taxes,Income statement 2024.
+A147,correct,"1,777 (millions)",Weighted-average diluted shares outstanding,Income statement 2021 column.
+N014,absent,,,Gross profit lines appear only in summarized data of equity-method investees; no consolidated gross profit line.
+A032,correct,10.15,Diluted earnings per share,Selected data table: 2019 diluted EPS 10.15 net income attributable to Deere.
+A067,correct,"(4,979) (millions)",Net earnings (loss) attributable to the Company,Income statement 2019 column.
+A078,correct,"11,599 (millions)",Net Cash Provided by Operating Activities,Cash flow 2023 column (order 2025/2024/2023).
+A035,correct,"1,228 (millions)",Goodwill,Balance sheet at Sept 1 2022.
+N007,absent,,,No gross profit or gross margin line in Chevron income statement.
+A120,correct,"36,513 (millions)",Total common shareholders' equity,Excludes noncontrolling interests; TOTAL EQUITY incl. NCI is 44929.
+A108,correct,"2,229.4 (millions)","Selling, general & administrative expenses",Income statement 2019 column.
+A016,correct,"36,175 (millions)",Cost of revenue,Income statement 2025.
+A018,correct,"59,092 (millions)",Total operating costs and expenses,"Labelled operating costs and expenses but sits directly above Gross profit, i.e. cost of sales in substance."
+A030,correct,5.58,Diluted earnings (loss) per share,2024 column of income statement.
+N026,absent,,,Balance sheet shows Total Liabilities and Shareowners' Equity only; no total liabilities line.
+N013,absent,,,No cash-flow SBC line; only component RSU/PSU expense disclosures in Note 12.
+N018,present,"14,610 (millions)","Total capital expenditures, independent power and other investments and nuclear fuel purchases","Printed total, but includes investments and nuclear fuel; chose less favourable outcome given uncertainty."
+A025,correct,10.34,Basic EPS,Income statement 2021 column.
+A126,correct,"91,839 (millions)",Total assets,Balance sheet at Dec 31 2024.
+A125,correct,"112,476 (millions)",Total assets,Balance sheet at Dec 31 2025.
+A133,correct,"74,883 (millions)",Total liabilities,Balance sheet at Jan 29 2023.
+A127,correct,"36,958 (millions)",Total assets,Balance sheet at July 31 2025.
+A068,correct,"7,177 (millions)",Net income,Income statement fiscal 2024.
+N030,absent,,,No cost of revenue/cost of sales line; income statement uses purchases and production/other expense lines.
+N046,present,"61,410 (millions)",Long-term debt (carrying value),Fair value note carrying value includes current portion (58638+2772); balance sheet noncurrent is 58638.
+N005,present,"9,991 (millions)",Cash and cash equivalents,Balance sheet at Dec 31 2024.
+N011,present,"4,509 (millions)",Inventory,Duke Energy consolidated balance sheet at Dec 31 2024.
+N044,absent,,,Railroad income statement lists operating expense categories; no cost of revenue line.
+A149,correct,"1,827 (millions)",Diluted weighted average shares,Fiscal 2022 column.
+A042,correct,"20,140 (millions)",Gross margin,Income statement fiscal 2021 (Jan 29 2021).
+N034,absent,,,"Costs, expenses, and other subtotal (unlabelled) includes cost of sales; no total operating expenses line."
+A144,correct,"919 (millions)",Diluted weighted average shares,Fiscal 2021 column.
+A100,correct,"6,784 (millions)",Total net revenue,Fiscal 2019 column.
+A084,correct,"4,595.7 (millions)",Total operating expenses,Fiscal 2023 column.

@@ -1,0 +1,480 @@
+{
+ "reviewer": "Claude sub-agents (model review, not human), one per packet, no access to engine output",
+ "missing_ids": [],
+ "answer": {
+  "n": 150,
+  "outcomes": {
+   "correct": 143,
+   "wrong_concept": 3,
+   "cannot_verify": 3,
+   "scope": 1
+  },
+  "verifiable": 147,
+  "correct": 143,
+  "rate": 0.973,
+  "wilson95": [
+   0.932,
+   0.989
+  ],
+  "worst_case_rate": 0.953,
+  "by_metric": {
+   "capital_expenditures": [
+    7,
+    7
+   ],
+   "cash_and_equivalents": [
+    6,
+    7
+   ],
+   "cost_of_revenue": [
+    6,
+    6
+   ],
+   "eps_basic": [
+    7,
+    7
+   ],
+   "eps_diluted": [
+    7,
+    7
+   ],
+   "goodwill": [
+    6,
+    6
+   ],
+   "gross_profit": [
+    5,
+    5
+   ],
+   "income_tax_expense": [
+    7,
+    7
+   ],
+   "inventory": [
+    6,
+    6
+   ],
+   "long_term_debt": [
+    5,
+    6
+   ],
+   "net_income": [
+    6,
+    7
+   ],
+   "operating_cash_flow": [
+    7,
+    7
+   ],
+   "operating_expenses": [
+    4,
+    5
+   ],
+   "operating_income": [
+    6,
+    6
+   ],
+   "research_and_development": [
+    6,
+    6
+   ],
+   "revenue": [
+    7,
+    7
+   ],
+   "selling_general_administrative": [
+    6,
+    6
+   ],
+   "share_based_compensation": [
+    7,
+    7
+   ],
+   "stockholders_equity": [
+    7,
+    7
+   ],
+   "total_assets": [
+    5,
+    5
+   ],
+   "total_liabilities": [
+    6,
+    6
+   ],
+   "weighted_shares_basic": [
+    7,
+    7
+   ],
+   "weighted_shares_diluted": [
+    7,
+    7
+   ]
+  },
+  "by_sector": {
+   "Communication Services": [
+    11,
+    12
+   ],
+   "Consumer Discretionary": [
+    14,
+    15
+   ],
+   "Consumer Staples": [
+    14,
+    14
+   ],
+   "Energy": [
+    2,
+    2
+   ],
+   "Health Care": [
+    29,
+    30
+   ],
+   "Industrials": [
+    23,
+    24
+   ],
+   "Information Technology": [
+    35,
+    35
+   ],
+   "Materials": [
+    5,
+    5
+   ],
+   "Real Estate": [
+    2,
+    2
+   ],
+   "Utilities": [
+    8,
+    8
+   ]
+  }
+ },
+ "not_reported": {
+  "n": 50,
+  "outcomes": {
+   "present": 17,
+   "absent": 31,
+   "cannot_verify": 2
+  },
+  "absent_rate": 0.646,
+  "wilson95": [
+   0.504,
+   0.766
+  ]
+ },
+ "errors": [
+  {
+   "id": "A070",
+   "outcome": "wrong_concept",
+   "filing_value": "6,960 (millions)",
+   "line_label": "Net income",
+   "note": "6,960 includes NCI; Net income attributable to Thermo Fisher Scientific Inc. for 2022 is 6,950.",
+   "reviewer_file": "review_2.csv",
+   "engine_ticker": "TMO",
+   "engine_metric": "net_income",
+   "engine_fy": 2022,
+   "engine_concept": "ProfitLoss",
+   "engine_use": "fallback_with_warning",
+   "engine_value": 6960000000,
+   "engine_status": "fallback_with_warning",
+   "engine_warnings": [
+    "scope"
+   ]
+  },
+  {
+   "id": "A040",
+   "outcome": "cannot_verify",
+   "filing_value": "",
+   "line_label": "Goodwill (segment balances in note)",
+   "note": "Filing prints only segment balances $953, $26, $15 for 2024; 994 is a sum not printed.",
+   "reviewer_file": "review_2.csv",
+   "engine_ticker": "COST",
+   "engine_metric": "goodwill",
+   "engine_fy": 2024,
+   "engine_concept": "Goodwill",
+   "engine_use": "primary",
+   "engine_value": 994000000,
+   "engine_status": "resolved",
+   "engine_warnings": []
+  },
+  {
+   "id": "A129",
+   "outcome": "cannot_verify",
+   "filing_value": "",
+   "line_label": "",
+   "note": "Text has no balance sheet (financials incorporated by reference); no total assets figure found.",
+   "reviewer_file": "review_3.csv",
+   "engine_ticker": "IBM",
+   "engine_metric": "total_assets",
+   "engine_fy": 2024,
+   "engine_concept": "Assets",
+   "engine_use": "primary",
+   "engine_value": 137175000000,
+   "engine_status": "resolved",
+   "engine_warnings": []
+  },
+  {
+   "id": "A013",
+   "outcome": "scope",
+   "filing_value": "9,702 (millions)",
+   "line_label": "Cash and cash equivalents from continuing operations",
+   "note": "Excludes 2,428 cash of discontinued operations; consolidated 2019 cash would be 12,130 (not printed).",
+   "reviewer_file": "review_3.csv",
+   "engine_ticker": "T",
+   "engine_metric": "cash_and_equivalents",
+   "engine_fy": 2019,
+   "engine_concept": "CashAndCashEquivalentsAtCarryingValue",
+   "engine_use": "primary",
+   "engine_value": 9702000000,
+   "engine_status": "resolved",
+   "engine_warnings": [
+    "concept_basis_changed"
+   ]
+  },
+  {
+   "id": "A060",
+   "outcome": "wrong_concept",
+   "filing_value": "8,762 (millions)",
+   "line_label": "Total debt (carrying)",
+   "note": "8,826 is total debt principal (face); carrying long-term debt incl. current is 8,762.",
+   "reviewer_file": "review_3.csv",
+   "engine_ticker": "GD",
+   "engine_metric": "long_term_debt",
+   "engine_fy": 2024,
+   "engine_concept": "LongTermDebt",
+   "engine_use": "primary",
+   "engine_value": 8826000000,
+   "engine_status": "resolved",
+   "engine_warnings": []
+  },
+  {
+   "id": "A081",
+   "outcome": "wrong_concept",
+   "filing_value": "117,680 (millions)",
+   "line_label": "Total costs and expenses",
+   "note": "2021 figure is total costs and expenses including cost of sales (CostsAndExpenses).",
+   "reviewer_file": "review_4.csv",
+   "engine_ticker": "GM",
+   "engine_metric": "operating_expenses",
+   "engine_fy": 2021,
+   "engine_concept": "OperatingExpenses",
+   "engine_use": "primary",
+   "engine_value": 117680000000,
+   "engine_status": "resolved",
+   "engine_warnings": [
+    "opex_is_total_costs"
+   ]
+  },
+  {
+   "id": "A130",
+   "outcome": "cannot_verify",
+   "filing_value": "",
+   "line_label": "",
+   "note": "Text file omits financial statements (incorporated by reference); total assets not printed.",
+   "reviewer_file": "review_4.csv",
+   "engine_ticker": "IBM",
+   "engine_metric": "total_assets",
+   "engine_fy": 2023,
+   "engine_concept": "Assets",
+   "engine_use": "primary",
+   "engine_value": 135241000000,
+   "engine_status": "resolved",
+   "engine_warnings": []
+  }
+ ],
+ "present_but_not_reported": [
+  {
+   "id": "N021",
+   "outcome": "present",
+   "filing_value": "145,517 (millions)",
+   "line_label": "Total operating expenses",
+   "note": "Consolidated income statement prints Total operating expenses for 2021 (includes operations and support costs).",
+   "reviewer_file": "review_1.csv",
+   "engine_ticker": "T",
+   "engine_metric": "operating_expenses",
+   "engine_fy": 2021
+  },
+  {
+   "id": "N037",
+   "outcome": "present",
+   "filing_value": "3,551.5 (millions)",
+   "line_label": "Cash and cash equivalents",
+   "note": "Balance sheet at Oct 1 2023 prints cash and cash equivalents.",
+   "reviewer_file": "review_1.csv",
+   "engine_ticker": "SBUX",
+   "engine_metric": "cash_and_equivalents",
+   "engine_fy": 2023
+  },
+  {
+   "id": "N041",
+   "outcome": "present",
+   "filing_value": "78,151 (millions)",
+   "line_label": "Inventories",
+   "note": "Consolidated balance sheet at Dec 31 2022 prints Inventories.",
+   "reviewer_file": "review_1.csv",
+   "engine_ticker": "BA",
+   "engine_metric": "inventory",
+   "engine_fy": 2022
+  },
+  {
+   "id": "N018",
+   "outcome": "present",
+   "filing_value": "14,610 (millions)",
+   "line_label": "Total capital expenditures, independent power and other investments and nuclear fuel purchases",
+   "note": "Printed total, but includes investments and nuclear fuel; chose less favourable outcome given uncertainty.",
+   "reviewer_file": "review_1.csv",
+   "engine_ticker": "NEE",
+   "engine_metric": "capital_expenditures",
+   "engine_fy": 2020
+  },
+  {
+   "id": "N046",
+   "outcome": "present",
+   "filing_value": "61,410 (millions)",
+   "line_label": "Long-term debt (carrying value)",
+   "note": "Fair value note carrying value includes current portion (58638+2772); balance sheet noncurrent is 58638.",
+   "reviewer_file": "review_1.csv",
+   "engine_ticker": "CVS",
+   "engine_metric": "long_term_debt",
+   "engine_fy": 2023
+  },
+  {
+   "id": "N005",
+   "outcome": "present",
+   "filing_value": "9,991 (millions)",
+   "line_label": "Cash and cash equivalents",
+   "note": "Balance sheet at Dec 31 2024.",
+   "reviewer_file": "review_1.csv",
+   "engine_ticker": "GILD",
+   "engine_metric": "cash_and_equivalents",
+   "engine_fy": 2024
+  },
+  {
+   "id": "N011",
+   "outcome": "present",
+   "filing_value": "4,509 (millions)",
+   "line_label": "Inventory",
+   "note": "Duke Energy consolidated balance sheet at Dec 31 2024.",
+   "reviewer_file": "review_1.csv",
+   "engine_ticker": "DUK",
+   "engine_metric": "inventory",
+   "engine_fy": 2024
+  },
+  {
+   "id": "N029",
+   "outcome": "present",
+   "filing_value": "106,368 (millions)",
+   "line_label": "Total Operating Expenses",
+   "note": "Consolidated income statement prints Total Operating Expenses for 2022 (includes cost of services/equipment, but labeled as this metric).",
+   "reviewer_file": "review_2.csv",
+   "engine_ticker": "VZ",
+   "engine_metric": "operating_expenses",
+   "engine_fy": 2022
+  },
+  {
+   "id": "N035",
+   "outcome": "present",
+   "filing_value": "569,366 (millions)",
+   "line_label": "Total operating expenses",
+   "note": "Income statement prints Total operating expenses for 2024; note it includes cost of sales, but label matches metric.",
+   "reviewer_file": "review_2.csv",
+   "engine_ticker": "AMZN",
+   "engine_metric": "operating_expenses",
+   "engine_fy": 2024
+  },
+  {
+   "id": "N019",
+   "outcome": "present",
+   "filing_value": "7,694.9 (millions)",
+   "line_label": "Product and distribution costs",
+   "note": "Filing states the cost of sales caption was renamed product and distribution costs; FY2020 value on income statement.",
+   "reviewer_file": "review_2.csv",
+   "engine_ticker": "SBUX",
+   "engine_metric": "cost_of_revenue",
+   "engine_fy": 2020
+  },
+  {
+   "id": "N049",
+   "outcome": "present",
+   "filing_value": "7,883.6 (millions)",
+   "line_label": "Segment gross margin (Total column)",
+   "note": "Segment note prints total gross margin for 2023; segment measure, not on income statement; unsure, chose less favourable.",
+   "reviewer_file": "review_2.csv",
+   "engine_ticker": "AMT",
+   "engine_metric": "gross_profit",
+   "engine_fy": 2023
+  },
+  {
+   "id": "N006",
+   "outcome": "present",
+   "filing_value": "35,700 (millions)",
+   "line_label": "Gross profit",
+   "note": "Financial Summary (Unaudited) in Item 7 prints Gross profit for fiscal 2020.",
+   "reviewer_file": "review_2.csv",
+   "engine_ticker": "PG",
+   "engine_metric": "gross_profit",
+   "engine_fy": 2020
+  },
+  {
+   "id": "N033",
+   "outcome": "present",
+   "filing_value": "127,140 (millions)",
+   "line_label": "Operating, selling, general and administrative expenses",
+   "note": "Sole opex line between gross profit and operating income; MD&A calls it operating expenses. Ambiguous, chose less favourable.",
+   "reviewer_file": "review_3.csv",
+   "engine_ticker": "WMT",
+   "engine_metric": "operating_expenses",
+   "engine_fy": 2023
+  },
+  {
+   "id": "N016",
+   "outcome": "present",
+   "filing_value": "76,140 (millions)",
+   "line_label": "Long-term debt and other financing obligations (total carrying value)",
+   "note": "Fair value note, Dec 31 2025; equals notes excl. commercial paper plus other financing obligations.",
+   "reviewer_file": "review_3.csv",
+   "engine_ticker": "UNH",
+   "engine_metric": "long_term_debt",
+   "engine_fy": 2025
+  },
+  {
+   "id": "N047",
+   "outcome": "present",
+   "filing_value": "42,956 (millions)",
+   "line_label": "Gross margin",
+   "note": "MD&A Gross Margin table 2025; gross profit dollars.",
+   "reviewer_file": "review_3.csv",
+   "engine_ticker": "ABBV",
+   "engine_metric": "gross_profit",
+   "engine_fy": 2025
+  },
+  {
+   "id": "N004",
+   "outcome": "present",
+   "filing_value": "111,097 (millions)",
+   "line_label": "Total Operating Expenses",
+   "note": "Consolidated statement of income prints Total Operating Expenses for 2023.",
+   "reviewer_file": "review_4.csv",
+   "engine_ticker": "VZ",
+   "engine_metric": "operating_expenses",
+   "engine_fy": 2023
+  },
+  {
+   "id": "N027",
+   "outcome": "present",
+   "filing_value": "787 (millions)",
+   "line_label": "Materials and supplies",
+   "note": "Balance-sheet inventory-type asset at lower of cost or NRV; not labelled inventory, ambiguous, chose less favourable.",
+   "reviewer_file": "review_4.csv",
+   "engine_ticker": "UNP",
+   "engine_metric": "inventory",
+   "engine_fy": 2025
+  }
+ ],
+ "errors_flagged": 3
+}

@@ -1,0 +1,51 @@
+id,outcome,filing_value,line_label,note
+N038,absent,,,"Cash flow statement has no SBC line; notes give RSU (118) and PSU expense separately, total would need summing."
+A094,correct,"5,976.3 (millions)",Research and development,Income statement 2020 column.
+A007,correct,"9,238 (millions)",Expenditures for property,Cash flow statement 2022 column; matches segment total.
+A135,correct,"5,647 (millions)",Total liabilities,Balance sheet July 31 2021 column.
+A022,correct,6.93,Earnings per share: Basic,Income statement 2022 column.
+A117,correct,"(6,232.2) (millions)",Total shareholders' deficit,"Excludes NCI; total deficit incl. NCI is (6,231.0)."
+A122,correct,"74,023 (millions)","Balance, January 2, 2022 (Total equity column)",Equity statement total column; components sum to 74,023.
+A138,correct,"186,466 (thousands)",Weighted-average shares used to compute net income per share - basic,2019 column.
+A109,correct,"12,103 (millions)","Selling, general and administrative expenses",Income statement 2019 column.
+A139,correct,"1,554 (millions)",Weighted-average shares for basic EPS,2024 column.
+N023,cannot_verify,,,"Financial statements incorporated by reference from Exhibit 13 (2019 Financial Report), not in text; no operating income line found."
+A061,correct,"26,680 (millions)",Total long-term debt carrying value (incl. current portion),Debt note 2022 column; current portion 1,556 included.
+A129,cannot_verify,,,"Text has no balance sheet (financials incorporated by reference); no total assets figure found."
+A011,correct,"19,384 (millions)",Cash and cash equivalents,Cash reconciliation table December 31 2020 column.
+A013,scope,"9,702 (millions)",Cash and cash equivalents from continuing operations,"Excludes 2,428 cash of discontinued operations; consolidated 2019 cash would be 12,130 (not printed)."
+A060,wrong_concept,"8,762 (millions)",Total debt (carrying),"8,826 is total debt principal (face); carrying long-term debt incl. current is 8,762."
+A056,correct,"12,988 (millions)",Total inventories,Balance sheet / Note 6 December 31 2021.
+A046,correct,"13,808 (millions)",Gross profit,Income statement fiscal 2025.
+A062,correct,"13,797 (millions)",Long-term debt total before current portion,Debt note 2022 column; includes current portion 1,599.
+A051,correct,"803 (millions)",Income tax expense,Fiscal year ended February 3 2023 column.
+A054,correct,"14,215 (millions)",Merchandise inventories,Balance sheet August 29 2021 column.
+A085,correct,"1,821.0 (millions)",Income from operations,Income statement 2021 column.
+A107,correct,"940.7 (millions)","Selling, general, administrative and development expense","Company's SG&A line; label also includes development, kept as SG&A equivalent."
+A092,correct,"839 (millions)",Research and development costs (note text),"Accounting policy note: R&D costs were $839 million in 2025, reported within SG&A."
+A038,correct,"36,609 (millions)",Goodwill,Balance sheet December 31 2019 column.
+A037,correct,"44,200 (millions)",Goodwill,Balance sheet December 29 2024 column.
+N033,present,"127,140 (millions)","Operating, selling, general and administrative expenses","Sole opex line between gross profit and operating income; MD&A calls it operating expenses. Ambiguous, chose less favourable."
+A059,correct,"3,944 (millions)",Total inventories,December 31 2023 column.
+A074,correct,"6,626,953 (thousands)",Net cash provided by (used in) operating activities,Fiscal 2019 column.
+N016,present,"76,140 (millions)",Long-term debt and other financing obligations (total carrying value),"Fair value note, Dec 31 2025; equals notes excl. commercial paper plus other financing obligations."
+N020,absent,,,No gross profit or gross margin line; income statement lists cost of goods sold within operating costs.
+N047,present,"42,956 (millions)",Gross margin,MD&A Gross Margin table 2025; gross profit dollars.
+N024,absent,,,"Only separate marketing, sales and other, personnel, G&A lines; no SG&A line."
+A058,correct,"2,115 (millions)",Inventories,Balance sheet December 31 2023 column.
+A079,correct,"7,983 (millions)",Net cash provided by operating activities,2020 column.
+N028,absent,,,No gross profit line; income statement shows operating costs and expenses and operating earnings.
+A111,correct,"687 (millions)",Share-based compensation expense,Cash flow statement 2019 column.
+A136,correct,"86,705 (millions)",Total liabilities,Balance sheet December 31 2021 column.
+N009,absent,,,No goodwill mentioned anywhere in the filing text.
+A118,correct,"(8,210.3) (millions)","Balance at December 31, 2019 (total shareholders' equity)",Equity statement total column.
+A053,correct,"598,279 (thousands)",Income tax expense / Total provision for income taxes,Fiscal year ended June 25 2023.
+A089,correct,"1,854 (millions)",Operating income,Fiscal 2019 column.
+A071,correct,"8,130 (millions)",Net earnings,"2023; no separate attributable line on income statement, NCI netted in equity-securities line."
+A137,correct,909 (millions),Average shares outstanding: Basic,2025 column.
+A008,correct,"1,581.2 (millions)",Cash and cash equivalents,Balance sheet December 31 2022 column.
+A113,correct,"195.7 (millions)",Stock-based compensation expense,Cash flow statement 2023 column.
+N025,absent,,,"Total Expenses 38,866 includes cost of products sold (costs and expenses); no total operating expenses line."
+N015,absent,,,"Cost of services and cost of products shown separately; no total cost of revenue line, would need summing."
+A033,correct,1.48,Earnings per share attributable to NEE: Assuming dilution,2020 column.
+A066,correct,"5,027 (millions)",Net income attributable to Deere & Company,Fiscal 2025.

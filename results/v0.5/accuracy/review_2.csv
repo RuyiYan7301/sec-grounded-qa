@@ -1,0 +1,51 @@
+id,outcome,filing_value,line_label,note
+A063,correct,"31,072 (millions)",Total borrowings at carrying value,"Debt note total (senior notes + other) at 12/31/2024; excludes finance leases; no CP outstanding. Fair-value table of long-term borrowings also 31,072."
+N039,absent,,,No research and development line found anywhere in the filing.
+A148,correct,"1,369 (millions)",Weighted-average common shares outstanding – diluted,"Columns 2025, 2024, 2023; 1,369 is FY2023."
+N029,present,"106,368 (millions)",Total Operating Expenses,"Consolidated income statement prints Total Operating Expenses for 2022 (includes cost of services/equipment, but labeled as this metric)."
+A017,correct,"106,206 (millions)",Cost of sales,Fiscal 2024 column (year ended 2025-02-02).
+A023,correct,4.22,Basic earnings per share,Total basic EPS incl. discontinued ops for 2019.
+N035,present,"569,366 (millions)",Total operating expenses,"Income statement prints Total operating expenses for 2024; note it includes cost of sales, but label matches metric."
+A103,correct,"43,653 (millions)",Net Sales,2022 column of consolidated statement of earnings.
+N019,present,"7,694.9 (millions)",Product and distribution costs,"Filing states the cost of sales caption was renamed product and distribution costs; FY2020 value on income statement."
+N022,absent,,,Only narrative mentions of partner inventory; no inventory balance line.
+A039,correct,"824 (millions)",Balance as of December 31 2022 (goodwill rollforward),Goodwill carrying amount at 12/31/2022 in Note 6.
+A086,correct,"9,770 (millions)",Operating income,"Columns FY2026, FY2025, FY2024; 9,770 is FY2025."
+A021,correct,4.92,BASIC EARNINGS PER COMMON SHARE,"FY2020 column; diluted is a separate line."
+A006,correct,"63,645 (millions)",Purchases of property and equipment,2022 column; gross purchases before proceeds.
+A065,correct,"26,710 (millions)","Total debt, net","12/31/2024; includes 1,148 royalty liability, but filing treats it as total before deducting current portion of long-term debt."
+A112,correct,"355 (millions)",Stock-based compensation (cash flow),FY2023 column of cash flow statement.
+A041,correct,"19,303 (millions)",Goodwill,Balance sheet 12/31/2020.
+A075,correct,"11,068 (millions)",Net cash provided by operating activities,FY2023 column.
+A087,correct,"23,314 (millions)",Operating income,2023 column.
+N001,absent,,,"Income statement lists Operating costs components (SG&A, R&D, other) with no total operating expenses line."
+A045,correct,"6,805,306 (thousands)",Gross margin,FY2021 column.
+A121,correct,"39,720 (millions)",Total Linde plc Shareholders' Equity,"Parent equity 12/31/2023; total equity incl. NCI is 41,082."
+A031,correct,13.20,Diluted Earnings Per Share,2022 column.
+A093,correct,"2,852 (millions)","Research and development expense, net",2022 column.
+N010,absent,,,"Only Total Costs and Expenses (43,281, includes purchased commodities and interest); no total operating expenses line."
+A123,correct,"96,903 (millions)",Total Comcast Corporation shareholders' equity,"12/31/2025 parent equity; total equity 97,151."
+A132,correct,"1,167,954 (thousands)",Total liabilities,"Balance sheet columns 2021, 2020; 1,167,954 is 12/31/2020."
+A034,correct,0.64,"Net income per share, diluted",FY2023 column (split-adjusted as printed).
+A001,correct,"31,485 (millions)",Purchases of property and equipment,"Columns 2022, 2023, 2024; 31,485 is 2022."
+A090,correct,"3,856.1 (millions)",Income from operations,2025 column.
+A080,correct,"1,735.7 (millions)",Total operating expenses,2019 column.
+A010,correct,"2,562 (millions)",Cash and cash equivalents,FY2021 column of cash reconciliation.
+A142,correct,"1,740 (millions)",Average Number of Common Shares Outstanding Used for Basic EPS,"Columns 2025, 2024, 2023; 2024 is 1,740."
+A049,correct,"1,443 (millions)",PROVISION FOR INCOME TAXES,FY2021 column.
+N049,present,"7,883.6 (millions)",Segment gross margin (Total column),"Segment note prints total gross margin for 2023; segment measure, not on income statement; unsure, chose less favourable."
+A140,correct,"2,632.8 (millions)",Average shares outstanding — basic,Fiscal 2020 (ended 2021-01-03) column.
+A070,wrong_concept,"6,960 (millions)",Net income,"6,960 includes NCI; Net income attributable to Thermo Fisher Scientific Inc. for 2022 is 6,950."
+A024,correct,23.98,Basic EPS,2025 column.
+A055,correct,"1,910 (millions)",Inventories,12/31/2021 column.
+A015,correct,"43,066 (millions)",Cost of sales,2025 column.
+N012,absent,,,"Consolidated balance sheet has no total liabilities line; only Parent/Guarantor summarized total (49,325), not consolidated."
+A097,correct,"75,048 (millions)",Total sales,2025 column.
+A026,correct,8.41,Earnings per share – basic,2019 column.
+N008,absent,,,Only narrative mentions of research; no R&D expense amount found.
+A040,cannot_verify,,Goodwill (segment balances in note),"Filing prints only segment balances $953, $26, $15 for 2024; 994 is a sum not printed."
+A116,correct,"495 (millions)",Stock-based compensation expense,2019 column of cash flow statement.
+N036,absent,,,"Separate Marketing and sales and General and administrative lines; no combined SG&A line."
+N006,present,"35,700 (millions)",Gross profit,Financial Summary (Unaudited) in Item 7 prints Gross profit for fiscal 2020.
+A009,correct,"7,268 (millions)",Cash and cash equivalents,Balance sheet 12/31/2025.
+A020,correct,"31,338 (millions)","Cost of revenue, exclusive of depreciation and amortization",2025 column; excludes D&A as labeled.
