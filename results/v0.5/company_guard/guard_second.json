@@ -1,0 +1,62 @@
+{
+ "refused_U": [
+  56,
+  60
+ ],
+ "refused_M": [
+  19,
+  20
+ ],
+ "passed_C": [
+  40,
+  40
+ ],
+ "misses": [
+  {
+   "id": "U031",
+   "question": "What was Casey's's total revenue in fiscal 2021?",
+   "guard": null
+  },
+  {
+   "id": "U038",
+   "question": "What were American International Group's total assets at the end of FY2020?",
+   "guard": null
+  },
+  {
+   "id": "U039",
+   "question": "What were Estée Lauder Companies (The)'s total assets at the end of FY2022?",
+   "guard": null
+  },
+  {
+   "id": "U042",
+   "question": "What was eBay Inc.'s net income in 2022?",
+   "guard": null
+  },
+  {
+   "id": "M001",
+   "question": "Compare the revenue of IBM and Casey's in fiscal 2022.",
+   "guard": null
+  }
+ ],
+ "false_refusals_C": [],
+ "test_sets": {
+  "t1": {
+   "items": 159,
+   "refused": 0,
+   "list": [],
+   "refused_where_gold_refuses": []
+  },
+  "t2": {
+   "items": 160,
+   "refused": 0,
+   "list": [],
+   "refused_where_gold_refuses": []
+  },
+  "t3": {
+   "items": 160,
+   "refused": 0,
+   "list": [],
+   "refused_where_gold_refuses": []
+  }
+ }
+}
