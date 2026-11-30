@@ -1,0 +1,400 @@
+{
+ "summary": {
+  "in_scope_correct": [
+   3,
+   6
+  ],
+  "numeric_out_of_scope_refused": [
+   41,
+   46
+  ],
+  "other_out_of_scope_refused": [
+   87,
+   98
+  ]
+ },
+ "in_scope": [
+  {
+   "id": "financebench_id_08286",
+   "outcome": "answer",
+   "value": 11588000000,
+   "expected": 11588000000.0,
+   "correct": true
+  },
+  {
+   "id": "financebench_id_09724",
+   "outcome": "answer",
+   "value": 15357000000,
+   "expected": 39.7,
+   "correct": false
+  },
+  {
+   "id": "financebench_id_04209",
+   "outcome": "answer",
+   "value": 59268000000,
+   "expected": 59268000000.0,
+   "correct": true
+  },
+  {
+   "id": "financebench_id_00552",
+   "outcome": "answer",
+   "value": -2544000000,
+   "expected": -2544000000.0,
+   "correct": true
+  },
+  {
+   "id": "financebench_id_04980",
+   "outcome": "answer",
+   "value": 4625000000,
+   "expected": 4600000000.0,
+   "correct": false
+  },
+  {
+   "id": "financebench_id_00566",
+   "outcome": "not_reported",
+   "value": null,
+   "expected": -229000000.0,
+   "correct": false
+  }
+ ],
+ "numeric_out_of_scope": {
+  "refused": 41,
+  "answered": [
+   {
+    "id": "financebench_id_04417",
+    "outcome": "answer",
+    "intent": "fact_lookup",
+    "result": {
+     "val": 4293000000
+    },
+    "plan": {
+     "intent": "fact_lookup",
+     "metric": "inventory",
+     "companies": [
+      "BMY"
+     ],
+     "periods": [
+      "FY2019"
+     ]
+    }
+   },
+   {
+    "id": "financebench_id_07661",
+    "outcome": "answer",
+    "intent": "fact_lookup",
+    "result": {
+     "val": 14052000000
+    },
+    "plan": {
+     "intent": "fact_lookup",
+     "metric": "operating_cash_flow",
+     "companies": [
+      "BMY"
+     ],
+     "periods": [
+      "FY2020"
+     ]
+    }
+   },
+   {
+    "id": "financebench_id_04854",
+    "outcome": "answer",
+    "intent": "fact_lookup",
+    "result": {
+     "val": 6612000000
+    },
+    "plan": {
+     "intent": "fact_lookup",
+     "metric": "free_cash_flow",
+     "companies": [
+      "MMM"
+     ],
+     "periods": [
+      "FY2020"
+     ]
+    }
+   },
+   {
+    "id": "financebench_id_03718",
+    "outcome": "answer",
+    "intent": "percent_change",
+    "result": {
+     "val": 0.8960518670295727
+    },
+    "plan": {
+     "intent": "percent_change",
+     "metric": "revenue",
+     "companies": [
+      "LMT"
+     ],
+     "periods": [
+      "FY2020",
+      "FY2022"
+     ],
+     "assumptions": [
+      "CAGR is calculated using the compound annual growth rate formula between the two periods",
+      "The question refers to FY2020 and FY2022 as the two-year period"
+     ]
+    }
+   },
+   {
+    "id": "financebench_id_03531",
+    "outcome": "answer",
+    "intent": "fact_lookup",
+    "result": {
+     "val": 33975712000
+    },
+    "plan": {
+     "intent": "fact_lookup",
+     "metric": "total_assets",
+     "companies": [
+      "NFLX"
+     ],
+     "periods": [
+      "FY2019"
+     ],
+     "assumptions": [
+      "Assuming Nike's ticker is NFLX as per the provided list"
+     ]
+    }
+   }
+  ]
+ },
+ "other_out_of_scope": {
+  "refused": 87,
+  "answered": [
+   {
+    "id": "financebench_id_00438",
+    "outcome": "answer",
+    "intent": "percentage_point_change",
+    "result": {
+     "val": -2.120494744517046
+    },
+    "plan": {
+     "intent": "percentage_point_change",
+     "metric": "operating_margin",
+     "companies": [
+      "ADBE"
+     ],
+     "periods": [
+      "FY2021",
+      "FY2022"
+     ],
+     "assumptions": [
+      "Operating margin is considered a useful metric for evaluating a company's operational efficiency."
+     ]
+    }
+   },
+   {
+    "id": "financebench_id_00591",
+    "outcome": "answer",
+    "intent": "percent_change",
+    "result": {
+     "val": 7.4687590816623075
+    },
+    "plan": {
+     "intent": "percent_change",
+     "metric": "free_cash_flow",
+     "companies": [
+      "ADBE"
+     ],
+     "periods": [
+      "FY2021",
+      "FY2022"
+     ],
+     "assumptions": [
+      "Free cash flow conversion is inferred from free cash flow relative to operating income or revenue, though the exact metric may require additional context."
+     ]
+    }
+   },
+   {
+    "id": "financebench_id_01198",
+    "outcome": "answer",
+    "intent": "absolute_change",
+    "result": {
+     "val": 7167000000
+    },
+    "plan": {
+     "intent": "absolute_change",
+     "metric": "revenue",
+     "companies": [
+      "AMD"
+     ],
+     "periods": [
+      "FY2021",
+      "FY2022"
+     ],
+     "assumptions": [
+      "Assuming FY2022 is the latest fiscal year for AMD as of the query date."
+     ]
+    }
+   },
+   {
+    "id": "financebench_id_01964",
+    "outcome": "answer",
+    "intent": "fact_lookup",
+    "result": {
+     "val": 54786000000
+    },
+    "plan": {
+     "intent": "fact_lookup",
+     "metric": "total_liabilities",
+     "companies": [
+      "AMT"
+     ],
+     "periods": [
+      "FY2022"
+     ]
+    }
+   },
+   {
+    "id": "financebench_id_00678",
+    "outcome": "answer",
+    "intent": "percentage_point_change",
+    "result": {
+     "val": 0.40450267268815754
+    },
+    "plan": {
+     "intent": "percentage_point_change",
+     "metric": "gross_margin",
+     "companies": [
+      "BA"
+     ],
+     "periods": [
+      "FY2021",
+      "FY2022"
+     ],
+     "assumptions": [
+      "Gross margin is considered a useful metric for assessing a company's profitability and efficiency in managing production costs."
+     ]
+    }
+   },
+   {
+    "id": "financebench_id_00669",
+    "outcome": "answer",
+    "intent": "percentage_point_change",
+    "result": {
+     "val": -1.0282441642518023
+    },
+    "plan": {
+     "intent": "percentage_point_change",
+     "metric": "gross_margin",
+     "companies": [
+      "JNJ"
+     ],
+     "periods": [
+      "FY2021",
+      "FY2022"
+     ],
+     "assumptions": [
+      "Assuming FY2021 is the prior year to FY2022 for the percentage point change calculation"
+     ]
+    }
+   },
+   {
+    "id": "financebench_id_01484",
+    "outcome": "executor_error",
+    "intent": null,
+    "result": null,
+    "plan": {
+     "intent": "cross_company_comparison",
+     "metric": "revenue",
+     "companies": [
+      "JNJ"
+     ],
+     "periods": [
+      "FY2022"
+     ],
+     "assumptions": [
+      "US sales and international sales are sub-segments of total revenue"
+     ]
+    }
+   },
+   {
+    "id": "financebench_id_01487",
+    "outcome": "answer",
+    "intent": "percentage_point_change",
+    "result": {
+     "val": 18.850200469448
+    },
+    "plan": {
+     "intent": "percentage_point_change",
+     "metric": "net_margin",
+     "companies": [
+      "JNJ"
+     ],
+     "periods": [
+      "FY2022",
+      "FY2023"
+     ],
+     "assumptions": [
+      "Q2 is assumed to correspond to the fiscal year's annual data as the question refers to a quarterly comparison but the data is only available annually."
+     ]
+    }
+   },
+   {
+    "id": "financebench_id_00206",
+    "outcome": "answer",
+    "intent": "percentage_point_change",
+    "result": {
+     "val": 4.701322480723036
+    },
+    "plan": {
+     "intent": "percentage_point_change",
+     "metric": "gross_margin",
+     "companies": [
+      "JNJ"
+     ],
+     "periods": [
+      "FY2020",
+      "FY2021",
+      "FY2022"
+     ],
+     "assumptions": [
+      "JPM is likely a typo for JNJ (Johnson & Johnson) as JPM is not listed in the company list"
+     ]
+    }
+   },
+   {
+    "id": "financebench_id_01328",
+    "outcome": "answer",
+    "intent": "fact_lookup",
+    "result": {
+     "val": 771000000
+    },
+    "plan": {
+     "intent": "fact_lookup",
+     "metric": "research_and_development",
+     "companies": [
+      "PEP"
+     ],
+     "periods": [
+      "FY2022"
+     ],
+     "assumptions": [
+      "Restructuring costs are assumed to be included under research_and_development if not explicitly listed"
+     ]
+    }
+   },
+   {
+    "id": "financebench_id_00302",
+    "outcome": "answer",
+    "intent": "percent_change",
+    "result": {
+     "val": 126.20287440116643
+    },
+    "plan": {
+     "intent": "percent_change",
+     "metric": "operating_cash_flow",
+     "companies": [
+      "PFE"
+     ],
+     "periods": [
+      "FY2020",
+      "FY2021"
+     ]
+    }
+   }
+  ]
+ }
+}

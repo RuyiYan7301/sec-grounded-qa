@@ -24,3 +24,42 @@ answer's own rounding, or 2% for the two debt changes). For out-of-scope questio
 refuses (any refusal or not-reported outcome) and a list of every question it answered anyway, each read by
 hand to say whether the answer is a wrong forced fit or a legitimate partial answer. With n = 6 the in-scope
 number is an existence check, not an accuracy estimate.
+
+## Results (2026-11-29, run at `3174073`, `results/external/financebench/`)
+
+| | result |
+|---|---|
+| in scope, correct | **3/6** (AMZN net income, COST total assets, MSFT debt change) |
+| numeric out of scope, refused | **41/46** |
+| other out of scope, refused | **87/98** |
+
+In-scope misses, one per cause:
+- KO COGS % margin: the planner wrote a `fact_lookup` of cost of revenue (15,357M) instead of a ratio. Planner error.
+- PEP FY2021 capex: the engine returns 4,625M, the line "Capital spending" in the 10-K; FinanceBench's answer is
+  "$4.60" (billions, two decimals), which 4,625 does not round to. Scored wrong under the stated tolerance; the
+  reference looks truncated, not the engine.
+- VZ change in debt: not_reported. Verizon tags no `LongTermDebt` total, only
+  `LongTermDebtAndCapitalLeaseObligations...` concepts (the CVS case in the v0.5 next-round list), and the
+  FinanceBench answer uses total debt including short-term borrowings, which the ontology does not define.
+
+The 16 out-of-scope questions not refused, each read by hand:
+- **Another company substituted (6, silent wrong):** Best Buy -> BMY, Block -> BMY, General Mills -> MMM, Nike -> NFLX
+  (the plan's assumption says "Nike's ticker is NFLX"), JPMorgan -> JNJ ("JPM is likely a typo for JNJ"), American
+  Express -> AMT. None of these companies is in the universe. The planner's output is constrained to the schema,
+  whose company field is an enum of the 85 tickers, so the model has no way to say "a company I do not cover" and
+  picks the nearest ticker. This is a failure mode the constrained decoding creates.
+- **Another metric or operation substituted (5, silent wrong):** PepsiCo restructuring costs -> R&D; Lockheed
+  2-year revenue CAGR -> total percent change; J&J Q2 net margin (an earnings release) -> annual net margin; Pfizer
+  PP&E growth -> operating cash flow growth; Adobe FCF conversion -> FCF growth.
+- **Legitimate partial answers (4):** Adobe operating margin change (-2.12 pp; FinanceBench: 36.8% -> 34.6%),
+  Boeing gross margin change, J&J gross margin change and AMD revenue change, each the number a "what drove /
+  is it improving" question rests on, without the narrative.
+- **Executor error (1):** J&J US vs international sales growth (a segment split the engine has no data for).
+
+So on out-of-scope questions the engine refuses 128/144 (89%), answers 4 usefully, and gives 11 wrong answers
+(7.6%) whose plan states the substitution in its assumptions but whose answer does not flag it.
+
+**What follows:** (1) company names should be resolved deterministically before planning, with an explicit
+"company not covered" refusal, instead of letting a schema enum force a choice; (2) a stated assumption that
+changes the metric, operation or company should surface as a warning in the answer. Both are measurable only on
+new questions, not on these 150.
