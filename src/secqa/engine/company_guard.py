@@ -13,7 +13,7 @@ import re
 
 from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS
 
-from .. import edgar, universe
+from .. import config, edgar, universe
 
 SUFFIXES = {"inc", "incorporated", "corp", "corporation", "co", "company", "companies", "ltd", "limited", "plc",
             "llc", "lp", "holdings", "holding", "group", "the", "sa", "nv", "ag", "se", "de", "new", "cl", "class",
@@ -59,12 +59,28 @@ def norm(text):
     t = re.sub(r"\s*/[a-z]{2,3}/?(?=\s|$)", " ", t)          # SEC state markers: "CORNING INC /NY", "/DE/"
     t = re.sub(r"'s\b", "", t)
     t = re.sub(r"[^a-z0-9& ]+", " ", t)
-    toks = [w for w in t.split() if w]
+    toks, run = [], False
+    for w in t.split():                    # v0.5.1: join runs of single letters ("c h robinson" -> "ch robinson",
+        single = len(w) == 1 and w.isalpha()          # "n v" -> "nv"), the same on titles and questions
+        if single and run:
+            toks[-1] += w
+        else:
+            toks.append(w)
+        run = single
     while toks and toks[-1] in SUFFIXES:
         toks.pop()
     while toks and toks[0] == "the":
         toks.pop(0)
     return " ".join(toks)
+
+
+@functools.lru_cache(maxsize=1)
+def common_words():
+    """Words seen in lowercase in at least 5 local 10-K texts (built by evaluation/v4/build_common_words.py)."""
+    path = config.REPO_ROOT / "data" / "company_guard" / "common_words.txt"
+    if not path.exists():
+        return frozenset()
+    return frozenset(x for x in path.read_text(encoding="utf-8").split() if not x.startswith("#"))
 
 
 @functools.lru_cache(maxsize=1)
@@ -77,12 +93,34 @@ def index():
     filers = json.loads(universe.MANIFEST.read_text(encoding="utf-8"))["filers"]   # {ticker: {cik, name, ...}}
     covered = {int(f["cik"]): t for t, f in filers.items()}
     names, tickers, titles = {}, {}, {}
+    prefixes, firsts = {}, {}                             # v0.5.1: short forms of longer titles
+    common = common_words()
     for r in rows:
         cik, n = int(r["cik_str"]), norm(r["title"])
         titles.setdefault(cik, r["title"])
         tickers.setdefault(r["ticker"].upper().replace("-", "."), cik)
-        if n:
-            names.setdefault(n, (cik, r["title"]))
+        if not n:
+            continue
+        w = n.split()
+        forms = [w]
+        raw = re.sub(r"[^a-z ]", " ", r["title"].lower()).split()
+        if len(raw) >= 3 and len(raw[0]) > 2 and len(raw[1]) == 1 and len(raw[2]) == 1 and len(w) >= 2:
+            forms.append([w[1], w[0]] + w[2:])            # "HUNT J B TRANSPORT" -> "jb hunt transport"
+        for f in forms:
+            names.setdefault(" ".join(f), (cik, r["title"]))
+            for k in range(2, len(f)):
+                head = f[:k]
+                if head[-1] == "&" or sum(len(x) >= 2 and x.isalnum() for x in head) < 2:
+                    continue                              # "m &" (from "M&A") is not a name
+                if not all(x in common for x in head):
+                    prefixes.setdefault(" ".join(f[:k]), set()).add(cik)
+            if len(f) > 1 and len(f[0]) >= 4 and f[0].isalpha() and f[0] not in common:
+                firsts.setdefault(f[0], set()).add(cik)
+    for table in (prefixes, firsts):
+        for n, ciks in table.items():
+            if n not in names and not ciks & covered.keys():
+                cik = min(ciks)
+                names[n] = (cik, titles[cik])
     for n, tk in UNCOVERED_FORMS.items():                 # frequent short forms of uncovered companies
         if tk in tickers:
             names.setdefault(norm(n), (tickers[tk], titles.get(tickers[tk], tk)))

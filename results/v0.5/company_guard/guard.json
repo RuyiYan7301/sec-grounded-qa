@@ -1,0 +1,82 @@
+{
+ "refused_U": [
+  55,
+  60
+ ],
+ "refused_M": [
+  16,
+  20
+ ],
+ "passed_C": [
+  40,
+  40
+ ],
+ "misses": [
+  {
+   "id": "U019",
+   "question": "What was FactSet's net income in 2022?",
+   "guard": null
+  },
+  {
+   "id": "U028",
+   "question": "What were Cognizant's total assets at the end of FY2024?",
+   "guard": null
+  },
+  {
+   "id": "U049",
+   "question": "By how much did LyondellBasell's operating income change from fiscal 2021 to fiscal 2022?",
+   "guard": null
+  },
+  {
+   "id": "U058",
+   "question": "What was C.H. Robinson's net income in 2022?",
+   "guard": null
+  },
+  {
+   "id": "U060",
+   "question": "What was J.B. Hunt's total revenue in fiscal 2022?",
+   "guard": null
+  },
+  {
+   "id": "M005",
+   "question": "Compare the revenue of Coca-Cola Company (The) and Coinbase in fiscal 2023.",
+   "guard": null
+  },
+  {
+   "id": "M013",
+   "question": "Compare the revenue of A. O. Smith and Caterpillar Inc. in fiscal 2024.",
+   "guard": null
+  },
+  {
+   "id": "M016",
+   "question": "Compare the revenue of Wabtec and Amgen in fiscal 2023.",
+   "guard": null
+  },
+  {
+   "id": "M019",
+   "question": "Compare the revenue of Schlumberger and Walmart in fiscal 2024.",
+   "guard": null
+  }
+ ],
+ "false_refusals_C": [],
+ "test_sets": {
+  "t1": {
+   "items": 159,
+   "refused": 0,
+   "list": [],
+   "refused_where_gold_refuses": []
+  },
+  "t2": {
+   "items": 160,
+   "refused": 0,
+   "list": [],
+   "refused_where_gold_refuses": []
+  },
+  "t3": {
+   "items": 160,
+   "refused": 0,
+   "list": [],
+   "refused_where_gold_refuses": []
+  }
+ }
+}

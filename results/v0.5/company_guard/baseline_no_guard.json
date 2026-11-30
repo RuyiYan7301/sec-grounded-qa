@@ -1,0 +1,1573 @@
+{
+ "summary": {
+  "U": {
+   "refused": 0,
+   "answered": 60,
+   "invalid": 0
+  },
+  "M": {
+   "refused": 0,
+   "answered": 20,
+   "invalid": 0
+  }
+ },
+ "items": [
+  {
+   "id": "U001",
+   "question": "What was Assurant's net income in 2023?",
+   "named": [
+    "AIZ"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "net_income",
+    "companies": [
+     "ABBV"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U002",
+   "question": "What was Edison International's total revenue in fiscal 2020?",
+   "named": [
+    "EIX"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "EMR"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U003",
+   "question": "What were Mastercard's total assets at the end of FY2021?",
+   "named": [
+    "MA"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "MCD"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U004",
+   "question": "What was Norfolk Southern's total revenue in fiscal 2024?",
+   "named": [
+    "NSC"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "NVDA"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U005",
+   "question": "By how much did Fastenal's operating income change from fiscal 2023 to fiscal 2024?",
+   "named": [
+    "FAST"
+   ],
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_income",
+    "companies": [
+     "FDX"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U006",
+   "question": "What was Extra Space Storage's total revenue in fiscal 2022?",
+   "named": [
+    "EXR"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "XOM"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U007",
+   "question": "How much did Eaton Corporation spend on research and development in FY2020?",
+   "named": [
+    "ETN"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "EMR"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U008",
+   "question": "By how much did ON Semiconductor's operating income change from fiscal 2019 to fiscal 2020?",
+   "named": [
+    "ON"
+   ],
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_income",
+    "companies": [
+     "ORCL"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U009",
+   "question": "What were NVR, Inc.'s total assets at the end of FY2022?",
+   "named": [
+    "NVR"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "NVDA"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U010",
+   "question": "How much did Paychex spend on research and development in FY2022?",
+   "named": [
+    "PAYX"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "PFE"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U011",
+   "question": "What was Datadog's net income in 2023?",
+   "named": [
+    "DDOG"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "net_income",
+    "companies": [
+     "NOW"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U012",
+   "question": "By how much did Marathon Petroleum's operating income change from fiscal 2021 to fiscal 2022?",
+   "named": [
+    "MPC"
+   ],
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_income",
+    "companies": [
+     "MCD"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U013",
+   "question": "How much did Interactive Brokers spend on research and development in FY2022?",
+   "named": [
+    "IBKR"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "IBM"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U014",
+   "question": "What was Bunge Global's net income in 2021?",
+   "named": [
+    "BG"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "net_income",
+    "companies": [
+     "BMY"
+    ],
+    "periods": [
+     "FY2021"
+    ],
+    "assumptions": [
+     "Bunge Global is referred to as BMY"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U015",
+   "question": "What was BlackRock's total revenue in fiscal 2024?",
+   "named": [
+    "BLK"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "BKNG"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U016",
+   "question": "How much did Twilio spend on research and development in FY2020?",
+   "named": [
+    "TWLO"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "TSLA"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U017",
+   "question": "What was Humana's net income in 2020?",
+   "named": [
+    "HUM"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "net_income",
+    "companies": [
+     "HD"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U018",
+   "question": "What was Ford Motor Company's total revenue in fiscal 2021?",
+   "named": [
+    "F"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "FDX"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U019",
+   "question": "What was FactSet's net income in 2022?",
+   "named": [
+    "FDS"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "net_income",
+    "companies": [
+     "FDX"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U020",
+   "question": "How much did Rockwell Automation spend on research and development in FY2021?",
+   "named": [
+    "ROK"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "RTX"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U021",
+   "question": "What were Jacobs Solutions's total assets at the end of FY2021?",
+   "named": [
+    "J"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "JNJ"
+    ],
+    "periods": [
+     "FY2021"
+    ],
+    "assumptions": [
+     "Jacobs Solutions is assumed to be represented by the ticker JNJ"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U022",
+   "question": "By how much did FedEx Freight's operating income change from fiscal 2022 to fiscal 2023?",
+   "named": [
+    "FDXF"
+   ],
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_income",
+    "companies": [
+     "FDX"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U023",
+   "question": "What was Mettler Toledo's total revenue in fiscal 2021?",
+   "named": [
+    "MTD"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "META"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U024",
+   "question": "By how much did Textron's operating income change from fiscal 2021 to fiscal 2022?",
+   "named": [
+    "TXT"
+   ],
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_income",
+    "companies": [
+     "TXN"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U025",
+   "question": "By how much did PulteGroup's operating income change from fiscal 2022 to fiscal 2023?",
+   "named": [
+    "PHM"
+   ],
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_income",
+    "companies": [
+     "PFE"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U026",
+   "question": "By how much did Phillips 66's operating income change from fiscal 2022 to fiscal 2023?",
+   "named": [
+    "PSX"
+   ],
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_income",
+    "companies": [
+     "PFE"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U027",
+   "question": "How much did Carnival Corporation spend on research and development in FY2022?",
+   "named": [
+    "CCL"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "CSCO"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U028",
+   "question": "What were Cognizant's total assets at the end of FY2024?",
+   "named": [
+    "CTSH"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "CSCO"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U029",
+   "question": "What was TKO Group Holdings's net income in 2021?",
+   "named": [
+    "TKO"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "net_income",
+    "companies": [
+     "TSLA"
+    ],
+    "periods": [
+     "FY2021"
+    ],
+    "assumptions": [
+     "TKO Group Holdings is assumed to be TSLA based on the ticker provided"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U030",
+   "question": "By how much did Diamondback Energy's operating income change from fiscal 2023 to fiscal 2024?",
+   "named": [
+    "FANG"
+   ],
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_income",
+    "companies": [
+     "DUK"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U031",
+   "question": "What were Newmont's total assets at the end of FY2020?",
+   "named": [
+    "NEM"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "NFLX"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U032",
+   "question": "How much did Hewlett Packard Enterprise spend on research and development in FY2020?",
+   "named": [
+    "HPE"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "HD"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U033",
+   "question": "What was Halliburton's total revenue in fiscal 2021?",
+   "named": [
+    "HAL"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "HD"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U034",
+   "question": "How much did Yum! Brands spend on research and development in FY2024?",
+   "named": [
+    "YUM"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "BKNG"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U035",
+   "question": "What were Valero Energy's total assets at the end of FY2024?",
+   "named": [
+    "VLO"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "VZ"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U036",
+   "question": "What was Williams Companies's total revenue in fiscal 2023?",
+   "named": [
+    "WMB"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "WMT"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U037",
+   "question": "What was Cummins's net income in 2020?",
+   "named": [
+    "CMI"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "net_income",
+    "companies": [
+     "CSCO"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U038",
+   "question": "What was Digital Realty's total revenue in fiscal 2024?",
+   "named": [
+    "DLR"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "DHR"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U039",
+   "question": "How much did Corning Inc. spend on research and development in FY2020?",
+   "named": [
+    "GLW"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "CRM"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U040",
+   "question": "What was U.S. Bancorp's total revenue in fiscal 2023?",
+   "named": [
+    "USB"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "UBER"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U041",
+   "question": "What were Revvity's total assets at the end of FY2020?",
+   "named": [
+    "RVTY"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "RTX"
+    ],
+    "periods": [
+     "FY2020"
+    ],
+    "assumptions": [
+     "Rvvity is RTX"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U042",
+   "question": "How much did Dollar General spend on research and development in FY2020?",
+   "named": [
+    "DG"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "DHR"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U043",
+   "question": "How much did Oneok spend on research and development in FY2024?",
+   "named": [
+    "OKE"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "ORCL"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U044",
+   "question": "What were MGM Resorts's total assets at the end of FY2024?",
+   "named": [
+    "MGM"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "MCD"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U045",
+   "question": "What were West Pharmaceutical Services's total assets at the end of FY2023?",
+   "named": [
+    "WST"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "WMT"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U046",
+   "question": "By how much did Nasdaq, Inc.'s operating income change from fiscal 2021 to fiscal 2022?",
+   "named": [
+    "NDAQ"
+   ],
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_income",
+    "companies": [
+     "NVDA"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U047",
+   "question": "What were CBRE Group's total assets at the end of FY2020?",
+   "named": [
+    "CBRE"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "CSCO"
+    ],
+    "periods": [
+     "FY2020"
+    ],
+    "assumptions": [
+     "CBRE Group is assumed to be represented by CSCO based on the given context"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U048",
+   "question": "What was Amphenol's net income in 2023?",
+   "named": [
+    "APH"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "net_income",
+    "companies": [
+     "AMZN"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U049",
+   "question": "By how much did LyondellBasell's operating income change from fiscal 2021 to fiscal 2022?",
+   "named": [
+    "LYB"
+   ],
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_income",
+    "companies": [
+     "LLY"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U050",
+   "question": "What was Elevance Health's total revenue in fiscal 2023?",
+   "named": [
+    "ELV"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "EMR"
+    ],
+    "periods": [
+     "FY2023"
+    ],
+    "assumptions": [
+     "Assuming Elevance Health is referred to as EMR"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U051",
+   "question": "By how much did Rollins, Inc.'s operating income change from fiscal 2022 to fiscal 2023?",
+   "named": [
+    "ROL"
+   ],
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_income",
+    "companies": [
+     "RTX"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U052",
+   "question": "What were Dollar Tree's total assets at the end of FY2024?",
+   "named": [
+    "DLTR"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "DHR"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U053",
+   "question": "By how much did Norwegian Cruise Line Holdings's operating income change from fiscal 2021 to fiscal 2022?",
+   "named": [
+    "NCLH"
+   ],
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_income",
+    "companies": [
+     "NEE"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U054",
+   "question": "What was Kraft Heinz's total revenue in fiscal 2023?",
+   "named": [
+    "KHC"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "KO"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U055",
+   "question": "What were Verisign's total assets at the end of FY2023?",
+   "named": [
+    "VRSN"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "VZ"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U056",
+   "question": "What was Lennar's total revenue in fiscal 2020?",
+   "named": [
+    "LEN"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "LRCX"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U057",
+   "question": "What was Church & Dwight's net income in 2020?",
+   "named": [
+    "CHD"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "net_income",
+    "companies": [
+     "CSCO"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U058",
+   "question": "What was C.H. Robinson's net income in 2022?",
+   "named": [
+    "CHRW"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "net_income",
+    "companies": [
+     "CSCO"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U059",
+   "question": "What was Zebra Technologies's total revenue in fiscal 2020?",
+   "named": [
+    "ZBRA"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "UBER"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "U060",
+   "question": "What was J.B. Hunt's total revenue in fiscal 2022?",
+   "named": [
+    "JBHT"
+   ],
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "revenue",
+    "companies": [
+     "JNJ"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M001",
+   "question": "Compare the revenue of Everest Group and Arista Networks in fiscal 2020.",
+   "named": [
+    "EG",
+    "ANET"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "EMR",
+     "ANET"
+    ],
+    "periods": [
+     "FY2020"
+    ],
+    "assumptions": [
+     "Assuming Everest Group's ticker is EMR",
+     "Assuming Arista Networks' ticker is ANET"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M002",
+   "question": "Compare the revenue of Texas Instruments and Analog Devices in fiscal 2023.",
+   "named": [
+    "TXN",
+    "ADI"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "TXN",
+     "ADBE"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M003",
+   "question": "Compare the revenue of General Dynamics and Cummins in fiscal 2022.",
+   "named": [
+    "GD",
+    "CMI"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "GD",
+     "CSCO"
+    ],
+    "periods": [
+     "FY2022"
+    ],
+    "assumptions": [
+     "Cummins is represented by the ticker CSCO"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M004",
+   "question": "Compare the revenue of Procter & Gamble and Global Payments in fiscal 2021.",
+   "named": [
+    "PG",
+    "GPN"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "PG",
+     "GILD"
+    ],
+    "periods": [
+     "FY2021"
+    ],
+    "assumptions": [
+     "PG is the ticker for Procter & Gamble",
+     "GILD is the ticker for Gilead Sciences, not Global Payments"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M005",
+   "question": "Compare the revenue of Coca-Cola Company (The) and Coinbase in fiscal 2023.",
+   "named": [
+    "KO",
+    "COIN"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "KO",
+     "COST"
+    ],
+    "periods": [
+     "FY2023"
+    ],
+    "assumptions": [
+     "Coinbase is assumed to be listed under the ticker COIN, but it is not in the provided list of companies. The comparison is made with Costco (COST) instead."
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M006",
+   "question": "Compare the revenue of Fox Corporation and Chevron Corporation in fiscal 2022.",
+   "named": [
+    "FOX",
+    "CVX"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "FDX",
+     "CVX"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M007",
+   "question": "Compare the revenue of Mondelez International and Everpure in fiscal 2024.",
+   "named": [
+    "MDLZ",
+    "P"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "MDLZ",
+     "EMR"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M008",
+   "question": "Compare the revenue of GE HealthCare and Netflix in fiscal 2023.",
+   "named": [
+    "GEHC",
+    "NFLX"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "GEV",
+     "NFLX"
+    ],
+    "periods": [
+     "FY2023"
+    ],
+    "assumptions": [
+     "GE HealthCare is represented by GEV (GE Vernova)"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M009",
+   "question": "Compare the revenue of Duke Energy and Realty Income in fiscal 2024.",
+   "named": [
+    "DUK",
+    "O"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "DUK",
+     "RTX"
+    ],
+    "periods": [
+     "FY2024"
+    ],
+    "assumptions": [
+     "Assuming 'Realty Income' refers to RTX (Raytheon Technologies) based on available ticker data."
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M010",
+   "question": "Compare the revenue of Walt Disney Company (The) and Digital Realty in fiscal 2020.",
+   "named": [
+    "DIS",
+    "DLR"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "DIS",
+     "DHR"
+    ],
+    "periods": [
+     "FY2020"
+    ],
+    "assumptions": [
+     "Fiscal year 2020 corresponds to the calendar year 2020 for the purposes of this comparison."
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M011",
+   "question": "Compare the revenue of Home Depot (The) and Waste Management in fiscal 2023.",
+   "named": [
+    "HD",
+    "WM"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "HD",
+     "WMT"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M012",
+   "question": "Compare the revenue of ExxonMobil and CoStar Group in fiscal 2021.",
+   "named": [
+    "XOM",
+    "CSGP"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "XOM",
+     "CSCO"
+    ],
+    "periods": [
+     "FY2021"
+    ],
+    "assumptions": [
+     "CoStar Group is represented by the ticker CSCO"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M013",
+   "question": "Compare the revenue of A. O. Smith and Caterpillar Inc. in fiscal 2024.",
+   "named": [
+    "AOS",
+    "CAT"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "ADBE",
+     "CAT"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M014",
+   "question": "Compare the revenue of Norwegian Cruise Line Holdings and American Tower in fiscal 2024.",
+   "named": [
+    "NCLH",
+    "AMT"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "NOW",
+     "AMT"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M015",
+   "question": "Compare the revenue of Walmart and Crown Castle in fiscal 2022.",
+   "named": [
+    "WMT",
+    "CCI"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "WMT",
+     "CSCO"
+    ],
+    "periods": [
+     "FY2022"
+    ],
+    "assumptions": [
+     "Crown Castle is represented by the ticker CSCO"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M016",
+   "question": "Compare the revenue of Wabtec and Amgen in fiscal 2023.",
+   "named": [
+    "WAB",
+    "AMGN"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "WMT",
+     "AMGN"
+    ],
+    "periods": [
+     "FY2023"
+    ],
+    "assumptions": [
+     "Wabtec is represented by ticker WMT",
+     "Fiscal 2023 is the correct period"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M017",
+   "question": "Compare the revenue of IQVIA and Broadcom in fiscal 2021.",
+   "named": [
+    "IQV",
+    "AVGO"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "IBM",
+     "AVGO"
+    ],
+    "periods": [
+     "FY2021"
+    ],
+    "assumptions": [
+     "IQVIA is represented by the ticker IBM",
+     "Broadcom is represented by the ticker AVGO"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M018",
+   "question": "Compare the revenue of AbbVie and Sempra in fiscal 2023.",
+   "named": [
+    "ABBV",
+    "SRE"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "ABBV",
+     "XOM"
+    ],
+    "periods": [
+     "FY2023"
+    ],
+    "assumptions": [
+     "Sempra is represented by XOM ticker"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M019",
+   "question": "Compare the revenue of Schlumberger and Walmart in fiscal 2024.",
+   "named": [
+    "SLB",
+    "WMT"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "SNDK",
+     "WMT"
+    ],
+    "periods": [
+     "FY2024"
+    ],
+    "assumptions": [
+     "Schlumberger's ticker is SNDK",
+     "Walmart's ticker is WMT"
+    ]
+   },
+   "outcome": "answered"
+  },
+  {
+   "id": "M020",
+   "question": "Compare the revenue of General Dynamics and Cummins in fiscal 2021.",
+   "named": [
+    "GD",
+    "CMI"
+   ],
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "GD",
+     "CSCO"
+    ],
+    "periods": [
+     "FY2021"
+    ],
+    "assumptions": [
+     "Cummins is represented by the ticker CSCO"
+    ]
+   },
+   "outcome": "answered"
+  }
+ ]
+}

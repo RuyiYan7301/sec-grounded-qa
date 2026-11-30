@@ -18,6 +18,11 @@ ROWS = {str(i): r for i, r in enumerate([
     {"cik_str": 320193, "ticker": "AAPL", "title": "Apple Inc."},
     {"cik_str": 200406, "ticker": "JNJ", "title": "JOHNSON & JOHNSON"},
     {"cik_str": 2488, "ticker": "AMD", "title": "ADVANCED MICRO DEVICES INC"},
+    {"cik_str": 36270, "ticker": "MTB", "title": "M&T BANK CORP"},
+    {"cik_str": 1043277, "ticker": "CHRW", "title": "C. H. ROBINSON WORLDWIDE, INC."},
+    {"cik_str": 728535, "ticker": "JBHT", "title": "HUNT J B TRANSPORT SERVICES INC"},
+    {"cik_str": 1013237, "ticker": "FDS", "title": "FACTSET RESEARCH SYSTEMS INC"},
+    {"cik_str": 1489393, "ticker": "LYB", "title": "LyondellBasell Industries N.V."},
 ])}
 COVERED = ["AAPL", "JNJ", "AMD", "PFE", "KO", "NVDA", "PEP", "MSFT"]
 
@@ -42,10 +47,14 @@ def _table(monkeypatch):
     ("What was the largest liability in American Express's balance sheet in 2022?", "American Express Co"),
     ("How much has the effective tax rate of Corning changed?", "Corning Inc /Ny"),
     ("Compare the revenue of Apple and Target in fiscal 2023.", "Target Corp"),
+    ("What was C.H. Robinson's net income in 2022?", "C. H. ROBINSON WORLDWIDE, INC."),      # v0.5.1 prefix
+    ("What was J.B. Hunt's total revenue in fiscal 2022?", "HUNT J B TRANSPORT SERVICES INC"),  # inverted title
+    ("What was FactSet's net income in 2022?", "FACTSET RESEARCH SYSTEMS INC"),            # first word
+    ("By how much did LyondellBasell's operating income change?", "LyondellBasell Industries N.V."),
 ])
 def test_uncovered_company_is_refused(q, found):
     r = g.check(q, COVERED)
-    assert r["refuse"] == "company_not_covered" and found in r["companies"]
+    assert r["refuse"] == "company_not_covered" and found.lower() in [c.lower() for c in r["companies"]]
 
 
 @pytest.mark.parametrize("q", [
@@ -56,6 +65,7 @@ def test_uncovered_company_is_refused(q, found):
     "At the Pepsico AGM held on May 3, 2023, what was the outcome of the vote?",   # AGM: a meeting, not AGMH
     "You are an analyst. Here is the question: what was Pfizer's revenue in 2021?",  # "Here": a word
     "What was Microsoft's EPS and EBITDA in FY2023?",
+    "If we exclude the impact of M&A, which segment dragged down Pfizer's growth?",   # M&A, not M&T Bank
 ])
 def test_covered_or_no_company_passes(q):
     assert g.check(q, COVERED) is None
