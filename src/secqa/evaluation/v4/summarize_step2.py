@@ -52,7 +52,9 @@ def group_of(it):
 
 def main():
     out = {}
-    for s in ("t1", "t2"):
+    for s in ("t1", "t2", "t3"):            # t3: 2c re-measurement on fresh questions (fixed engine)
+        if not (OUT / s).exists():
+            continue
         items = {it["id"]: it for it in load(s)}
         runs = {}
         for a in ARMS:

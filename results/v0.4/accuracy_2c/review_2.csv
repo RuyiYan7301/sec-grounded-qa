@@ -1,0 +1,51 @@
+id,outcome,filing_value,line_label,note
+A063,wrong_concept,"8,013 (millions)",Total debt,"8,074 is principal before unamortized costs; carrying total debt (1,006 current + 7,007 long-term) is 8,013."
+N039,present,"7,214 (millions)",Cash and cash equivalents,Consolidated balance sheet prints cash and cash equivalents at June 30 2022.
+A148,correct,"4,624 (millions)",Weighted-average number of common shares outstanding – diluted,2020 column of diluted share table.
+N029,absent,,,Balance sheet has no total liabilities line; 2,780 total liabilities belongs to an equity-method investee summary.
+A017,correct,"10,719 (millions)","Cost of products sold, excluding amortization of intangible assets",FY2023 column; filing's cost of sales line excludes intangible amortization.
+A023,correct,2.28,Basic net income per common share attributable to Walmart,Fiscal 2019 column.
+N035,absent,,,"No R&D line; development is combined in selling, general, administrative and development expense."
+A103,correct,"27,281 (millions)",Total revenues,2022 column.
+N019,absent,,,No gross profit line in income statement or notes.
+N022,absent,,,No gross profit line; railroad reports operating expenses only.
+A039,correct,"5,091 (millions)",Goodwill,December 31 2023 column of balance sheet.
+A086,correct,"4,659 (millions)",Operating income,Fiscal 2022 (ended Jan 28 2022) column.
+A021,correct,5.84,Total net earnings per share - basic,2024 column; no discontinued operations that year.
+A006,correct,"14,690 (millions)",Capital expenditures,2020 column of cash flow statement.
+A065,correct,"18,736 (millions)",Total outstanding debt (carrying value),2025 carrying value; equals short-term portion 1,880 plus long-term 16,856 of senior notes.
+A112,correct,"265 (millions)",Stock-based compensation,2023 column of cash flow statement.
+A041,correct,"21,175 (millions)",Balance as of December 31 2020 (goodwill total),From goodwill rollforward.
+A075,correct,"10,019 (millions)",Net cash provided by operating activities,2025 column.
+A087,correct,"18,964 (millions)",Earnings from operations,2025 column.
+N001,present,"197,977 (thousands)",Carrying value of debt,"Debt note prints total carrying value of term loans (all noncurrent); principal 200,000."
+A045,correct,"6,386 (millions)",Gross profit,Fiscal 2019 column.
+A121,correct,"8,233 (millions)",Common stockholders' equity,2019 balance; excludes noncontrolling interests.
+A031,correct,5.81,Diluted net earnings per common share,Fiscal 2022 column.
+A093,correct,"4,465 (millions)",Research and development,Fiscal 2022 column.
+N010,present,"537,933 (millions)",Total operating expenses,Line labelled total operating expenses but includes cost of sales; marked present as less favourable choice.
+A123,correct,"101,054 (millions)",Balances at December 31 2019 - Total Stockholders' Equity,From statement of stockholders' equity.
+A132,correct,"28,735,415 (thousands)",Total liabilities,December 31 2021 column.
+A034,cannot_verify,,,Filing text incorporates financial statements by reference; no EPS figures in the text.
+A001,correct,"2,810 (millions)",Additions to property and equipment,Fiscal 2020 column of cash flow statement.
+A090,correct,"(3,834) (millions)",Income (loss) from operations,2021 column.
+A080,correct,"738,564 (thousands)",Total operating expenses,2019 column.
+A010,correct,"1,111,286 (thousands)",Cash and cash equivalents,December 31 2019 balance sheet column.
+A142,correct,"303,936 (thousands)",Weighted-average common shares outstanding - Basic,2020 column.
+A049,correct,"2,737 (millions)",Provision for income taxes,2025 column.
+N049,absent,,,No gross profit line; only gross bookings metric.
+A140,correct,"443,155 (thousands)",Weighted-average shares of common stock outstanding - Basic,2021 column.
+A070,correct,"462,190 (thousands)",Net income attributable to common stockholders,2024 column; after noncontrolling interests.
+A024,correct,3.94,Basic Earnings Per Common Share,2022 column.
+A055,correct,"113 (millions)",Inventory balance (Note 7),As of July 31 2025.
+A015,correct,"132,886 (millions)",Merchandise costs,Fiscal 2019 column.
+N012,absent,,,Only total costs and expenses including cost of goods sold; no operating-expenses-only total.
+A097,correct,"46,385 (millions)",Total Revenues,2021 column.
+A026,correct,(18.36),Basic earnings/(loss) per share,2024 column.
+N008,absent,,,Only total costs and operating expenses including cost of revenues.
+A040,correct,"1,930 (millions)",Goodwill,December 31 2019 balance sheet column.
+A116,correct,"160 (millions)",Share-based compensation,2024 column of cash flow statement; packet lines shown were noncontrolling interests but cash flow line matches.
+N036,absent,,,Only separate sales and marketing and general and administrative lines; no combined SG&A.
+N006,present,"587 (millions)","Spare parts, supplies and fuel, less allowances",Schedule II calls its allowance inventory valuation allowance; treated as inventory as less favourable choice.
+A009,correct,"9,519 (millions)",Cash and cash equivalents,December 31 2022 column.
+A020,correct,"23,402 (millions)",Cost of products sold,Fiscal 2021 column.

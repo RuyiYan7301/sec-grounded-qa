@@ -1,0 +1,51 @@
+id,outcome,filing_value,line_label,note
+A104,correct,"6,098 (millions)","Selling, general and administrative expenses",Income statement 2020 column.
+N021,absent,,,No gross profit line; statement of earnings lists product and distribution costs and other operating expenses without a gross profit subtotal.
+A134,correct,"75,844 (millions)",TOTAL LIABILITIES,NEE consolidated balance sheet 2019 column (FPL balance sheet shows 35,790).
+N037,absent,,,No SG&A line; Duke reports Operation maintenance and other instead.
+A115,correct,"1,342,951 (thousands)",Share-based compensation expense,Cash flow statement fiscal 2021 column.
+A005,correct,"10,159 (millions)",Capital expenditures and investments,Cash flow capex line; label also covers investments but it is the company's only capex line.
+A110,correct,"203.6 (millions)",Stock-based compensation expense,Cash flow statement 2024 column.
+N017,absent,,,No SG&A line; FedEx lists expenses by nature (salaries, purchased transportation etc.).
+A019,correct,"60,421 (millions)",Cost of sales (total amounts presented in Statement of Earnings),Equals cost of goods sold 42041 + cost of services sold 18380; filing prints the total in hedge table.
+A096,correct,"1,214 (millions)",Research and development costs,2019 column; also in note 3 text.
+N041,absent,,,Only mention of research and development is narrative advocacy; no R&D expense figure.
+A102,correct,"42,879 (millions)",Total revenues,Income statement 2024 column.
+N040,absent,,,Only Total Operating Cost and Expenses (35291) which includes cost of products sold; that is CostsAndExpenses.
+A012,correct,"8,848 (millions)",Cash and cash equivalents,Balance sheet January 31 2025 column.
+N003,present,"15,383 (millions)","Cost of sales, exclusive of depreciation and amortization",Income statement prints a cost of sales line for 2020; excludes D&A but is the cost of sales line.
+A124,correct,"21,874 (millions)",Total assets,Balance sheet December 31 2020 column.
+A095,wrong_value,"14,277 (millions)",Research and development expense,System reports 0; income statement shows 14277 for fiscal 2021 (ended Jan 2 2022).
+A048,correct,"2,007 (millions)",Provision for income taxes,Consolidated income statement 2022 column.
+A147,correct,"1,046,691 (thousands)",Weighted-average shares used to compute net income per share - diluted,2025 column.
+N014,absent,,,No SG&A line; Duke reports Operation maintenance and other instead.
+A032,correct,12.11,Diluted,Earnings per share diluted 2022 column.
+A067,correct,"(22,440) (millions)",Net income (loss) attributable to ExxonMobil,2020 column.
+A078,correct,"8,519 (millions)",Net cash provided by operating activities,2022 column including discontinued operations total.
+A035,correct,"3,315.7 (millions)",Goodwill,Balance sheet September 29 2024 column.
+N007,absent,,,Amazon reports Marketing and General and administrative separately; no SG&A line.
+A120,correct,"(4,601) (millions)",Balance at December 31 2021 (total shareholders' equity (deficit)),Equity statement total column at 2021 year end.
+A108,correct,"8,007 (millions)","Selling, general and administrative expenses",Income statement 2021 column.
+A016,correct,"158,719 (millions)",Cost of products sold,2019 column; benefit costs (insurance claims) shown separately and not counted as cost of revenue.
+A018,correct,"13,936 (millions)",Cost of products sold,Income statement 2025 column.
+A030,correct,3.66,Diluted (net income per share attributable to CVS Health),2024 column.
+N026,absent,,,No research and development expense found anywhere in the filing.
+N013,absent,,,Intuit reports Selling and marketing and General and administrative separately; no SG&A line.
+N018,present,"37,700 (millions)",Total long-term debt,Debt note at Dec 31 2025 includes current portion (3412); net of current is 34288.
+A025,correct,1.38,Net income per share - basic,2024 column.
+A126,correct,"6,592.2 (millions)",Total assets,Balance sheet July 31 2019 column.
+A125,correct,"180,104 (millions)",Total assets,Balance sheet 2024 year-end column.
+A133,correct,"5,825 (millions)",Total liabilities,Balance sheet July 31 2020 column.
+A127,correct,"117,691 (millions)",Total assets (NEE Consolidated column),2019 segment table NEE Consolidated column; matches 2019 balance sheet in other filing.
+A068,wrong_concept,"1,765.8 (millions)",Net income attributable to American Tower Corporation common stockholders,1696.7 is NET INCOME including noncontrolling interests; attributable figure is 1765.8.
+N030,absent,,,No gross profit line in statement of earnings; gross profit only mentioned for equity investees.
+N046,present,"28,768 (millions)",Total operating revenues,Consolidated statements of operations 2022 column.
+N005,absent,,,"No inventory on balance sheet; 'inventory' appears only in product descriptions."
+N011,absent,,,Balance sheet shows Total current liabilities and Total other liabilities but no total liabilities line; would need a sum.
+N044,present,"22,278.8 (millions)",Total operating expenses,Fiscal 2020 consolidated; includes product and distribution costs so arguably CostsAndExpenses; chose less favourable.
+A149,correct,"1,356.4 (millions)",Diluted shares,2025 column.
+A042,correct,"21,250 (millions)",Gross margin,Fiscal 2025 (ended Jan 31 2025) column.
+N034,present,"20,956 (millions)",OPERATING REVENUES,NEE consolidated statements of income 2022 column.
+A144,correct,"4,142 (millions)",Weighted-average shares outstanding (diluted),2020 column.
+A100,correct,"4,478.5 (millions)",Total revenue,2019 column.
+A084,correct,"1,989,114 (thousands)",Total operating expenses,2024 column; excludes cost of revenue.

@@ -1,0 +1,5244 @@
+{
+ "args": {
+  "data": "data/eval/v0.4/qa_fresh_2608.json",
+  "adapter": "runs/grpo_hard_lr1e-5/checkpoint-150",
+  "base_adapter": "runs/sft_hint_r16_lr2e-4/checkpoint-480",
+  "prompt": "short",
+  "out": "results/v0.4/step2/t3/plans_R.json",
+  "limit": null,
+  "batch": 16,
+  "decoding": "constrained"
+ },
+ "summary": {
+  "items": 160,
+  "plan_valid": 160,
+  "repaired": 0,
+  "executor_error": 0,
+  "plan_match": 160,
+  "execution_correct": 160,
+  "answerable": 160,
+  "refused_answerable": 0,
+  "median_seconds_per_plan_batched": 0.21375108125005227,
+  "gpu_peak_gb": 3.54,
+  "by_kind": {
+   "absolute_change": [
+    20,
+    20
+   ],
+   "cross_company_comparison": [
+    20,
+    20
+   ],
+   "fact_lookup": [
+    40,
+    40
+   ],
+   "multi_period_lookup": [
+    16,
+    16
+   ],
+   "percent_change": [
+    24,
+    24
+   ],
+   "percentage_point_change": [
+    16,
+    16
+   ],
+   "ratio": [
+    12,
+    12
+   ],
+   "restated_value_lookup": [
+    12,
+    12
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "V4-2608-001",
+   "question": "What was PepsiCo's stock-based compensation expense in fiscal 2021?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"share_based_compensation\", \"companies\": [\"PEP\"], \"periods\": [\"FY2021\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "share_based_compensation",
+    "companies": [
+     "PEP"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "share_based_compensation",
+    "companies": [
+     "PEP"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-002",
+   "question": "How much was Home Depot's diluted earnings per share in FY2022?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"eps_diluted\", \"companies\": [\"HD\"], \"periods\": [\"FY2022\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "eps_diluted",
+    "companies": [
+     "HD"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "eps_diluted",
+    "companies": [
+     "HD"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-003",
+   "question": "Report CVS Health's basic earnings per share for fiscal year 2020.",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"eps_basic\", \"companies\": [\"CVS\"], \"periods\": [\"FY2020\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "eps_basic",
+    "companies": [
+     "CVS"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "eps_basic",
+    "companies": [
+     "CVS"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-004",
+   "question": "Report American Tower's total liabilities as of the end of fiscal year 2020.",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"total_liabilities\", \"companies\": [\"AMT\"], \"periods\": [\"FY2020\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "total_liabilities",
+    "companies": [
+     "AMT"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "total_liabilities",
+    "companies": [
+     "AMT"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-005",
+   "question": "What was Merck's net cash from operating activities in fiscal 2023?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"operating_cash_flow\", \"companies\": [\"MRK\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "operating_cash_flow",
+    "companies": [
+     "MRK"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "operating_cash_flow",
+    "companies": [
+     "MRK"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-006",
+   "question": "Report Boeing's diluted earnings per share for fiscal year 2025.",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"eps_diluted\", \"companies\": [\"BA\"], \"periods\": [\"FY2025\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "eps_diluted",
+    "companies": [
+     "BA"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "eps_diluted",
+    "companies": [
+     "BA"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-007",
+   "question": "What was Costco's selling, general and administrative expense in fiscal 2022?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"selling_general_administrative\", \"companies\": [\"COST\"], \"periods\": [\"FY2022\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "selling_general_administrative",
+    "companies": [
+     "COST"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "selling_general_administrative",
+    "companies": [
+     "COST"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-008",
+   "question": "Report Netflix's cash and cash equivalents as of the end of fiscal year 2020.",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"cash_and_equivalents\", \"companies\": [\"NFLX\"], \"periods\": [\"FY2020\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "cash_and_equivalents",
+    "companies": [
+     "NFLX"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "cash_and_equivalents",
+    "companies": [
+     "NFLX"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-009",
+   "question": "What was Duke Energy's free cash flow in fiscal 2021?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"free_cash_flow\", \"companies\": [\"DUK\"], \"periods\": [\"FY2021\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "free_cash_flow",
+    "companies": [
+     "DUK"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "free_cash_flow",
+    "companies": [
+     "DUK"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-010",
+   "question": "What was AbbVie's weighted-average basic shares outstanding in fiscal 2025?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"weighted_shares_basic\", \"companies\": [\"ABBV\"], \"periods\": [\"FY2025\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "weighted_shares_basic",
+    "companies": [
+     "ABBV"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "weighted_shares_basic",
+    "companies": [
+     "ABBV"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-011",
+   "question": "What was Dell Technologies's income tax expense in fiscal 2025?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"income_tax_expense\", \"companies\": [\"DELL\"], \"periods\": [\"FY2025\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "income_tax_expense",
+    "companies": [
+     "DELL"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "income_tax_expense",
+    "companies": [
+     "DELL"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-012",
+   "question": "How much was 3M's selling, general and administrative expense in FY2025?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"selling_general_administrative\", \"companies\": [\"MMM\"], \"periods\": [\"FY2025\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "selling_general_administrative",
+    "companies": [
+     "MMM"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "selling_general_administrative",
+    "companies": [
+     "MMM"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-013",
+   "question": "What was Eli Lilly's weighted-average basic shares outstanding in fiscal 2022?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"weighted_shares_basic\", \"companies\": [\"LLY\"], \"periods\": [\"FY2022\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "weighted_shares_basic",
+    "companies": [
+     "LLY"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "weighted_shares_basic",
+    "companies": [
+     "LLY"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-014",
+   "question": "Report RTX's cash and cash equivalents as of the end of fiscal year 2022.",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"cash_and_equivalents\", \"companies\": [\"RTX\"], \"periods\": [\"FY2022\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "cash_and_equivalents",
+    "companies": [
+     "RTX"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "cash_and_equivalents",
+    "companies": [
+     "RTX"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-015",
+   "question": "What was Palantir Technologies's total assets at the end of fiscal 2024?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"total_assets\", \"companies\": [\"PLTR\"], \"periods\": [\"FY2024\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "PLTR"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "PLTR"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-016",
+   "question": "How much was Salesforce's free cash flow in FY2024?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"free_cash_flow\", \"companies\": [\"CRM\"], \"periods\": [\"FY2024\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "free_cash_flow",
+    "companies": [
+     "CRM"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "free_cash_flow",
+    "companies": [
+     "CRM"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.224
+  },
+  {
+   "id": "V4-2608-017",
+   "question": "What was Costco's free cash flow in fiscal 2024?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"free_cash_flow\", \"companies\": [\"COST\"], \"periods\": [\"FY2024\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "free_cash_flow",
+    "companies": [
+     "COST"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "free_cash_flow",
+    "companies": [
+     "COST"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-018",
+   "question": "What was Medtronic's weighted-average basic shares outstanding in fiscal 2023?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"weighted_shares_basic\", \"companies\": [\"MDT\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "weighted_shares_basic",
+    "companies": [
+     "MDT"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "weighted_shares_basic",
+    "companies": [
+     "MDT"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-019",
+   "question": "What was General Motors's total stockholders' equity at the end of fiscal 2020?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"stockholders_equity\", \"companies\": [\"GM\"], \"periods\": [\"FY2020\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "stockholders_equity",
+    "companies": [
+     "GM"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "stockholders_equity",
+    "companies": [
+     "GM"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-020",
+   "question": "How much was Lowe's's stock-based compensation expense in FY2021?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"share_based_compensation\", \"companies\": [\"LOW\"], \"periods\": [\"FY2021\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "share_based_compensation",
+    "companies": [
+     "LOW"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "share_based_compensation",
+    "companies": [
+     "LOW"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-021",
+   "question": "What was Arista Networks's cash and cash equivalents at the end of fiscal 2023?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"cash_and_equivalents\", \"companies\": [\"ANET\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "cash_and_equivalents",
+    "companies": [
+     "ANET"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "cash_and_equivalents",
+    "companies": [
+     "ANET"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-022",
+   "question": "What was General Dynamics's net income attributable to the company in fiscal 2019?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"net_income\", \"companies\": [\"GD\"], \"periods\": [\"FY2019\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "net_income",
+    "companies": [
+     "GD"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "net_income",
+    "companies": [
+     "GD"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-023",
+   "question": "What was Verizon's cash and cash equivalents at the end of fiscal 2020?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"cash_and_equivalents\", \"companies\": [\"VZ\"], \"periods\": [\"FY2020\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "cash_and_equivalents",
+    "companies": [
+     "VZ"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "cash_and_equivalents",
+    "companies": [
+     "VZ"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-024",
+   "question": "What was IBM's goodwill at the end of fiscal 2022?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"goodwill\", \"companies\": [\"IBM\"], \"periods\": [\"FY2022\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "goodwill",
+    "companies": [
+     "IBM"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "goodwill",
+    "companies": [
+     "IBM"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-025",
+   "question": "Report General Dynamics's cash and cash equivalents as of the end of fiscal year 2025.",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"cash_and_equivalents\", \"companies\": [\"GD\"], \"periods\": [\"FY2025\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "cash_and_equivalents",
+    "companies": [
+     "GD"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "cash_and_equivalents",
+    "companies": [
+     "GD"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-026",
+   "question": "Report Dell Technologies's net cash from operating activities for fiscal year 2020.",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"operating_cash_flow\", \"companies\": [\"DELL\"], \"periods\": [\"FY2020\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "operating_cash_flow",
+    "companies": [
+     "DELL"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "operating_cash_flow",
+    "companies": [
+     "DELL"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-027",
+   "question": "How much was Medtronic's stock-based compensation expense in FY2022?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"share_based_compensation\", \"companies\": [\"MDT\"], \"periods\": [\"FY2022\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "share_based_compensation",
+    "companies": [
+     "MDT"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "share_based_compensation",
+    "companies": [
+     "MDT"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-028",
+   "question": "What was Union Pacific's income tax expense in fiscal 2023?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"income_tax_expense\", \"companies\": [\"UNP\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "income_tax_expense",
+    "companies": [
+     "UNP"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "income_tax_expense",
+    "companies": [
+     "UNP"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-029",
+   "question": "What was Comcast's operating income in fiscal 2022?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"operating_income\", \"companies\": [\"CMCSA\"], \"periods\": [\"FY2022\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "operating_income",
+    "companies": [
+     "CMCSA"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "operating_income",
+    "companies": [
+     "CMCSA"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-030",
+   "question": "How much was United Parcel Service's weighted-average basic shares outstanding in FY2025?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"weighted_shares_basic\", \"companies\": [\"UPS\"], \"periods\": [\"FY2025\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "weighted_shares_basic",
+    "companies": [
+     "UPS"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "weighted_shares_basic",
+    "companies": [
+     "UPS"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-031",
+   "question": "What was Southern's weighted-average basic shares outstanding in fiscal 2023?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"weighted_shares_basic\", \"companies\": [\"SO\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "weighted_shares_basic",
+    "companies": [
+     "SO"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "weighted_shares_basic",
+    "companies": [
+     "SO"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-032",
+   "question": "Report Netflix's diluted earnings per share for fiscal year 2019.",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"eps_diluted\", \"companies\": [\"NFLX\"], \"periods\": [\"FY2019\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "eps_diluted",
+    "companies": [
+     "NFLX"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "eps_diluted",
+    "companies": [
+     "NFLX"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.188
+  },
+  {
+   "id": "V4-2608-033",
+   "question": "How much was United Parcel Service's diluted earnings per share in FY2019?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"eps_diluted\", \"companies\": [\"UPS\"], \"periods\": [\"FY2019\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "eps_diluted",
+    "companies": [
+     "UPS"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "eps_diluted",
+    "companies": [
+     "UPS"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-034",
+   "question": "How much was Tesla's total operating expenses in FY2025?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"operating_expenses\", \"companies\": [\"TSLA\"], \"periods\": [\"FY2025\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "operating_expenses",
+    "companies": [
+     "TSLA"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "operating_expenses",
+    "companies": [
+     "TSLA"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-035",
+   "question": "What was GE Aerospace's goodwill at the end of fiscal 2022?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"goodwill\", \"companies\": [\"GE\"], \"periods\": [\"FY2022\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "goodwill",
+    "companies": [
+     "GE"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "goodwill",
+    "companies": [
+     "GE"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-036",
+   "question": "How much was PepsiCo's operating income in FY2023?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"operating_income\", \"companies\": [\"PEP\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "operating_income",
+    "companies": [
+     "PEP"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "operating_income",
+    "companies": [
+     "PEP"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-037",
+   "question": "What was Booking's weighted-average diluted shares outstanding in fiscal 2025?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"weighted_shares_diluted\", \"companies\": [\"BKNG\"], \"periods\": [\"FY2025\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "weighted_shares_diluted",
+    "companies": [
+     "BKNG"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "weighted_shares_diluted",
+    "companies": [
+     "BKNG"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-038",
+   "question": "Report AbbVie's net income attributable to the company for fiscal year 2023.",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"net_income\", \"companies\": [\"ABBV\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "net_income",
+    "companies": [
+     "ABBV"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "net_income",
+    "companies": [
+     "ABBV"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-039",
+   "question": "How much was Johnson & Johnson's free cash flow in FY2021?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"free_cash_flow\", \"companies\": [\"JNJ\"], \"periods\": [\"FY2021\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "free_cash_flow",
+    "companies": [
+     "JNJ"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "free_cash_flow",
+    "companies": [
+     "JNJ"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-040",
+   "question": "How much was UnitedHealth Group's operating income in FY2023?",
+   "raw": "{\"intent\": \"fact_lookup\", \"metric\": \"operating_income\", \"companies\": [\"UNH\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "fact_lookup",
+    "metric": "operating_income",
+    "companies": [
+     "UNH"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "fact_lookup",
+    "metric": "operating_income",
+    "companies": [
+     "UNH"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-041",
+   "question": "Compare Amazon's and Merck's income tax expense for fiscal 2019.",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"income_tax_expense\", \"companies\": [\"AMZN\", \"MRK\"], \"periods\": [\"FY2019\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "income_tax_expense",
+    "companies": [
+     "AMZN",
+     "MRK"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "income_tax_expense",
+    "companies": [
+     "AMZN",
+     "MRK"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-042",
+   "question": "Which was larger in fiscal 2024, Starbucks's or Walmart's income tax expense, and by how much?",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"income_tax_expense\", \"companies\": [\"SBUX\", \"WMT\"], \"periods\": [\"FY2024\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "income_tax_expense",
+    "companies": [
+     "SBUX",
+     "WMT"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "income_tax_expense",
+    "companies": [
+     "SBUX",
+     "WMT"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-043",
+   "question": "Compare AbbVie's and Palantir Technologies's goodwill for fiscal 2022.",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"goodwill\", \"companies\": [\"ABBV\", \"PLTR\"], \"periods\": [\"FY2022\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "goodwill",
+    "companies": [
+     "ABBV",
+     "PLTR"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "goodwill",
+    "companies": [
+     "ABBV",
+     "PLTR"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-044",
+   "question": "Which was larger in fiscal 2023, Texas Instruments's or ExxonMobil's net income attributable to the company, and by how much?",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"net_income\", \"companies\": [\"TXN\", \"XOM\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "net_income",
+    "companies": [
+     "TXN",
+     "XOM"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "net_income",
+    "companies": [
+     "TXN",
+     "XOM"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-045",
+   "question": "Compare FedEx's and Union Pacific's stock-based compensation expense for fiscal 2019.",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"share_based_compensation\", \"companies\": [\"FDX\", \"UNP\"], \"periods\": [\"FY2019\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "share_based_compensation",
+    "companies": [
+     "FDX",
+     "UNP"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "share_based_compensation",
+    "companies": [
+     "FDX",
+     "UNP"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-046",
+   "question": "Compare AbbVie's and Coca-Cola's net income attributable to the company for fiscal 2021.",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"net_income\", \"companies\": [\"ABBV\", \"KO\"], \"periods\": [\"FY2021\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "net_income",
+    "companies": [
+     "ABBV",
+     "KO"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "net_income",
+    "companies": [
+     "ABBV",
+     "KO"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-047",
+   "question": "Which was larger in fiscal 2025, AbbVie's or Bristol Myers Squibb's income tax expense, and by how much?",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"income_tax_expense\", \"companies\": [\"ABBV\", \"BMY\"], \"periods\": [\"FY2025\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "income_tax_expense",
+    "companies": [
+     "ABBV",
+     "BMY"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "income_tax_expense",
+    "companies": [
+     "ABBV",
+     "BMY"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-048",
+   "question": "Compare Coca-Cola's and Texas Instruments's goodwill for fiscal 2023.",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"goodwill\", \"companies\": [\"KO\", \"TXN\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "goodwill",
+    "companies": [
+     "KO",
+     "TXN"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "goodwill",
+    "companies": [
+     "KO",
+     "TXN"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.2
+  },
+  {
+   "id": "V4-2608-049",
+   "question": "Which was larger in fiscal 2024, Booking's or United Parcel Service's operating income, and by how much?",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"operating_income\", \"companies\": [\"BKNG\", \"UPS\"], \"periods\": [\"FY2024\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "operating_income",
+    "companies": [
+     "BKNG",
+     "UPS"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "operating_income",
+    "companies": [
+     "BKNG",
+     "UPS"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-050",
+   "question": "Which was larger in fiscal 2020, Comcast's or Netflix's total stockholders' equity, and by how much?",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"stockholders_equity\", \"companies\": [\"CMCSA\", \"NFLX\"], \"periods\": [\"FY2020\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "stockholders_equity",
+    "companies": [
+     "CMCSA",
+     "NFLX"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "stockholders_equity",
+    "companies": [
+     "CMCSA",
+     "NFLX"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-051",
+   "question": "Compare Amazon's and UnitedHealth Group's net income attributable to the company for fiscal 2021.",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"net_income\", \"companies\": [\"AMZN\", \"UNH\"], \"periods\": [\"FY2021\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "net_income",
+    "companies": [
+     "AMZN",
+     "UNH"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "net_income",
+    "companies": [
+     "AMZN",
+     "UNH"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-052",
+   "question": "Compare Arista Networks's and Medtronic's income tax expense for fiscal 2024.",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"income_tax_expense\", \"companies\": [\"ANET\", \"MDT\"], \"periods\": [\"FY2024\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "income_tax_expense",
+    "companies": [
+     "ANET",
+     "MDT"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "income_tax_expense",
+    "companies": [
+     "ANET",
+     "MDT"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-053",
+   "question": "Which was larger in fiscal 2025, GE Vernova's or Netflix's revenue, and by how much?",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"revenue\", \"companies\": [\"GEV\", \"NFLX\"], \"periods\": [\"FY2025\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "GEV",
+     "NFLX"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "revenue",
+    "companies": [
+     "GEV",
+     "NFLX"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-054",
+   "question": "Which was larger in fiscal 2022, McDonald's's or Meta Platforms's goodwill, and by how much?",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"goodwill\", \"companies\": [\"MCD\", \"META\"], \"periods\": [\"FY2022\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "goodwill",
+    "companies": [
+     "MCD",
+     "META"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "goodwill",
+    "companies": [
+     "MCD",
+     "META"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-055",
+   "question": "Compare Arista Networks's and Coca-Cola's total assets for fiscal 2023.",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"total_assets\", \"companies\": [\"ANET\", \"KO\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "total_assets",
+    "companies": [
+     "ANET",
+     "KO"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "total_assets",
+    "companies": [
+     "ANET",
+     "KO"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-056",
+   "question": "Which was larger in fiscal 2023, Boeing's or Comcast's income tax expense, and by how much?",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"income_tax_expense\", \"companies\": [\"BA\", \"CMCSA\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "income_tax_expense",
+    "companies": [
+     "BA",
+     "CMCSA"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "income_tax_expense",
+    "companies": [
+     "BA",
+     "CMCSA"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-057",
+   "question": "Which was larger in fiscal 2023, Palo Alto Networks's or Union Pacific's stock-based compensation expense, and by how much?",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"share_based_compensation\", \"companies\": [\"PANW\", \"UNP\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "share_based_compensation",
+    "companies": [
+     "PANW",
+     "UNP"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "share_based_compensation",
+    "companies": [
+     "PANW",
+     "UNP"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-058",
+   "question": "Which was larger in fiscal 2020, Danaher's or RTX's operating income, and by how much?",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"operating_income\", \"companies\": [\"DHR\", \"RTX\"], \"periods\": [\"FY2020\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "operating_income",
+    "companies": [
+     "DHR",
+     "RTX"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "operating_income",
+    "companies": [
+     "DHR",
+     "RTX"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-059",
+   "question": "Which was larger in fiscal 2022, Dell Technologies's or Medtronic's cost of revenue, and by how much?",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"cost_of_revenue\", \"companies\": [\"DELL\", \"MDT\"], \"periods\": [\"FY2022\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "cost_of_revenue",
+    "companies": [
+     "DELL",
+     "MDT"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "cost_of_revenue",
+    "companies": [
+     "DELL",
+     "MDT"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-060",
+   "question": "Which was larger in fiscal 2020, Intuit's or United Parcel Service's income tax expense, and by how much?",
+   "raw": "{\"intent\": \"cross_company_comparison\", \"metric\": \"income_tax_expense\", \"companies\": [\"INTU\", \"UPS\"], \"periods\": [\"FY2020\"]}",
+   "plan": {
+    "intent": "cross_company_comparison",
+    "metric": "income_tax_expense",
+    "companies": [
+     "INTU",
+     "UPS"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "cross_company_comparison",
+    "metric": "income_tax_expense",
+    "companies": [
+     "INTU",
+     "UPS"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-061",
+   "question": "What was the dollar change in Philip Morris International's total liabilities between FY2023 and FY2024?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"total_liabilities\", \"companies\": [\"PM\"], \"periods\": [\"FY2023\", \"FY2024\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "total_liabilities",
+    "companies": [
+     "PM"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "total_liabilities",
+    "companies": [
+     "PM"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-062",
+   "question": "What was the dollar change in Philip Morris International's research and development expense between FY2021 and FY2022?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"research_and_development\", \"companies\": [\"PM\"], \"periods\": [\"FY2021\", \"FY2022\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "research_and_development",
+    "companies": [
+     "PM"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "research_and_development",
+    "companies": [
+     "PM"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-063",
+   "question": "What was the dollar change in Sandisk's inventory between FY2024 and FY2025?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"inventory\", \"companies\": [\"SNDK\"], \"periods\": [\"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "inventory",
+    "companies": [
+     "SNDK"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "inventory",
+    "companies": [
+     "SNDK"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-064",
+   "question": "By how much did T-Mobile US's total assets change from fiscal 2023 to fiscal 2024?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"total_assets\", \"companies\": [\"TMUS\"], \"periods\": [\"FY2023\", \"FY2024\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "total_assets",
+    "companies": [
+     "TMUS"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "total_assets",
+    "companies": [
+     "TMUS"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.198
+  },
+  {
+   "id": "V4-2608-065",
+   "question": "What was the dollar change in Alphabet's net income attributable to the company between FY2023 and FY2024?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"net_income\", \"companies\": [\"GOOGL\"], \"periods\": [\"FY2023\", \"FY2024\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "net_income",
+    "companies": [
+     "GOOGL"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "net_income",
+    "companies": [
+     "GOOGL"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-066",
+   "question": "What was the dollar change in Coca-Cola's total assets between FY2020 and FY2021?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"total_assets\", \"companies\": [\"KO\"], \"periods\": [\"FY2020\", \"FY2021\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "total_assets",
+    "companies": [
+     "KO"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "total_assets",
+    "companies": [
+     "KO"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-067",
+   "question": "By how much did McDonald's's goodwill change from fiscal 2024 to fiscal 2025?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"goodwill\", \"companies\": [\"MCD\"], \"periods\": [\"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "goodwill",
+    "companies": [
+     "MCD"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "goodwill",
+    "companies": [
+     "MCD"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-068",
+   "question": "By how much did McDonald's's goodwill change from fiscal 2023 to fiscal 2024?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"goodwill\", \"companies\": [\"MCD\"], \"periods\": [\"FY2023\", \"FY2024\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "goodwill",
+    "companies": [
+     "MCD"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "goodwill",
+    "companies": [
+     "MCD"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-069",
+   "question": "What was the dollar change in Pfizer's goodwill between FY2023 and FY2024?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"goodwill\", \"companies\": [\"PFE\"], \"periods\": [\"FY2023\", \"FY2024\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "goodwill",
+    "companies": [
+     "PFE"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "goodwill",
+    "companies": [
+     "PFE"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-070",
+   "question": "By how much did Palantir Technologies's total assets change from fiscal 2022 to fiscal 2023?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"total_assets\", \"companies\": [\"PLTR\"], \"periods\": [\"FY2022\", \"FY2023\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "total_assets",
+    "companies": [
+     "PLTR"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "total_assets",
+    "companies": [
+     "PLTR"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-071",
+   "question": "By how much did Palantir Technologies's income tax expense change from fiscal 2022 to fiscal 2023?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"income_tax_expense\", \"companies\": [\"PLTR\"], \"periods\": [\"FY2022\", \"FY2023\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "income_tax_expense",
+    "companies": [
+     "PLTR"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "income_tax_expense",
+    "companies": [
+     "PLTR"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-072",
+   "question": "What was the dollar change in UnitedHealth Group's net cash from operating activities between FY2021 and FY2022?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"operating_cash_flow\", \"companies\": [\"UNH\"], \"periods\": [\"FY2021\", \"FY2022\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_cash_flow",
+    "companies": [
+     "UNH"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "operating_cash_flow",
+    "companies": [
+     "UNH"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-073",
+   "question": "What was the dollar change in Coca-Cola's stock-based compensation expense between FY2021 and FY2022?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"share_based_compensation\", \"companies\": [\"KO\"], \"periods\": [\"FY2021\", \"FY2022\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "share_based_compensation",
+    "companies": [
+     "KO"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "share_based_compensation",
+    "companies": [
+     "KO"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-074",
+   "question": "By how much did Philip Morris International's inventory change from fiscal 2020 to fiscal 2021?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"inventory\", \"companies\": [\"PM\"], \"periods\": [\"FY2020\", \"FY2021\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "inventory",
+    "companies": [
+     "PM"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "inventory",
+    "companies": [
+     "PM"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-075",
+   "question": "What was the dollar change in Palo Alto Networks's total operating expenses between FY2022 and FY2023?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"operating_expenses\", \"companies\": [\"PANW\"], \"periods\": [\"FY2022\", \"FY2023\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_expenses",
+    "companies": [
+     "PANW"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "operating_expenses",
+    "companies": [
+     "PANW"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-076",
+   "question": "What was the dollar change in Alphabet's stock-based compensation expense between FY2021 and FY2022?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"share_based_compensation\", \"companies\": [\"GOOGL\"], \"periods\": [\"FY2021\", \"FY2022\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "share_based_compensation",
+    "companies": [
+     "GOOGL"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "share_based_compensation",
+    "companies": [
+     "GOOGL"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-077",
+   "question": "By how much did ServiceNow's operating income change from fiscal 2020 to fiscal 2021?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"operating_income\", \"companies\": [\"NOW\"], \"periods\": [\"FY2020\", \"FY2021\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "operating_income",
+    "companies": [
+     "NOW"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "operating_income",
+    "companies": [
+     "NOW"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-078",
+   "question": "What was the dollar change in Eli Lilly's total assets between FY2021 and FY2022?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"total_assets\", \"companies\": [\"LLY\"], \"periods\": [\"FY2021\", \"FY2022\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "total_assets",
+    "companies": [
+     "LLY"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "total_assets",
+    "companies": [
+     "LLY"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-079",
+   "question": "What was the dollar change in Coca-Cola's cash and cash equivalents between FY2021 and FY2022?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"cash_and_equivalents\", \"companies\": [\"KO\"], \"periods\": [\"FY2021\", \"FY2022\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "cash_and_equivalents",
+    "companies": [
+     "KO"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "cash_and_equivalents",
+    "companies": [
+     "KO"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-080",
+   "question": "What was the dollar change in PepsiCo's cost of revenue between FY2024 and FY2025?",
+   "raw": "{\"intent\": \"absolute_change\", \"metric\": \"cost_of_revenue\", \"companies\": [\"PEP\"], \"periods\": [\"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "absolute_change",
+    "metric": "cost_of_revenue",
+    "companies": [
+     "PEP"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "absolute_change",
+    "metric": "cost_of_revenue",
+    "companies": [
+     "PEP"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.227
+  },
+  {
+   "id": "V4-2608-081",
+   "question": "What was the year-over-year percent change in Uber's net income attributable to the company in fiscal 2023?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"net_income\", \"companies\": [\"UBER\"], \"periods\": [\"FY2022\", \"FY2023\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "net_income",
+    "companies": [
+     "UBER"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "net_income",
+    "companies": [
+     "UBER"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "not_meaningful",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-082",
+   "question": "What was the year-over-year percent change in Lowe's's total stockholders' equity in fiscal 2023?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"stockholders_equity\", \"companies\": [\"LOW\"], \"periods\": [\"FY2022\", \"FY2023\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "stockholders_equity",
+    "companies": [
+     "LOW"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "stockholders_equity",
+    "companies": [
+     "LOW"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "not_meaningful",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-083",
+   "question": "By what percentage did Dell Technologies's operating income change from fiscal 2019 to fiscal 2020?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"operating_income\", \"companies\": [\"DELL\"], \"periods\": [\"FY2019\", \"FY2020\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "operating_income",
+    "companies": [
+     "DELL"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "operating_income",
+    "companies": [
+     "DELL"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "not_meaningful",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-084",
+   "question": "What was the year-over-year percent change in GE Vernova's net cash from operating activities in fiscal 2023?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"operating_cash_flow\", \"companies\": [\"GEV\"], \"periods\": [\"FY2022\", \"FY2023\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "operating_cash_flow",
+    "companies": [
+     "GEV"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "operating_cash_flow",
+    "companies": [
+     "GEV"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "not_meaningful",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-085",
+   "question": "What was the year-over-year percent change in Altria's diluted earnings per share in fiscal 2020?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"eps_diluted\", \"companies\": [\"MO\"], \"periods\": [\"FY2019\", \"FY2020\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "eps_diluted",
+    "companies": [
+     "MO"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "eps_diluted",
+    "companies": [
+     "MO"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "not_meaningful",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-086",
+   "question": "By what percentage did IBM's income tax expense change from fiscal 2020 to fiscal 2021?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"income_tax_expense\", \"companies\": [\"IBM\"], \"periods\": [\"FY2020\", \"FY2021\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "income_tax_expense",
+    "companies": [
+     "IBM"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "income_tax_expense",
+    "companies": [
+     "IBM"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "not_meaningful",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-087",
+   "question": "What was the year-over-year percent change in Tesla's goodwill in fiscal 2022?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"goodwill\", \"companies\": [\"TSLA\"], \"periods\": [\"FY2021\", \"FY2022\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "goodwill",
+    "companies": [
+     "TSLA"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "goodwill",
+    "companies": [
+     "TSLA"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-088",
+   "question": "By what percentage did Netflix's research and development expense change from fiscal 2020 to fiscal 2021?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"research_and_development\", \"companies\": [\"NFLX\"], \"periods\": [\"FY2020\", \"FY2021\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "research_and_development",
+    "companies": [
+     "NFLX"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "research_and_development",
+    "companies": [
+     "NFLX"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-089",
+   "question": "By what percentage did Palo Alto Networks's total stockholders' equity change from fiscal 2021 to fiscal 2022?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"stockholders_equity\", \"companies\": [\"PANW\"], \"periods\": [\"FY2021\", \"FY2022\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "stockholders_equity",
+    "companies": [
+     "PANW"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "stockholders_equity",
+    "companies": [
+     "PANW"
+    ],
+    "periods": [
+     "FY2021",
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-090",
+   "question": "What was the year-over-year percent change in Walt Disney's inventory in fiscal 2025?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"inventory\", \"companies\": [\"DIS\"], \"periods\": [\"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "inventory",
+    "companies": [
+     "DIS"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "inventory",
+    "companies": [
+     "DIS"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-091",
+   "question": "By what percentage did Lam Research's total assets change from fiscal 2024 to fiscal 2025?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"total_assets\", \"companies\": [\"LRCX\"], \"periods\": [\"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "total_assets",
+    "companies": [
+     "LRCX"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "total_assets",
+    "companies": [
+     "LRCX"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-092",
+   "question": "By what percentage did Dell Technologies's goodwill change from fiscal 2022 to fiscal 2023?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"goodwill\", \"companies\": [\"DELL\"], \"periods\": [\"FY2022\", \"FY2023\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "goodwill",
+    "companies": [
+     "DELL"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "goodwill",
+    "companies": [
+     "DELL"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-093",
+   "question": "What was the year-over-year percent change in Intuitive Surgical's total operating expenses in fiscal 2020?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"operating_expenses\", \"companies\": [\"ISRG\"], \"periods\": [\"FY2019\", \"FY2020\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "operating_expenses",
+    "companies": [
+     "ISRG"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "operating_expenses",
+    "companies": [
+     "ISRG"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-094",
+   "question": "What was the year-over-year percent change in Pfizer's diluted earnings per share in fiscal 2020?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"eps_diluted\", \"companies\": [\"PFE\"], \"periods\": [\"FY2019\", \"FY2020\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "eps_diluted",
+    "companies": [
+     "PFE"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "eps_diluted",
+    "companies": [
+     "PFE"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-095",
+   "question": "What was the year-over-year percent change in RTX's net income attributable to the company in fiscal 2020?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"net_income\", \"companies\": [\"RTX\"], \"periods\": [\"FY2019\", \"FY2020\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "net_income",
+    "companies": [
+     "RTX"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "net_income",
+    "companies": [
+     "RTX"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-096",
+   "question": "By what percentage did Lam Research's revenue change from fiscal 2020 to fiscal 2021?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"revenue\", \"companies\": [\"LRCX\"], \"periods\": [\"FY2020\", \"FY2021\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "revenue",
+    "companies": [
+     "LRCX"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "revenue",
+    "companies": [
+     "LRCX"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.214
+  },
+  {
+   "id": "V4-2608-097",
+   "question": "By what percentage did UnitedHealth Group's selling, general and administrative expense change from fiscal 2023 to fiscal 2024?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"selling_general_administrative\", \"companies\": [\"UNH\"], \"periods\": [\"FY2023\", \"FY2024\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "selling_general_administrative",
+    "companies": [
+     "UNH"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "selling_general_administrative",
+    "companies": [
+     "UNH"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-098",
+   "question": "What was the year-over-year percent change in GE Vernova's cost of revenue in fiscal 2025?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"cost_of_revenue\", \"companies\": [\"GEV\"], \"periods\": [\"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "cost_of_revenue",
+    "companies": [
+     "GEV"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "cost_of_revenue",
+    "companies": [
+     "GEV"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-099",
+   "question": "What was the year-over-year percent change in Verizon's selling, general and administrative expense in fiscal 2020?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"selling_general_administrative\", \"companies\": [\"VZ\"], \"periods\": [\"FY2019\", \"FY2020\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "selling_general_administrative",
+    "companies": [
+     "VZ"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "selling_general_administrative",
+    "companies": [
+     "VZ"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-100",
+   "question": "By what percentage did American Tower's total stockholders' equity change from fiscal 2019 to fiscal 2020?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"stockholders_equity\", \"companies\": [\"AMT\"], \"periods\": [\"FY2019\", \"FY2020\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "stockholders_equity",
+    "companies": [
+     "AMT"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "stockholders_equity",
+    "companies": [
+     "AMT"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-101",
+   "question": "By what percentage did Lam Research's selling, general and administrative expense change from fiscal 2022 to fiscal 2023?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"selling_general_administrative\", \"companies\": [\"LRCX\"], \"periods\": [\"FY2022\", \"FY2023\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "selling_general_administrative",
+    "companies": [
+     "LRCX"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "selling_general_administrative",
+    "companies": [
+     "LRCX"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-102",
+   "question": "By what percentage did Micron Technology's gross profit change from fiscal 2019 to fiscal 2020?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"gross_profit\", \"companies\": [\"MU\"], \"periods\": [\"FY2019\", \"FY2020\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "gross_profit",
+    "companies": [
+     "MU"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "gross_profit",
+    "companies": [
+     "MU"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-103",
+   "question": "What was the year-over-year percent change in IBM's stock-based compensation expense in fiscal 2021?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"share_based_compensation\", \"companies\": [\"IBM\"], \"periods\": [\"FY2020\", \"FY2021\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "share_based_compensation",
+    "companies": [
+     "IBM"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "share_based_compensation",
+    "companies": [
+     "IBM"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-104",
+   "question": "By what percentage did Dell Technologies's capital expenditures change from fiscal 2023 to fiscal 2024?",
+   "raw": "{\"intent\": \"percent_change\", \"metric\": \"capital_expenditures\", \"companies\": [\"DELL\"], \"periods\": [\"FY2023\", \"FY2024\"]}",
+   "plan": {
+    "intent": "percent_change",
+    "metric": "capital_expenditures",
+    "companies": [
+     "DELL"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percent_change",
+    "metric": "capital_expenditures",
+    "companies": [
+     "DELL"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-105",
+   "question": "How did Arista Networks's R&D as a share of revenue move between FY2024 and FY2025, in percentage points?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"rd_intensity\", \"companies\": [\"ANET\"], \"periods\": [\"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "rd_intensity",
+    "companies": [
+     "ANET"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "rd_intensity",
+    "companies": [
+     "ANET"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-106",
+   "question": "How did Palantir Technologies's net margin move between FY2019 and FY2020, in percentage points?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"net_margin\", \"companies\": [\"PLTR\"], \"periods\": [\"FY2019\", \"FY2020\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "PLTR"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "PLTR"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-107",
+   "question": "By how many percentage points did GE Aerospace's net margin change from fiscal 2019 to fiscal 2020?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"net_margin\", \"companies\": [\"GE\"], \"periods\": [\"FY2019\", \"FY2020\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "GE"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "GE"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-108",
+   "question": "By how many percentage points did United Parcel Service's operating margin change from fiscal 2022 to fiscal 2023?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"operating_margin\", \"companies\": [\"UPS\"], \"periods\": [\"FY2022\", \"FY2023\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "operating_margin",
+    "companies": [
+     "UPS"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "operating_margin",
+    "companies": [
+     "UPS"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-109",
+   "question": "How did Tesla's gross margin move between FY2024 and FY2025, in percentage points?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"gross_margin\", \"companies\": [\"TSLA\"], \"periods\": [\"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "gross_margin",
+    "companies": [
+     "TSLA"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "gross_margin",
+    "companies": [
+     "TSLA"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-110",
+   "question": "How did T-Mobile US's net margin move between FY2022 and FY2023, in percentage points?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"net_margin\", \"companies\": [\"TMUS\"], \"periods\": [\"FY2022\", \"FY2023\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "TMUS"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "TMUS"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-111",
+   "question": "By how many percentage points did Medtronic's net margin change from fiscal 2019 to fiscal 2020?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"net_margin\", \"companies\": [\"MDT\"], \"periods\": [\"FY2019\", \"FY2020\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "MDT"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "MDT"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-112",
+   "question": "By how many percentage points did Tesla's gross margin change from fiscal 2022 to fiscal 2023?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"gross_margin\", \"companies\": [\"TSLA\"], \"periods\": [\"FY2022\", \"FY2023\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "gross_margin",
+    "companies": [
+     "TSLA"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "gross_margin",
+    "companies": [
+     "TSLA"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.228
+  },
+  {
+   "id": "V4-2608-113",
+   "question": "How did Boeing's net margin move between FY2023 and FY2024, in percentage points?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"net_margin\", \"companies\": [\"BA\"], \"periods\": [\"FY2023\", \"FY2024\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "BA"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "BA"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-114",
+   "question": "By how many percentage points did Qualcomm's net margin change from fiscal 2022 to fiscal 2023?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"net_margin\", \"companies\": [\"QCOM\"], \"periods\": [\"FY2022\", \"FY2023\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "QCOM"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "QCOM"
+    ],
+    "periods": [
+     "FY2022",
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-115",
+   "question": "By how many percentage points did Altria's gross margin change from fiscal 2020 to fiscal 2021?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"gross_margin\", \"companies\": [\"MO\"], \"periods\": [\"FY2020\", \"FY2021\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "gross_margin",
+    "companies": [
+     "MO"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "gross_margin",
+    "companies": [
+     "MO"
+    ],
+    "periods": [
+     "FY2020",
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-116",
+   "question": "How did Mondel\u0113z International's R&D as a share of revenue move between FY2019 and FY2020, in percentage points?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"rd_intensity\", \"companies\": [\"MDLZ\"], \"periods\": [\"FY2019\", \"FY2020\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "rd_intensity",
+    "companies": [
+     "MDLZ"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "rd_intensity",
+    "companies": [
+     "MDLZ"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-117",
+   "question": "By how many percentage points did Eli Lilly's net margin change from fiscal 2024 to fiscal 2025?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"net_margin\", \"companies\": [\"LLY\"], \"periods\": [\"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "LLY"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "LLY"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-118",
+   "question": "By how many percentage points did PepsiCo's net margin change from fiscal 2024 to fiscal 2025?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"net_margin\", \"companies\": [\"PEP\"], \"periods\": [\"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "PEP"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "PEP"
+    ],
+    "periods": [
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-119",
+   "question": "By how many percentage points did United Parcel Service's net margin change from fiscal 2019 to fiscal 2020?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"net_margin\", \"companies\": [\"UPS\"], \"periods\": [\"FY2019\", \"FY2020\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "UPS"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "UPS"
+    ],
+    "periods": [
+     "FY2019",
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-120",
+   "question": "How did Meta Platforms's net margin move between FY2023 and FY2024, in percentage points?",
+   "raw": "{\"intent\": \"percentage_point_change\", \"metric\": \"net_margin\", \"companies\": [\"META\"], \"periods\": [\"FY2023\", \"FY2024\"]}",
+   "plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "META"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "percentage_point_change",
+    "metric": "net_margin",
+    "companies": [
+     "META"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-121",
+   "question": "What was Palo Alto Networks's operating margin in fiscal 2019?",
+   "raw": "{\"intent\": \"ratio\", \"metric\": \"operating_margin\", \"companies\": [\"PANW\"], \"periods\": [\"FY2019\"]}",
+   "plan": {
+    "intent": "ratio",
+    "metric": "operating_margin",
+    "companies": [
+     "PANW"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "ratio",
+    "metric": "operating_margin",
+    "companies": [
+     "PANW"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-122",
+   "question": "Calculate Salesforce's operating margin for FY2020.",
+   "raw": "{\"intent\": \"ratio\", \"metric\": \"operating_margin\", \"companies\": [\"CRM\"], \"periods\": [\"FY2020\"]}",
+   "plan": {
+    "intent": "ratio",
+    "metric": "operating_margin",
+    "companies": [
+     "CRM"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "ratio",
+    "metric": "operating_margin",
+    "companies": [
+     "CRM"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-123",
+   "question": "Calculate Texas Instruments's R&D as a share of revenue for FY2024.",
+   "raw": "{\"intent\": \"ratio\", \"metric\": \"rd_intensity\", \"companies\": [\"TXN\"], \"periods\": [\"FY2024\"]}",
+   "plan": {
+    "intent": "ratio",
+    "metric": "rd_intensity",
+    "companies": [
+     "TXN"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "ratio",
+    "metric": "rd_intensity",
+    "companies": [
+     "TXN"
+    ],
+    "periods": [
+     "FY2024"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-124",
+   "question": "Calculate United Parcel Service's operating margin for FY2025.",
+   "raw": "{\"intent\": \"ratio\", \"metric\": \"operating_margin\", \"companies\": [\"UPS\"], \"periods\": [\"FY2025\"]}",
+   "plan": {
+    "intent": "ratio",
+    "metric": "operating_margin",
+    "companies": [
+     "UPS"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "ratio",
+    "metric": "operating_margin",
+    "companies": [
+     "UPS"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-125",
+   "question": "Calculate Amgen's net margin for FY2025.",
+   "raw": "{\"intent\": \"ratio\", \"metric\": \"net_margin\", \"companies\": [\"AMGN\"], \"periods\": [\"FY2025\"]}",
+   "plan": {
+    "intent": "ratio",
+    "metric": "net_margin",
+    "companies": [
+     "AMGN"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "ratio",
+    "metric": "net_margin",
+    "companies": [
+     "AMGN"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-126",
+   "question": "What was RTX's net margin in fiscal 2025?",
+   "raw": "{\"intent\": \"ratio\", \"metric\": \"net_margin\", \"companies\": [\"RTX\"], \"periods\": [\"FY2025\"]}",
+   "plan": {
+    "intent": "ratio",
+    "metric": "net_margin",
+    "companies": [
+     "RTX"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "ratio",
+    "metric": "net_margin",
+    "companies": [
+     "RTX"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-127",
+   "question": "What was McDonald's's net margin in fiscal 2019?",
+   "raw": "{\"intent\": \"ratio\", \"metric\": \"net_margin\", \"companies\": [\"MCD\"], \"periods\": [\"FY2019\"]}",
+   "plan": {
+    "intent": "ratio",
+    "metric": "net_margin",
+    "companies": [
+     "MCD"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "ratio",
+    "metric": "net_margin",
+    "companies": [
+     "MCD"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-128",
+   "question": "What was Qualcomm's R&D as a share of revenue in fiscal 2025?",
+   "raw": "{\"intent\": \"ratio\", \"metric\": \"rd_intensity\", \"companies\": [\"QCOM\"], \"periods\": [\"FY2025\"]}",
+   "plan": {
+    "intent": "ratio",
+    "metric": "rd_intensity",
+    "companies": [
+     "QCOM"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "ratio",
+    "metric": "rd_intensity",
+    "companies": [
+     "QCOM"
+    ],
+    "periods": [
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.211
+  },
+  {
+   "id": "V4-2608-129",
+   "question": "What was Lam Research's R&D as a share of revenue in fiscal 2019?",
+   "raw": "{\"intent\": \"ratio\", \"metric\": \"rd_intensity\", \"companies\": [\"LRCX\"], \"periods\": [\"FY2019\"]}",
+   "plan": {
+    "intent": "ratio",
+    "metric": "rd_intensity",
+    "companies": [
+     "LRCX"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "ratio",
+    "metric": "rd_intensity",
+    "companies": [
+     "LRCX"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-130",
+   "question": "What was Home Depot's net margin in fiscal 2019?",
+   "raw": "{\"intent\": \"ratio\", \"metric\": \"net_margin\", \"companies\": [\"HD\"], \"periods\": [\"FY2019\"]}",
+   "plan": {
+    "intent": "ratio",
+    "metric": "net_margin",
+    "companies": [
+     "HD"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "ratio",
+    "metric": "net_margin",
+    "companies": [
+     "HD"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-131",
+   "question": "Calculate Meta Platforms's operating margin for FY2020.",
+   "raw": "{\"intent\": \"ratio\", \"metric\": \"operating_margin\", \"companies\": [\"META\"], \"periods\": [\"FY2020\"]}",
+   "plan": {
+    "intent": "ratio",
+    "metric": "operating_margin",
+    "companies": [
+     "META"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "ratio",
+    "metric": "operating_margin",
+    "companies": [
+     "META"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-132",
+   "question": "Calculate Texas Instruments's gross margin for FY2020.",
+   "raw": "{\"intent\": \"ratio\", \"metric\": \"gross_margin\", \"companies\": [\"TXN\"], \"periods\": [\"FY2020\"]}",
+   "plan": {
+    "intent": "ratio",
+    "metric": "gross_margin",
+    "companies": [
+     "TXN"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "ratio",
+    "metric": "gross_margin",
+    "companies": [
+     "TXN"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-133",
+   "question": "Has 3M's reported research and development expense for fiscal 2023 been revised? Give the original and current figures.",
+   "raw": "{\"intent\": \"restated_value_lookup\", \"metric\": \"research_and_development\", \"companies\": [\"MMM\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "restated_value_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "MMM"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "restated_value_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "MMM"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-134",
+   "question": "What did NextEra Energy originally report as its total operating expenses for fiscal 2019, and what is the figure now?",
+   "raw": "{\"intent\": \"restated_value_lookup\", \"metric\": \"operating_expenses\", \"companies\": [\"NEE\"], \"periods\": [\"FY2019\"]}",
+   "plan": {
+    "intent": "restated_value_lookup",
+    "metric": "operating_expenses",
+    "companies": [
+     "NEE"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "restated_value_lookup",
+    "metric": "operating_expenses",
+    "companies": [
+     "NEE"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-135",
+   "question": "What did 3M originally report as its income tax expense for fiscal 2022, and what is the figure now?",
+   "raw": "{\"intent\": \"restated_value_lookup\", \"metric\": \"income_tax_expense\", \"companies\": [\"MMM\"], \"periods\": [\"FY2022\"]}",
+   "plan": {
+    "intent": "restated_value_lookup",
+    "metric": "income_tax_expense",
+    "companies": [
+     "MMM"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "restated_value_lookup",
+    "metric": "income_tax_expense",
+    "companies": [
+     "MMM"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-136",
+   "question": "Has IBM's reported revenue for fiscal 2020 been revised? Give the original and current figures.",
+   "raw": "{\"intent\": \"restated_value_lookup\", \"metric\": \"revenue\", \"companies\": [\"IBM\"], \"periods\": [\"FY2020\"]}",
+   "plan": {
+    "intent": "restated_value_lookup",
+    "metric": "revenue",
+    "companies": [
+     "IBM"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "restated_value_lookup",
+    "metric": "revenue",
+    "companies": [
+     "IBM"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-137",
+   "question": "What did Mondel\u0113z International originally report as its net income attributable to the company for fiscal 2019, and what is the figure now?",
+   "raw": "{\"intent\": \"restated_value_lookup\", \"metric\": \"net_income\", \"companies\": [\"MDLZ\"], \"periods\": [\"FY2019\"]}",
+   "plan": {
+    "intent": "restated_value_lookup",
+    "metric": "net_income",
+    "companies": [
+     "MDLZ"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "restated_value_lookup",
+    "metric": "net_income",
+    "companies": [
+     "MDLZ"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-138",
+   "question": "What did RTX originally report as its operating income for fiscal 2019, and what is the figure now?",
+   "raw": "{\"intent\": \"restated_value_lookup\", \"metric\": \"operating_income\", \"companies\": [\"RTX\"], \"periods\": [\"FY2019\"]}",
+   "plan": {
+    "intent": "restated_value_lookup",
+    "metric": "operating_income",
+    "companies": [
+     "RTX"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "restated_value_lookup",
+    "metric": "operating_income",
+    "companies": [
+     "RTX"
+    ],
+    "periods": [
+     "FY2019"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-139",
+   "question": "Has GE Aerospace's reported total assets for fiscal 2023 been revised? Give the original and current figures.",
+   "raw": "{\"intent\": \"restated_value_lookup\", \"metric\": \"total_assets\", \"companies\": [\"GE\"], \"periods\": [\"FY2023\"]}",
+   "plan": {
+    "intent": "restated_value_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "GE"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "restated_value_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "GE"
+    ],
+    "periods": [
+     "FY2023"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-140",
+   "question": "Has GE Aerospace's reported total stockholders' equity for fiscal 2022 been revised? Give the original and current figures.",
+   "raw": "{\"intent\": \"restated_value_lookup\", \"metric\": \"stockholders_equity\", \"companies\": [\"GE\"], \"periods\": [\"FY2022\"]}",
+   "plan": {
+    "intent": "restated_value_lookup",
+    "metric": "stockholders_equity",
+    "companies": [
+     "GE"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "restated_value_lookup",
+    "metric": "stockholders_equity",
+    "companies": [
+     "GE"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-141",
+   "question": "What did Eli Lilly originally report as its net cash from operating activities for fiscal 2021, and what is the figure now?",
+   "raw": "{\"intent\": \"restated_value_lookup\", \"metric\": \"operating_cash_flow\", \"companies\": [\"LLY\"], \"periods\": [\"FY2021\"]}",
+   "plan": {
+    "intent": "restated_value_lookup",
+    "metric": "operating_cash_flow",
+    "companies": [
+     "LLY"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "restated_value_lookup",
+    "metric": "operating_cash_flow",
+    "companies": [
+     "LLY"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-142",
+   "question": "What did Pfizer originally report as its stock-based compensation expense for fiscal 2020, and what is the figure now?",
+   "raw": "{\"intent\": \"restated_value_lookup\", \"metric\": \"share_based_compensation\", \"companies\": [\"PFE\"], \"periods\": [\"FY2020\"]}",
+   "plan": {
+    "intent": "restated_value_lookup",
+    "metric": "share_based_compensation",
+    "companies": [
+     "PFE"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "restated_value_lookup",
+    "metric": "share_based_compensation",
+    "companies": [
+     "PFE"
+    ],
+    "periods": [
+     "FY2020"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-143",
+   "question": "What did Boeing originally report as its operating income for fiscal 2021, and what is the figure now?",
+   "raw": "{\"intent\": \"restated_value_lookup\", \"metric\": \"operating_income\", \"companies\": [\"BA\"], \"periods\": [\"FY2021\"]}",
+   "plan": {
+    "intent": "restated_value_lookup",
+    "metric": "operating_income",
+    "companies": [
+     "BA"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "restated_value_lookup",
+    "metric": "operating_income",
+    "companies": [
+     "BA"
+    ],
+    "periods": [
+     "FY2021"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-144",
+   "question": "Has GE Aerospace's reported total assets for fiscal 2022 been revised? Give the original and current figures.",
+   "raw": "{\"intent\": \"restated_value_lookup\", \"metric\": \"total_assets\", \"companies\": [\"GE\"], \"periods\": [\"FY2022\"]}",
+   "plan": {
+    "intent": "restated_value_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "GE"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "restated_value_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "GE"
+    ],
+    "periods": [
+     "FY2022"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.176
+  },
+  {
+   "id": "V4-2608-145",
+   "question": "What was Accenture's research and development expense in each of fiscal 2023, 2024 and 2025?",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"research_and_development\", \"companies\": [\"ACN\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "ACN"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "research_and_development",
+    "companies": [
+     "ACN"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-146",
+   "question": "What was T-Mobile US's selling, general and administrative expense in each of fiscal 2023, 2024 and 2025?",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"selling_general_administrative\", \"companies\": [\"TMUS\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "selling_general_administrative",
+    "companies": [
+     "TMUS"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "selling_general_administrative",
+    "companies": [
+     "TMUS"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-147",
+   "question": "List Home Depot's weighted-average basic shares outstanding for FY2023 through FY2025.",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"weighted_shares_basic\", \"companies\": [\"HD\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "weighted_shares_basic",
+    "companies": [
+     "HD"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "weighted_shares_basic",
+    "companies": [
+     "HD"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-148",
+   "question": "List McDonald's's basic earnings per share for FY2023 through FY2025.",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"eps_basic\", \"companies\": [\"MCD\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "eps_basic",
+    "companies": [
+     "MCD"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "eps_basic",
+    "companies": [
+     "MCD"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-149",
+   "question": "List Accenture's total assets at each fiscal year end from FY2023 through FY2025.",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"total_assets\", \"companies\": [\"ACN\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "ACN"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "ACN"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-150",
+   "question": "What was Salesforce's revenue in each of fiscal 2023, 2024 and 2025?",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"revenue\", \"companies\": [\"CRM\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "revenue",
+    "companies": [
+     "CRM"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "revenue",
+    "companies": [
+     "CRM"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-151",
+   "question": "What was Philip Morris International's weighted-average basic shares outstanding in each of fiscal 2023, 2024 and 2025?",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"weighted_shares_basic\", \"companies\": [\"PM\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "weighted_shares_basic",
+    "companies": [
+     "PM"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "weighted_shares_basic",
+    "companies": [
+     "PM"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-152",
+   "question": "What was Tesla's total assets at the end of each of fiscal 2023, 2024 and 2025?",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"total_assets\", \"companies\": [\"TSLA\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "TSLA"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "total_assets",
+    "companies": [
+     "TSLA"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-153",
+   "question": "List UnitedHealth Group's net income attributable to the company for FY2023 through FY2025.",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"net_income\", \"companies\": [\"UNH\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "net_income",
+    "companies": [
+     "UNH"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "net_income",
+    "companies": [
+     "UNH"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-154",
+   "question": "List NextEra Energy's basic earnings per share for FY2023 through FY2025.",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"eps_basic\", \"companies\": [\"NEE\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "eps_basic",
+    "companies": [
+     "NEE"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "eps_basic",
+    "companies": [
+     "NEE"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-155",
+   "question": "List Uber's stock-based compensation expense for FY2023 through FY2025.",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"share_based_compensation\", \"companies\": [\"UBER\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "share_based_compensation",
+    "companies": [
+     "UBER"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "share_based_compensation",
+    "companies": [
+     "UBER"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-156",
+   "question": "List Intuitive Surgical's total stockholders' equity at each fiscal year end from FY2023 through FY2025.",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"stockholders_equity\", \"companies\": [\"ISRG\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "stockholders_equity",
+    "companies": [
+     "ISRG"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "stockholders_equity",
+    "companies": [
+     "ISRG"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-157",
+   "question": "What was Accenture's net cash from operating activities in each of fiscal 2023, 2024 and 2025?",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"operating_cash_flow\", \"companies\": [\"ACN\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "operating_cash_flow",
+    "companies": [
+     "ACN"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "operating_cash_flow",
+    "companies": [
+     "ACN"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-158",
+   "question": "List United Parcel Service's stock-based compensation expense for FY2023 through FY2025.",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"share_based_compensation\", \"companies\": [\"UPS\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "share_based_compensation",
+    "companies": [
+     "UPS"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "share_based_compensation",
+    "companies": [
+     "UPS"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-159",
+   "question": "List Arista Networks's cost of revenue for FY2023 through FY2025.",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"cost_of_revenue\", \"companies\": [\"ANET\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "cost_of_revenue",
+    "companies": [
+     "ANET"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "cost_of_revenue",
+    "companies": [
+     "ANET"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  },
+  {
+   "id": "V4-2608-160",
+   "question": "List Alphabet's goodwill at each fiscal year end from FY2023 through FY2025.",
+   "raw": "{\"intent\": \"multi_period_lookup\", \"metric\": \"goodwill\", \"companies\": [\"GOOGL\"], \"periods\": [\"FY2023\", \"FY2024\", \"FY2025\"]}",
+   "plan": {
+    "intent": "multi_period_lookup",
+    "metric": "goodwill",
+    "companies": [
+     "GOOGL"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "status": "valid",
+   "repaired": false,
+   "target_plan": {
+    "intent": "multi_period_lookup",
+    "metric": "goodwill",
+    "companies": [
+     "GOOGL"
+    ],
+    "periods": [
+     "FY2023",
+     "FY2024",
+     "FY2025"
+    ]
+   },
+   "plan_match": true,
+   "outcome": "answer",
+   "execution_correct": true,
+   "seconds": 0.266
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+id,outcome,filing_value,line_label,note
+N038,absent,,,"Balance sheet shows only total liabilities and stockholders' equity; 'Total liabilities' lines are fair-value note subtotals, not consolidated."
+A094,correct,81 (millions),Research and Development Expenditures—expensed,"Note table columns 2025/2024/2023: 78, 81, 81; 2024 = 81."
+A007,correct,"3,173 (millions)",Capital expenditures,"Cash flow columns 2024/2023/2022; 2022 = 3,173."
+A135,correct,"1,418,628 (thousands)",TOTAL LIABILITIES,"Balance sheet 2021/2020 columns; 2020 = 1,418,628."
+A022,correct,34.80,Basic per share,"EPS note: net income attributable 10,166 / 292.2 shares; FY2023 basic 34.80."
+A117,correct,"9,266 (millions)",Balance at December 31 2022 (Total Equity),Equity statement total equity at 12/31/2022.
+A122,correct,"10,578 (millions)","Balance at October 25, 2020 (Total)",Equity statement total at FY2020 end.
+A138,correct,772 (millions),Weighted average shares outstanding Basic and Diluted,Columns 2025/2024/2023; 2024 = 772.
+A109,correct,"7,197 (millions)","Selling, general and administrative expenses",Income statement 2021 column.
+A139,correct,"439,755 (thousands)",Weighted average basic shares,FY2019 column.
+N023,absent,,,No research and development expense line in the Costco filing text.
+A061,correct,"11,167.0 (millions)",Long-term debt (including current portion),Selected financial data FY2019 column; total incl. current portion matches metric.
+A129,correct,"173,300 (millions)",Total assets,Balance sheet 2023 column.
+A011,correct,"1,133 (millions)",Cash and cash equivalents,Balance sheet January 28 2022 column.
+A013,correct,"19,069 (millions)",Cash and cash equivalents,Balance sheet Dec 31 2019 column.
+A060,correct,"19,779 (millions)",Total debt (principal schedule net of discount),"Long-term debt incl. current, excl. finance leases (20,579 incl. 800 finance leases); no short-term borrowings. Label is 'Total debt'."
+A056,correct,"14,191 (millions)",Inventories,Balance sheet 2025.
+A046,correct,"16,188 (millions)",Gross profit,2022 column.
+A062,correct,"5,448 (millions)","Long-term debt, net of current portion / Total debt","Current portion zero at FY2020 end so total long-term debt = 5,448."
+A051,correct,"1,894 (millions)",Provision for income taxes,2020 column.
+A054,correct,"5,334 (millions)",Inventories (total),"Balance sheet columns 2024/2023; 2023 = 5,334."
+A085,correct,"5,465 (millions)",Operating profit,"Columns 2025/2024/2023; 2024 = 5,465."
+A107,correct,556 (millions),"Selling, general and administrative expenses","Columns 2021/2020/2019 (revenues 48,349/19,256/36,670); 2019 = 556."
+A092,wrong_concept,"1,085 (millions)","Research, development and related expenses","$0.7 billion is narrower 'research and development' subset in note; income statement R&D line is 1,085."
+A038,correct,"4,223 (millions)","Balance as of January 1, 2023 (Consolidated)",Goodwill rollforward opening 2023 balance equals Dec 31 2022.
+A037,correct,"13,780 (millions)",Totals (goodwill at July 31 2023),Goodwill rollforward balance at FY2023 end.
+N033,absent,,,"Only separate Cost of services and Cost of wireless equipment lines; no total cost of revenue printed."
+A059,correct,"5,012 (millions)",Total inventories,2020 column.
+A074,correct,"3,752.6 (millions)",Cash provided by operating activities,2019 column.
+N016,absent,,,No operating income line in ConocoPhillips income statement; text search found none.
+N020,present,"1,488 (millions)","Long-term debt, net",Balance sheet Dec 31 2023; no current portion shown.
+N047,absent,,,Only gross profit margin percentages printed; no gross profit dollar line.
+N024,present,"111,262 (millions)",Operating expenses,"MD&A summary table 2025 column; excludes cost of revenues. Income statement shows only total costs and expenses."
+A058,correct,739 (millions),Total inventories,"Note: 'Total inventories were $739 and $826 million as of Dec 31, 2025 and 2024'; included in other current assets."
+A079,correct,"50,475 (millions)",Net cash provided by operating activities,2022 column.
+N028,present,"24,887 (millions)",Operating expenses,"Income statement line 'Operating expenses' 2023 under Costs and Other Deductions; may be narrower than total opex, flagged present as stricter call."
+A111,correct,288 (millions),Stock-based compensation expense,Cash flow columns 2025/2024/2023; 2024 = 288.
+A136,correct,"4,049.1 (millions)",TOTAL LIABILITIES,Balance sheet 2024 column.
+N009,absent,,,"SBC only in components ($60 options + $1,013 other awards); no single total line; cash flow has no SBC line."
+A118,correct,"21,636 (millions)",Common stockholders' equity,"FY2024; excludes NCI (total equity 27,509), consistent with stockholders' equity definition."
+A053,correct,"(1,115) (millions)",Provision/(benefit) for taxes on income,2023 column; benefit shown in parentheses.
+A089,correct,"10,071 (millions)",Operating income,FY2024 column.
+A071,correct,"35,465 (millions)",Net Income (Loss) Attributable to Chevron Corporation,2022 column.
+A137,cannot_verify,,,"Filing text (~100KB) lacks financial statements/EPS note; no weighted-average share figure found."
+A008,correct,"1,442 (millions)",Cash and cash equivalents,Balance sheet Dec 31 2023.
+A113,correct,"20,427 (millions)",Share-based compensation,Cash flow 2025 column.
+N025,absent,,,Amazon reports Technology and infrastructure; no R&D expense line.
+N015,present,"24,753 (millions)",OPERATING REVENUES,NEE consolidated income statement 2024.
+A033,correct,23.86,Diluted,EPS 2024 column.
+A066,correct,"(373,705) (thousands)",Net income (loss) attributable to common stockholders,2022 column; excludes NCI.

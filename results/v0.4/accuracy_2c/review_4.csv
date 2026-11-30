@@ -1,0 +1,51 @@
+id,outcome,filing_value,line_label,note
+A150,correct,"2,538 (millions)",Average common shares outstanding assuming dilution,2021 column (third) of EPS table.
+A143,correct,"1,257 (millions)",Shares used in basic earnings per share attributable to Gilead calculation,2020 column.
+A036,correct,"265,924 (thousands)",Goodwill,Balance sheet Dec 31 2022 column; matches goodwill rollforward.
+N043,present,"2,737 (millions)","Marketing, administration and research costs","2024 income statement line; includes research, so not pure SG&A, but it is the company's SG&A-type line; less favourable outcome chosen."
+A076,correct,"11,104 (millions)",Net Cash Provided by Operating Activities,2019 column of cash flow statement.
+A088,correct,"4,914 (millions)",Operating profit (loss),2019 column of consolidated statement of operations.
+N004,present,"4,865 (millions)",Net income,"Consolidated statement of operations 2019 column prints net income $4,865 million."
+A004,correct,"(1,777) (millions)",Acquisitions of property and equipment,2022 column of cash flow statement.
+N031,absent,,,Balance sheet shows only total liabilities and stockholders' equity; 'Total liabilities' lines are fair-value table subtotals only.
+N042,absent,,,Balance sheet prints only total liabilities and equity; no total liabilities line found.
+A119,correct,"22,106,097 (thousands)",Total Accenture plc shareholders' equity,"Aug 31 2022 parent equity; total incl. NCI is 22,747,088. Parent figure matches StockholdersEquity concept."
+A057,correct,"1,561 (millions)","Materials, supplies and fuel inventory",Dec 31 2021 balance sheet column; sole inventory line.
+A027,correct,23.46,Basic earnings per share,2019 column (Amazon lists years ascending).
+A146,correct,919 (millions),Average shares outstanding: Diluted,2024 column (middle).
+A141,correct,829 (millions),Shares used in computing basic net income per share,Fiscal 2020 column.
+A077,correct,"9,287 (millions)",Net cash provided by (used in) operating activities,2023 column of 2025 filing.
+A145,correct,"4,343,863 (thousands)",Weighted-average shares of common stock outstanding: Diluted,2025 column.
+A106,correct,"10,949 (millions)","Selling, general and administrative",2023 column of 2025 filing.
+A014,correct,"1,284 (millions)",Cash and cash equivalents,Balance sheet April 26 2024 column.
+N048,absent,,,"Income statement lists expenses by nature (salaries, purchased transportation, etc.); no SG&A line found."
+N027,absent,,,No inventory line on balance sheet; inventory mentioned only in risk factors and cost descriptions.
+A101,correct,"21,505 (millions)",Total revenue,Fiscal 2024 column.
+A083,correct,"29,271 (millions)",Total operating expenses,Fiscal 2023 (ended Jan 28 2024) column.
+N045,absent,,,Cash flow statement has no stock-based compensation line; notes give RSU expense ($47M) only by award type.
+N032,absent,,,Income statement shows SG&A and D&A under Expenses but no total operating expenses line.
+A047,correct,"2,599 (millions)",Total income tax provision,Fiscal 2022 column.
+A072,correct,"11,836 (millions)",Net earnings attributable to AbbVie Inc.,2022 column.
+A099,correct,"133,974 (millions)",Total Operating Revenues,2023 column.
+A098,correct,"52,550 (millions)",Revenue,2025 total revenue on income statement.
+N050,absent,,,Sales and marketing and general and administrative shown separately; no combined SG&A line.
+A050,correct,"571 (millions)","Provision for income tax, net",2020 column.
+A073,correct,"37,137 (millions)",Net cash provided by operating activities,2025 column.
+A029,correct,3.62,Net income per share attributable to common stockholders: Diluted,2022 column.
+A043,correct,"10,702 (millions)",Gross margin,Fiscal 2019 column; gross margin dollars equal gross profit.
+A128,correct,"61,681 (millions)",Total Assets,Dec 31 2022 column.
+A131,correct,"2,517.0 (millions)",Total liabilities,Dec 31 2025 column.
+A064,correct,"7,741 (millions)","Total debt, including net unamortized discounts, premiums and issuance costs","Dec 31 2021 long-term debt incl. current portion (500); noncurrent is 7,241. No short-term borrowings shown."
+A052,correct,"339 (millions)",INCOME TAX EXPENSE (BENEFIT),2024 column.
+A081,correct,"4,138 (millions)",Total operating expenses,2019 column.
+A105,correct,"7,661 (millions)","Marketing, selling and administrative",2020 column; company's SG&A line.
+A114,correct,"263 (millions)",Share-based compensation,Fiscal 2019 cash flow column.
+A082,correct,"3,078,091 (thousands)",Total operating expenses,Fiscal 2025 column.
+A069,correct,"(267.0) (millions)",Net income (loss),Fiscal 2022 column.
+N002,absent,,,Gross margin given only as percentage; income statement shows no gross profit dollar line.
+A003,correct,"(246) (millions)",Capital expenditures,2019 column.
+A044,correct,"7,619 (millions)",Gross profit,2025 column.
+A091,correct,"1,498 (millions)",Research and development expenses,2021 column.
+A028,correct,3.86,Earnings per common share: Diluted,2023 column.
+A130,correct,"25,825 (millions)",Total assets,Oct 31 2021 column.
+A002,correct,"(348,552) (thousands)",Purchases of property and equipment,2023 column.
