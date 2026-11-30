@@ -29,12 +29,22 @@ def resolve_value(source, ontology, ticker, mid, fy):
             d = scope_checks.derived_debt(source, ontology, ticker, fy)
             if d:
                 return {**d, "resolution": [r]}
+        if r["status"] == "not_reported":                                     # v0.5 fix 9
+            x = scope_checks.extra_fallback(source, ontology, ticker, mid, fy)
+            if x:
+                return {**x, "resolution": [r]}
         if r["status"] in ("not_reported", "ambiguous_concept"):
             return {"status": r["status"], "value": None, "cells": [], "warnings": [], "resolution": [r]}
-        w = [_warn("scope", f"{mid} resolved through the fallback concept {r['cell']['concept']}",
-                   concept=r["cell"]["concept"])] if r["status"] == "fallback_with_warning" else []
-        w += scope_checks.warnings(source, ontology, ticker, mid, fy, r["cell"])   # v0.4 2c fixes 3-4
-        return {"status": r["status"], "value": r["cell"]["value"], "cells": [r["cell"]], "warnings": w, "resolution": [r]}
+        t = scope_checks.total_below_part(source, ontology, ticker, mid, fy, r["cell"])   # v0.5 fix 6
+        if t:
+            return {**t, "resolution": [r]}
+        cell, w = scope_checks.scale(mid, r["cell"])                         # v0.5 fix 7
+        if r["status"] == "fallback_with_warning":
+            w = [_warn("scope", f"{mid} resolved through the fallback concept {cell['concept']}",
+                       concept=cell["concept"])] + w
+        w += scope_checks.warnings(source, ontology, ticker, mid, fy, cell)   # v0.4 2c fixes 3-4
+        w += scope_checks.basis_changed(source, ticker, cell)               # v0.5 fix 8
+        return {"status": r["status"], "value": cell["value"], "cells": [cell], "warnings": w, "resolution": [r]}
     d = ontology["derived_metrics"][mid]
     a, op, b = d["formula"].split()
     ra, rb = (resolve_value(source, ontology, ticker, x, fy) for x in (a, b))

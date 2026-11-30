@@ -1,6 +1,6 @@
 """Automated anomaly sweep over every filer x metric x fiscal year of the engine's answers.
 
-    python -m secqa.evaluation.v4.anomaly_sweep      # -> results/v0.4/anomaly_sweep/{cells.jsonl,flags.json}
+    python -m secqa.evaluation.v4.anomaly_sweep [out_dir]   # default results/v0.4/anomaly_sweep/{cells.jsonl,flags.json}
 
 Prompted by the silent JNJ R&D error found in the 2c re-measurement (R&D read as 0 for FY2021). Checks need
 no reference answers; each flag is a lead for review, not an error count:
@@ -11,6 +11,8 @@ no reference answers; each flag is a lead for review, not an error count:
   sign            EPS and net income with opposite signs
 """
 import json
+import sys
+from pathlib import Path
 from collections import defaultdict
 
 from ... import config, edgar, facts, ontology, universe
@@ -98,4 +100,6 @@ def run():
 
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1:
+        OUT = Path(sys.argv[1])
     run()

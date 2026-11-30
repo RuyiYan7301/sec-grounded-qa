@@ -6,6 +6,9 @@
     python -m secqa.evaluation.v4.remeasure_2c packets   # review packets, same format as 2a
     python -m secqa.evaluation.v4.remeasure_2c tally     # after the reviews -> tally.json
 
+    v0.5 (docs/v0.5-datalayer-plan.md): add `--v05` to any command -> results/v0.5/accuracy, seeds 2621/2622,
+    excluding the 2a and 2a' samples.
+
 Cells come from `execute.resolve_value` (the engine path, so fixes 1-5 apply: fiscal-year label offsets,
 submissions pagination, the two scope warnings and the derived long-term debt total). Every cell of the first
 2a samples is excluded, matched on (ticker, metric, raw fiscal-year label) so that the relabelled filers
@@ -27,8 +30,9 @@ from .coverage import YEARS, _pages
 
 ROOT = config.REPO_ROOT / "results" / "v0.4"
 OUT = ROOT / "accuracy_2c"
-FIRST = ROOT / "accuracy" / "sample.json"
+FIRST = [ROOT / "accuracy" / "sample.json"]
 SEED_ANSWER, SEED_NR = 2607, 2620
+PLAN = "docs/v0.4-2c-plan.md, re-measurement 2a'"
 ANSWER = ("resolved", "fallback_with_warning", "derived_sum")
 
 
@@ -85,8 +89,9 @@ def cells():
 
 
 def _first_keys():
-    """(ticker, metric, raw label) of every first-sample cell; first-sample labels are the raw rule."""
-    return {(c["ticker"], c["metric"], c["fy"]) for c in json.loads(FIRST.read_text(encoding="utf-8"))["items"]}
+    """(ticker, metric, raw label) of every earlier-sample cell (2a items carry the raw label as fy)."""
+    return {(c["ticker"], c["metric"], c.get("raw_fy", c["fy"]))
+            for f in FIRST for c in json.loads(f.read_text(encoding="utf-8"))["items"]}
 
 
 def sample():
@@ -111,7 +116,7 @@ def sample():
     not_reported = random.Random(SEED_NR).sample(nr_pool, sc.N_NOT_REPORTED)
     items = [{"id": f"A{i:03d}", "kind": "answer", **c} for i, c in enumerate(answer, 1)]
     items += [{"id": f"N{i:03d}", "kind": "not_reported", **c} for i, c in enumerate(not_reported, 1)]
-    doc = {"plan": "docs/v0.4-2c-plan.md, re-measurement 2a'", "seeds": {"answer": SEED_ANSWER, "not_reported": SEED_NR},
+    doc = {"plan": PLAN, "seeds": {"answer": SEED_ANSWER, "not_reported": SEED_NR},
            "excluded_first_sample_cells": len(first), "quota": quota,
            "pool": {"answer": total, "not_reported": len(nr_pool)},
            "status_counts": dict(Counter(c["status"] for c in answer)), "items": items}
@@ -152,4 +157,9 @@ def tally():
 
 
 if __name__ == "__main__":
+    if "--v05" in sys.argv:
+        OUT = config.REPO_ROOT / "results" / "v0.5" / "accuracy"
+        FIRST = [ROOT / "accuracy" / "sample.json", ROOT / "accuracy_2c" / "sample.json"]
+        SEED_ANSWER, SEED_NR = 2621, 2622
+        PLAN = "docs/v0.5-datalayer-plan.md, re-measurement"
     {"cells": cells, "sample": sample, "packets": packets, "tally": tally}[sys.argv[1]]()

@@ -66,3 +66,96 @@ def derived_debt(source, ontology, ticker, fy):
             "warnings": [{"code": "derived_sum", "detail": f"no total long-term debt is tagged; reported as "
                           f"{DEBT_PARTS[0]} + {DEBT_PARTS[1]} at {parts[0]['period_end']}",
                           "concepts": list(DEBT_PARTS)}]}
+
+
+# ---------------------------------------------------------------- v0.5 data-layer fixes 6-9 (docs/v0.5-datalayer-plan.md)
+
+PARTS_OF_TOTAL = {   # metric -> (total concept, part concept): the total can never be below the part
+    "research_and_development": ("ResearchAndDevelopmentExpense", "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost"),
+    "long_term_debt": ("LongTermDebt", "LongTermDebtNoncurrent"),
+}
+SHARE_METRICS = ("weighted_shares_basic", "weighted_shares_diluted")
+MIN_SHARES = 10_000_000   # no filer in the universe has fewer than 100 million
+BASIS_CHANGE = 0.2
+EXTRA_FALLBACKS = {   # used only when the ontology's own candidates give not_reported
+    "revenue": ("RegulatedAndUnregulatedOperatingRevenue", "total operating revenues of a regulated utility"),
+    "net_income": ("NetIncomeLossAvailableToCommonStockholdersBasic",
+                   "net income available to common stockholders (after preferred dividends, if any)"),
+    "cost_of_revenue": ("CostOfGoodsAndServiceExcludingDepreciationDepletionAndAmortization",
+                        "cost of sales excluding depreciation and amortization"),
+}
+
+
+def total_below_part(source, ontology, ticker, mid, fy, cell):
+    """Fix 6: the resolved total is smaller than its own part -> the part-based value, or None."""
+    if mid not in PARTS_OF_TOTAL or cell["concept"] != PARTS_OF_TOTAL[mid][0]:
+        return None
+    m = ontology["metrics"][mid]
+    part = source.cell(ticker, mid, m, fy, PARTS_OF_TOTAL[mid][1])
+    if part is None or part["unit"] != cell["unit"] or not part["value"] > cell["value"]:
+        return None
+    w = {"code": "total_below_part",
+         "detail": f"{cell['concept']} ({cell['value']:,}) is below its own part {part['concept']} "
+                   f"({part['value']:,}), so it is not the total; the part-based value is reported",
+         "concepts": [cell["concept"], part["concept"]]}
+    if mid == "long_term_debt":
+        d = derived_debt(source, ontology, ticker, fy)
+        if d:
+            return {**d, "warnings": [w] + d["warnings"]}
+    return {"status": "fallback_with_warning", "value": part["value"], "cells": [{**part, "use": "fallback_with_warning"}],
+            "warnings": [w]}
+
+
+def _earlier_values(cell):
+    return [o["val"] for o in cell.get("other_values") or []]
+
+
+def scale(mid, cell):
+    """Fix 7: a share count below 10 million -> an earlier-filed value 1,000x or 1,000,000x larger, else a warning."""
+    if mid not in SHARE_METRICS or not cell["value"] or abs(cell["value"]) >= MIN_SHARES:
+        return cell, []
+    for v in _earlier_values(cell):
+        for k in (1_000, 1_000_000):
+            if abs(v - cell["value"] * k) <= 0.001 * abs(v):
+                return ({**cell, "value": v, "scale_corrected_from": cell["value"]},
+                        [{"code": "scale_corrected", "detail": f"the latest filing reports {cell['value']:,}; an "
+                          f"earlier filing reports the same fact as {v:,}, which is used"}])
+    return cell, [{"code": "scale_suspect", "detail": f"{cell['value']:,} shares is implausibly small for this "
+                   "filer; it is probably reported in thousands or millions"}]
+
+
+def _scale_pair(a, b):
+    """True when a and b differ by a factor of 1,000 or 1,000,000 (a units correction, not a change of scope)."""
+    lo, hi = sorted((abs(a), abs(b)))
+    return lo > 0 and any(abs(hi - lo * k) <= 0.001 * hi for k in (1_000, 1_000_000))
+
+
+def basis_changed(source, ticker, cell):
+    """Fix 8: the filing this value comes from re-reported this or an earlier period of the same tag by > 20%."""
+    store = getattr(source, "store", None)
+    if store is None:
+        return []
+    for r in store.facts.get(ticker, {}).get(cell["concept"], []):
+        if r["accn"] != cell["accession"] or r["end"] > cell["period_end"]:
+            continue
+        for o in r.get("other_values") or []:
+            if r["val"] and abs(o["val"] - r["val"]) > BASIS_CHANGE * abs(r["val"]) and not _scale_pair(o["val"], r["val"]):
+                return [{"code": "concept_basis_changed",
+                         "detail": f"the filing this value comes from re-reported {cell['concept']} for the period "
+                                   f"ending {r['end']} as {r['val']:,} (earlier {o['val']:,}); the tag may cover a "
+                                   "different scope from that filing on", "concept": cell["concept"]}]
+    return []
+
+
+def extra_fallback(source, ontology, ticker, mid, fy):
+    """Fix 9: a concept the ontology lacks, only after not_reported; ambiguous if the filing has two values."""
+    if mid not in EXTRA_FALLBACKS:
+        return None
+    tag, what = EXTRA_FALLBACKS[mid]
+    x = source.cell(ticker, mid, ontology["metrics"][mid], fy, tag)
+    if x is None:
+        return None
+    if any(o["accn"] == x["accession"] and o["val"] != x["value"] for o in x.get("other_values") or []):
+        return {"status": "ambiguous_concept", "value": None, "cells": [], "warnings": []}
+    return {"status": "fallback_with_warning", "value": x["value"], "cells": [{**x, "use": "fallback_with_warning"}],
+            "warnings": [{"code": "scope", "detail": f"{mid} resolved through {tag}: {what}", "concept": tag}]}
