@@ -27,10 +27,11 @@ from ..v2 import score as scorer
 from . import provenance
 from .run_2b import Stores
 
-SETS = {"t1": config.EVAL_DIR / "v0.2" / "qa_test.json", "t2": config.EVAL_DIR / "v0.4" / "qa_heldout_2611.json"}
+SETS = {"t1": config.EVAL_DIR / "v0.2" / "qa_test.json", "t2": config.EVAL_DIR / "v0.4" / "qa_heldout_2611.json",
+        "t3": config.EVAL_DIR / "v0.4" / "qa_fresh_2608.json"}  # 2c re-measurement (docs/v0.4-2c-plan.md)
 # A-test-adv-033 "What was Microsoft's net income in fiscal 2021?": gold out_of_range under the v0.2 year
 # range; v0.4 covers FY2019-FY2025, so the gold no longer holds (plan amendment 2026-11-19).
-EXCLUDE = {"t1": {"A-test-adv-033"}, "t2": set()}
+EXCLUDE = {"t1": {"A-test-adv-033"}, "t2": set(), "t3": set()}
 OUT = config.REPO_ROOT / "results" / "v0.4" / "step2"
 REFUSALS = {"out_of_ontology", "unsupported", "out_of_range", "unsupported_operation", "invalid_plan"}
 ANSWERABLE = ("answer", "not_meaningful", "ambiguous_year")

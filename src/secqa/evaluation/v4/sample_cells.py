@@ -125,13 +125,15 @@ KEYWORDS = {
 }
 
 
-def packets():
+def packets(out=None, labels=None):
+    """out: directory with sample.json (default 2a's); labels: {ticker: {"tenks": [{accession, engine_fy}]}}."""
+    out = out or OUT
     onto = ontology.load()
     filers = universe.filers()
     edgar.FILERS.update({t: c for t, c in filers.items() if t not in edgar.FILERS})
     edgar.ALLOW_FETCH = True
-    labels = json.loads((ROOT / "coverage" / "labels.json").read_text(encoding="utf-8"))
-    items = json.loads((OUT / "sample.json").read_text(encoding="utf-8"))["items"]
+    labels = labels or json.loads((ROOT / "coverage" / "labels.json").read_text(encoding="utf-8"))
+    items = json.loads((out / "sample.json").read_text(encoding="utf-8"))["items"]
     docs_cache, packs, keys = {}, [], {}
     for it in items:
         t = it["ticker"]
@@ -181,8 +183,8 @@ def packets():
     n = 4
     for b in range(n):
         part = [packs[i] for i in order[b::n]]
-        (OUT / f"packet_{b + 1}.md").write_text("\n".join(part), encoding="utf-8")
-    (OUT / "key.json").write_text(json.dumps(keys, indent=1), encoding="utf-8")
+        (out / f"packet_{b + 1}.md").write_text("\n".join(part), encoding="utf-8")
+    (out / "key.json").write_text(json.dumps(keys, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":

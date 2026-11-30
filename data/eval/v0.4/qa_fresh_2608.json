@@ -1,0 +1,8572 @@
+[
+ {
+  "id": "V4-2608-001",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was PepsiCo's stock-based compensation expense in fiscal 2021?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "share_based_compensation",
+   "companies": [
+    "PEP"
+   ],
+   "periods": [
+    "FY2021"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PEP",
+    "metric": "share_based_compensation",
+    "period": "FY2021",
+    "concept": "ShareBasedCompensation",
+    "value": 301000000,
+    "unit": "USD",
+    "accession": "0000077476-24-000008",
+    "period_end": "2021-12-25",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 301000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-002",
+  "layer": "generated",
+  "author": "template",
+  "question": "How much was Home Depot's diluted earnings per share in FY2022?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "eps_diluted",
+   "companies": [
+    "HD"
+   ],
+   "periods": [
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "HD",
+    "metric": "eps_diluted",
+    "period": "FY2022",
+    "concept": "EarningsPerShareDiluted",
+    "value": 16.69,
+    "unit": "USD/shares",
+    "accession": "0000354950-25-000085",
+    "period_end": "2023-01-29",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 16.69
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "absolute",
+   "abs": 0.01
+  }
+ },
+ {
+  "id": "V4-2608-003",
+  "layer": "generated",
+  "author": "template",
+  "question": "Report CVS Health's basic earnings per share for fiscal year 2020.",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "eps_basic",
+   "companies": [
+    "CVS"
+   ],
+   "periods": [
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "CVS",
+    "metric": "eps_basic",
+    "period": "FY2020",
+    "concept": "EarningsPerShareBasic",
+    "value": 5.48,
+    "unit": "USD/shares",
+    "accession": "0000064803-23-000009",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 5.48
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "absolute",
+   "abs": 0.01
+  }
+ },
+ {
+  "id": "V4-2608-004",
+  "layer": "generated",
+  "author": "template",
+  "question": "Report American Tower's total liabilities as of the end of fiscal year 2020.",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "total_liabilities",
+   "companies": [
+    "AMT"
+   ],
+   "periods": [
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "AMT",
+    "metric": "total_liabilities",
+    "period": "FY2020",
+    "concept": "Liabilities",
+    "value": 42453000000,
+    "unit": "USD",
+    "accession": "0001053507-22-000017",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 42453000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-005",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Merck's net cash from operating activities in fiscal 2023?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "operating_cash_flow",
+   "companies": [
+    "MRK"
+   ],
+   "periods": [
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MRK",
+    "metric": "operating_cash_flow",
+    "period": "FY2023",
+    "concept": "NetCashProvidedByUsedInOperatingActivities",
+    "value": 13006000000,
+    "unit": "USD",
+    "accession": "0000310158-26-000063",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 13006000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-006",
+  "layer": "generated",
+  "author": "template",
+  "question": "Report Boeing's diluted earnings per share for fiscal year 2025.",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "eps_diluted",
+   "companies": [
+    "BA"
+   ],
+   "periods": [
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "BA",
+    "metric": "eps_diluted",
+    "period": "FY2025",
+    "concept": "EarningsPerShareDiluted",
+    "value": 2.48,
+    "unit": "USD/shares",
+    "accession": "0001628280-26-004357",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 2.48
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "absolute",
+   "abs": 0.01
+  }
+ },
+ {
+  "id": "V4-2608-007",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Costco's selling, general and administrative expense in fiscal 2022?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "selling_general_administrative",
+   "companies": [
+    "COST"
+   ],
+   "periods": [
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "COST",
+    "metric": "selling_general_administrative",
+    "period": "FY2022",
+    "concept": "SellingGeneralAndAdministrativeExpense",
+    "value": 19779000000,
+    "unit": "USD",
+    "accession": "0000909832-24-000049",
+    "period_end": "2022-08-28",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 19779000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-008",
+  "layer": "generated",
+  "author": "template",
+  "question": "Report Netflix's cash and cash equivalents as of the end of fiscal year 2020.",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "cash_and_equivalents",
+   "companies": [
+    "NFLX"
+   ],
+   "periods": [
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "NFLX",
+    "metric": "cash_and_equivalents",
+    "period": "FY2020",
+    "concept": "CashAndCashEquivalentsAtCarryingValue",
+    "value": 8205550000,
+    "unit": "USD",
+    "accession": "0001065280-22-000036",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 8205550000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-009",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Duke Energy's free cash flow in fiscal 2021?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "free_cash_flow",
+   "companies": [
+    "DUK"
+   ],
+   "periods": [
+    "FY2021"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "DUK",
+    "metric": "operating_cash_flow",
+    "period": "FY2021",
+    "concept": "NetCashProvidedByUsedInOperatingActivities",
+    "value": 8290000000,
+    "unit": "USD",
+    "accession": "0001326160-24-000037",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "DUK",
+    "metric": "capital_expenditures",
+    "period": "FY2021",
+    "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "value": 9715000000,
+    "unit": "USD",
+    "accession": "0001326160-24-000037",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -1425000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-010",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was AbbVie's weighted-average basic shares outstanding in fiscal 2025?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "weighted_shares_basic",
+   "companies": [
+    "ABBV"
+   ],
+   "periods": [
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ABBV",
+    "metric": "weighted_shares_basic",
+    "period": "FY2025",
+    "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+    "value": 1769000000,
+    "unit": "shares",
+    "accession": "0001551152-26-000008",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 1769000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-011",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Dell Technologies's income tax expense in fiscal 2025?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "income_tax_expense",
+   "companies": [
+    "DELL"
+   ],
+   "periods": [
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "DELL",
+    "metric": "income_tax_expense",
+    "period": "FY2025",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 472000000,
+    "unit": "USD",
+    "accession": "0001571996-26-000008",
+    "period_end": "2025-01-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 472000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-012",
+  "layer": "generated",
+  "author": "template",
+  "question": "How much was 3M's selling, general and administrative expense in FY2025?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "selling_general_administrative",
+   "companies": [
+    "MMM"
+   ],
+   "periods": [
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MMM",
+    "metric": "selling_general_administrative",
+    "period": "FY2025",
+    "concept": "SellingGeneralAndAdministrativeExpense",
+    "value": 3997000000,
+    "unit": "USD",
+    "accession": "0000066740-26-000014",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 3997000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-013",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Eli Lilly's weighted-average basic shares outstanding in fiscal 2022?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "weighted_shares_basic",
+   "companies": [
+    "LLY"
+   ],
+   "periods": [
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "LLY",
+    "metric": "weighted_shares_basic",
+    "period": "FY2022",
+    "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+    "value": 901736000,
+    "unit": "shares",
+    "accession": "0000059478-25-000067",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 901736000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-014",
+  "layer": "generated",
+  "author": "template",
+  "question": "Report RTX's cash and cash equivalents as of the end of fiscal year 2022.",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "cash_and_equivalents",
+   "companies": [
+    "RTX"
+   ],
+   "periods": [
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "RTX",
+    "metric": "cash_and_equivalents",
+    "period": "FY2022",
+    "concept": "CashAndCashEquivalentsAtCarryingValue",
+    "value": 6220000000,
+    "unit": "USD",
+    "accession": "0000101829-25-000005",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 6220000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-015",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Palantir Technologies's total assets at the end of fiscal 2024?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "total_assets",
+   "companies": [
+    "PLTR"
+   ],
+   "periods": [
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PLTR",
+    "metric": "total_assets",
+    "period": "FY2024",
+    "concept": "Assets",
+    "value": 6340884000,
+    "unit": "USD",
+    "accession": "0001321655-26-000011",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 6340884000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-016",
+  "layer": "generated",
+  "author": "template",
+  "question": "How much was Salesforce's free cash flow in FY2024?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "free_cash_flow",
+   "companies": [
+    "CRM"
+   ],
+   "periods": [
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "CRM",
+    "metric": "operating_cash_flow",
+    "period": "FY2024",
+    "concept": "NetCashProvidedByUsedInOperatingActivities",
+    "value": 10234000000,
+    "unit": "USD",
+    "accession": "0001108524-26-000060",
+    "period_end": "2024-01-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "CRM",
+    "metric": "capital_expenditures",
+    "period": "FY2024",
+    "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "value": 736000000,
+    "unit": "USD",
+    "accession": "0001108524-26-000060",
+    "period_end": "2024-01-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 9498000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-017",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Costco's free cash flow in fiscal 2024?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "free_cash_flow",
+   "companies": [
+    "COST"
+   ],
+   "periods": [
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "COST",
+    "metric": "operating_cash_flow",
+    "period": "FY2024",
+    "concept": "NetCashProvidedByUsedInOperatingActivities",
+    "value": 11339000000,
+    "unit": "USD",
+    "accession": "0000909832-26-000093",
+    "period_end": "2024-09-01",
+    "use": "primary"
+   },
+   {
+    "ticker": "COST",
+    "metric": "capital_expenditures",
+    "period": "FY2024",
+    "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "value": 4710000000,
+    "unit": "USD",
+    "accession": "0000909832-26-000093",
+    "period_end": "2024-09-01",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 6629000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-018",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Medtronic's weighted-average basic shares outstanding in fiscal 2023?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "weighted_shares_basic",
+   "companies": [
+    "MDT"
+   ],
+   "periods": [
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MDT",
+    "metric": "weighted_shares_basic",
+    "period": "FY2023",
+    "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+    "value": 1329800000,
+    "unit": "shares",
+    "accession": "0001613103-25-000091",
+    "period_end": "2023-04-28",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 1329800000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-019",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was General Motors's total stockholders' equity at the end of fiscal 2020?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "stockholders_equity",
+   "companies": [
+    "GM"
+   ],
+   "periods": [
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "GM",
+    "metric": "stockholders_equity",
+    "period": "FY2020",
+    "concept": "StockholdersEquity",
+    "value": 45030000000,
+    "unit": "USD",
+    "accession": "0001467858-22-000034",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 45030000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-020",
+  "layer": "generated",
+  "author": "template",
+  "question": "How much was Lowe's's stock-based compensation expense in FY2021?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "share_based_compensation",
+   "companies": [
+    "LOW"
+   ],
+   "periods": [
+    "FY2021"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "LOW",
+    "metric": "share_based_compensation",
+    "period": "FY2021",
+    "concept": "ShareBasedCompensation",
+    "value": 230000000,
+    "unit": "USD",
+    "accession": "0000060667-24-000033",
+    "period_end": "2022-01-28",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 230000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-021",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Arista Networks's cash and cash equivalents at the end of fiscal 2023?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "cash_and_equivalents",
+   "companies": [
+    "ANET"
+   ],
+   "periods": [
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ANET",
+    "metric": "cash_and_equivalents",
+    "period": "FY2023",
+    "concept": "CashAndCashEquivalentsAtCarryingValue",
+    "value": 1938606000,
+    "unit": "USD",
+    "accession": "0001596532-25-000028",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 1938606000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-022",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was General Dynamics's net income attributable to the company in fiscal 2019?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "net_income",
+   "companies": [
+    "GD"
+   ],
+   "periods": [
+    "FY2019"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "GD",
+    "metric": "net_income",
+    "period": "FY2019",
+    "concept": "NetIncomeLoss",
+    "value": 3484000000,
+    "unit": "USD",
+    "accession": "0000040533-22-000007",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 3484000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-023",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Verizon's cash and cash equivalents at the end of fiscal 2020?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "cash_and_equivalents",
+   "companies": [
+    "VZ"
+   ],
+   "periods": [
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "VZ",
+    "metric": "cash_and_equivalents",
+    "period": "FY2020",
+    "concept": "CashAndCashEquivalentsAtCarryingValue",
+    "value": 22171000000,
+    "unit": "USD",
+    "accession": "0000732712-22-000008",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 22171000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-024",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was IBM's goodwill at the end of fiscal 2022?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "goodwill",
+   "companies": [
+    "IBM"
+   ],
+   "periods": [
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "IBM",
+    "metric": "goodwill",
+    "period": "FY2022",
+    "concept": "Goodwill",
+    "value": 55949000000,
+    "unit": "USD",
+    "accession": "0000051143-25-000015",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 55949000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-025",
+  "layer": "generated",
+  "author": "template",
+  "question": "Report General Dynamics's cash and cash equivalents as of the end of fiscal year 2025.",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "cash_and_equivalents",
+   "companies": [
+    "GD"
+   ],
+   "periods": [
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "GD",
+    "metric": "cash_and_equivalents",
+    "period": "FY2025",
+    "concept": "CashAndCashEquivalentsAtCarryingValue",
+    "value": 2333000000,
+    "unit": "USD",
+    "accession": "0000040533-26-000006",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 2333000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-026",
+  "layer": "generated",
+  "author": "template",
+  "question": "Report Dell Technologies's net cash from operating activities for fiscal year 2020.",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "operating_cash_flow",
+   "companies": [
+    "DELL"
+   ],
+   "periods": [
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "DELL",
+    "metric": "operating_cash_flow",
+    "period": "FY2020",
+    "concept": "NetCashProvidedByUsedInOperatingActivities",
+    "value": 9291000000,
+    "unit": "USD",
+    "accession": "0001571996-22-000009",
+    "period_end": "2020-01-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 9291000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-027",
+  "layer": "generated",
+  "author": "template",
+  "question": "How much was Medtronic's stock-based compensation expense in FY2022?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "share_based_compensation",
+   "companies": [
+    "MDT"
+   ],
+   "periods": [
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MDT",
+    "metric": "share_based_compensation",
+    "period": "FY2022",
+    "concept": "ShareBasedCompensation",
+    "value": 359000000,
+    "unit": "USD",
+    "accession": "0001613103-24-000072",
+    "period_end": "2022-04-29",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 359000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-028",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Union Pacific's income tax expense in fiscal 2023?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "income_tax_expense",
+   "companies": [
+    "UNP"
+   ],
+   "periods": [
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "UNP",
+    "metric": "income_tax_expense",
+    "period": "FY2023",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 1854000000,
+    "unit": "USD",
+    "accession": "0000100885-26-000037",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 1854000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-029",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Comcast's operating income in fiscal 2022?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "operating_income",
+   "companies": [
+    "CMCSA"
+   ],
+   "periods": [
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "CMCSA",
+    "metric": "operating_income",
+    "period": "FY2022",
+    "concept": "OperatingIncomeLoss",
+    "value": 14041000000,
+    "unit": "USD",
+    "accession": "0001166691-25-000011",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 14041000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-030",
+  "layer": "generated",
+  "author": "template",
+  "question": "How much was United Parcel Service's weighted-average basic shares outstanding in FY2025?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "weighted_shares_basic",
+   "companies": [
+    "UPS"
+   ],
+   "periods": [
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "UPS",
+    "metric": "weighted_shares_basic",
+    "period": "FY2025",
+    "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+    "value": 849000000,
+    "unit": "shares",
+    "accession": "0001628280-26-008432",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 849000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-031",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Southern's weighted-average basic shares outstanding in fiscal 2023?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "weighted_shares_basic",
+   "companies": [
+    "SO"
+   ],
+   "periods": [
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "SO",
+    "metric": "weighted_shares_basic",
+    "period": "FY2023",
+    "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+    "value": 1092000000,
+    "unit": "shares",
+    "accession": "0000092122-26-000006",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 1092000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-032",
+  "layer": "generated",
+  "author": "template",
+  "question": "Report Netflix's diluted earnings per share for fiscal year 2019.",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "eps_diluted",
+   "companies": [
+    "NFLX"
+   ],
+   "periods": [
+    "FY2019"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "NFLX",
+    "metric": "eps_diluted",
+    "period": "FY2019",
+    "concept": "EarningsPerShareDiluted",
+    "value": 4.13,
+    "unit": "USD/shares",
+    "accession": "0001065280-22-000036",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 4.13
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "absolute",
+   "abs": 0.01
+  }
+ },
+ {
+  "id": "V4-2608-033",
+  "layer": "generated",
+  "author": "template",
+  "question": "How much was United Parcel Service's diluted earnings per share in FY2019?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "eps_diluted",
+   "companies": [
+    "UPS"
+   ],
+   "periods": [
+    "FY2019"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "UPS",
+    "metric": "eps_diluted",
+    "period": "FY2019",
+    "concept": "EarningsPerShareDiluted",
+    "value": 5.11,
+    "unit": "USD/shares",
+    "accession": "0001090727-22-000007",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 5.11
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "absolute",
+   "abs": 0.01
+  }
+ },
+ {
+  "id": "V4-2608-034",
+  "layer": "generated",
+  "author": "template",
+  "question": "How much was Tesla's total operating expenses in FY2025?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "operating_expenses",
+   "companies": [
+    "TSLA"
+   ],
+   "periods": [
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "TSLA",
+    "metric": "operating_expenses",
+    "period": "FY2025",
+    "concept": "OperatingExpenses",
+    "value": 12739000000,
+    "unit": "USD",
+    "accession": "0001628280-26-003952",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 12739000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-035",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was GE Aerospace's goodwill at the end of fiscal 2022?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "goodwill",
+   "companies": [
+    "GE"
+   ],
+   "periods": [
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "GE",
+    "metric": "goodwill",
+    "period": "FY2022",
+    "concept": "Goodwill",
+    "value": 8835000000,
+    "unit": "USD",
+    "accession": "0000040545-25-000015",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 8835000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [
+   "restated"
+  ],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-036",
+  "layer": "generated",
+  "author": "template",
+  "question": "How much was PepsiCo's operating income in FY2023?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "operating_income",
+   "companies": [
+    "PEP"
+   ],
+   "periods": [
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PEP",
+    "metric": "operating_income",
+    "period": "FY2023",
+    "concept": "OperatingIncomeLoss",
+    "value": 11986000000,
+    "unit": "USD",
+    "accession": "0000077476-26-000007",
+    "period_end": "2023-12-30",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 11986000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-037",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Booking's weighted-average diluted shares outstanding in fiscal 2025?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "weighted_shares_diluted",
+   "companies": [
+    "BKNG"
+   ],
+   "periods": [
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "BKNG",
+    "metric": "weighted_shares_diluted",
+    "period": "FY2025",
+    "concept": "WeightedAverageNumberOfDilutedSharesOutstanding",
+    "value": 32639000,
+    "unit": "shares",
+    "accession": "0001075531-26-000009",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 32639000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-038",
+  "layer": "generated",
+  "author": "template",
+  "question": "Report AbbVie's net income attributable to the company for fiscal year 2023.",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "net_income",
+   "companies": [
+    "ABBV"
+   ],
+   "periods": [
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ABBV",
+    "metric": "net_income",
+    "period": "FY2023",
+    "concept": "NetIncomeLoss",
+    "value": 4863000000,
+    "unit": "USD",
+    "accession": "0001551152-26-000008",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 4863000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-039",
+  "layer": "generated",
+  "author": "template",
+  "question": "How much was Johnson & Johnson's free cash flow in FY2021?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "free_cash_flow",
+   "companies": [
+    "JNJ"
+   ],
+   "periods": [
+    "FY2021"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "JNJ",
+    "metric": "operating_cash_flow",
+    "period": "FY2021",
+    "concept": "NetCashProvidedByUsedInOperatingActivities",
+    "value": 23410000000,
+    "unit": "USD",
+    "accession": "0000200406-24-000013",
+    "period_end": "2022-01-02",
+    "use": "primary"
+   },
+   {
+    "ticker": "JNJ",
+    "metric": "capital_expenditures",
+    "period": "FY2021",
+    "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "value": 3652000000,
+    "unit": "USD",
+    "accession": "0000200406-24-000013",
+    "period_end": "2022-01-02",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 19758000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-040",
+  "layer": "generated",
+  "author": "template",
+  "question": "How much was UnitedHealth Group's operating income in FY2023?",
+  "gold_plan": {
+   "intent": "fact_lookup",
+   "metric": "operating_income",
+   "companies": [
+    "UNH"
+   ],
+   "periods": [
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "UNH",
+    "metric": "operating_income",
+    "period": "FY2023",
+    "concept": "OperatingIncomeLoss",
+    "value": 32358000000,
+    "unit": "USD",
+    "accession": "0000731766-26-000062",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 32358000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-041",
+  "layer": "generated",
+  "author": "template",
+  "question": "Compare Amazon's and Merck's income tax expense for fiscal 2019.",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "income_tax_expense",
+   "companies": [
+    "AMZN",
+    "MRK"
+   ],
+   "periods": [
+    "FY2019"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "AMZN",
+    "metric": "income_tax_expense",
+    "period": "FY2019",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 2374000000,
+    "unit": "USD",
+    "accession": "0001018724-22-000005",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "MRK",
+    "metric": "income_tax_expense",
+    "period": "FY2019",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 1565000000,
+    "unit": "USD",
+    "accession": "0000310158-22-000003",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    2374000000,
+    1565000000
+   ],
+   "difference": 809000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [
+   "restated"
+  ],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-042",
+  "layer": "generated",
+  "author": "template",
+  "question": "Which was larger in fiscal 2024, Starbucks's or Walmart's income tax expense, and by how much?",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "income_tax_expense",
+   "companies": [
+    "SBUX",
+    "WMT"
+   ],
+   "periods": [
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "SBUX",
+    "metric": "income_tax_expense",
+    "period": "FY2024",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 1207300000,
+    "unit": "USD",
+    "accession": "0000829224-25-000114",
+    "period_end": "2024-09-29",
+    "use": "primary"
+   },
+   {
+    "ticker": "WMT",
+    "metric": "income_tax_expense",
+    "period": "FY2024",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 5578000000,
+    "unit": "USD",
+    "accession": "0000104169-26-000055",
+    "period_end": "2024-01-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    1207300000,
+    5578000000
+   ],
+   "difference": -4370700000
+  },
+  "required_warnings": [
+   "period_mismatch"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-043",
+  "layer": "generated",
+  "author": "template",
+  "question": "Compare AbbVie's and Palantir Technologies's goodwill for fiscal 2022.",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "goodwill",
+   "companies": [
+    "ABBV",
+    "PLTR"
+   ],
+   "periods": [
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ABBV",
+    "metric": "goodwill",
+    "period": "FY2022",
+    "concept": "Goodwill",
+    "value": 32156000000,
+    "unit": "USD",
+    "accession": "0001551152-25-000020",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PLTR",
+    "metric": "goodwill",
+    "period": "FY2022",
+    "concept": "Goodwill",
+    "value": 37938000,
+    "unit": "USD",
+    "accession": "0001321655-23-000011",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    32156000000,
+    37938000
+   ],
+   "difference": 32118062000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-044",
+  "layer": "generated",
+  "author": "template",
+  "question": "Which was larger in fiscal 2023, Texas Instruments's or ExxonMobil's net income attributable to the company, and by how much?",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "net_income",
+   "companies": [
+    "TXN",
+    "XOM"
+   ],
+   "periods": [
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "TXN",
+    "metric": "net_income",
+    "period": "FY2023",
+    "concept": "NetIncomeLoss",
+    "value": 6510000000,
+    "unit": "USD",
+    "accession": "0000097476-26-000059",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "XOM",
+    "metric": "net_income",
+    "period": "FY2023",
+    "concept": "NetIncomeLoss",
+    "value": 36010000000,
+    "unit": "USD",
+    "accession": "0000034088-26-000045",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    6510000000,
+    36010000000
+   ],
+   "difference": -29500000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-045",
+  "layer": "generated",
+  "author": "template",
+  "question": "Compare FedEx's and Union Pacific's stock-based compensation expense for fiscal 2019.",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "share_based_compensation",
+   "companies": [
+    "FDX",
+    "UNP"
+   ],
+   "periods": [
+    "FY2019"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "FDX",
+    "metric": "share_based_compensation",
+    "period": "FY2019",
+    "concept": "ShareBasedCompensation",
+    "value": 174000000,
+    "unit": "USD",
+    "accession": "0001564590-21-037031",
+    "period_end": "2019-05-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UNP",
+    "metric": "share_based_compensation",
+    "period": "FY2019",
+    "concept": "ShareBasedCompensation",
+    "value": 93000000,
+    "unit": "USD",
+    "accession": "0001437749-22-002494",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    174000000,
+    93000000
+   ],
+   "difference": 81000000
+  },
+  "required_warnings": [
+   "period_mismatch"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-046",
+  "layer": "generated",
+  "author": "template",
+  "question": "Compare AbbVie's and Coca-Cola's net income attributable to the company for fiscal 2021.",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "net_income",
+   "companies": [
+    "ABBV",
+    "KO"
+   ],
+   "periods": [
+    "FY2021"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ABBV",
+    "metric": "net_income",
+    "period": "FY2021",
+    "concept": "NetIncomeLoss",
+    "value": 11542000000,
+    "unit": "USD",
+    "accession": "0001551152-24-000011",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "KO",
+    "metric": "net_income",
+    "period": "FY2021",
+    "concept": "NetIncomeLoss",
+    "value": 9771000000,
+    "unit": "USD",
+    "accession": "0000021344-24-000009",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    11542000000,
+    9771000000
+   ],
+   "difference": 1771000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-047",
+  "layer": "generated",
+  "author": "template",
+  "question": "Which was larger in fiscal 2025, AbbVie's or Bristol Myers Squibb's income tax expense, and by how much?",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "income_tax_expense",
+   "companies": [
+    "ABBV",
+    "BMY"
+   ],
+   "periods": [
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ABBV",
+    "metric": "income_tax_expense",
+    "period": "FY2025",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 2364000000,
+    "unit": "USD",
+    "accession": "0001551152-26-000008",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "BMY",
+    "metric": "income_tax_expense",
+    "period": "FY2025",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 2272000000,
+    "unit": "USD",
+    "accession": "0000014272-26-000004",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    2364000000,
+    2272000000
+   ],
+   "difference": 92000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-048",
+  "layer": "generated",
+  "author": "template",
+  "question": "Compare Coca-Cola's and Texas Instruments's goodwill for fiscal 2023.",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "goodwill",
+   "companies": [
+    "KO",
+    "TXN"
+   ],
+   "periods": [
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "KO",
+    "metric": "goodwill",
+    "period": "FY2023",
+    "concept": "Goodwill",
+    "value": 18358000000,
+    "unit": "USD",
+    "accession": "0001628280-26-010047",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TXN",
+    "metric": "goodwill",
+    "period": "FY2023",
+    "concept": "Goodwill",
+    "value": 4362000000,
+    "unit": "USD",
+    "accession": "0000097476-25-000007",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    18358000000,
+    4362000000
+   ],
+   "difference": 13996000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-049",
+  "layer": "generated",
+  "author": "template",
+  "question": "Which was larger in fiscal 2024, Booking's or United Parcel Service's operating income, and by how much?",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "operating_income",
+   "companies": [
+    "BKNG",
+    "UPS"
+   ],
+   "periods": [
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "BKNG",
+    "metric": "operating_income",
+    "period": "FY2024",
+    "concept": "OperatingIncomeLoss",
+    "value": 7555000000,
+    "unit": "USD",
+    "accession": "0001075531-26-000009",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UPS",
+    "metric": "operating_income",
+    "period": "FY2024",
+    "concept": "OperatingIncomeLoss",
+    "value": 8468000000,
+    "unit": "USD",
+    "accession": "0001628280-26-008432",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    7555000000,
+    8468000000
+   ],
+   "difference": -913000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-050",
+  "layer": "generated",
+  "author": "template",
+  "question": "Which was larger in fiscal 2020, Comcast's or Netflix's total stockholders' equity, and by how much?",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "stockholders_equity",
+   "companies": [
+    "CMCSA",
+    "NFLX"
+   ],
+   "periods": [
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "CMCSA",
+    "metric": "stockholders_equity",
+    "period": "FY2020",
+    "concept": "StockholdersEquity",
+    "value": 90323000000,
+    "unit": "USD",
+    "accession": "0001166691-22-000009",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "NFLX",
+    "metric": "stockholders_equity",
+    "period": "FY2020",
+    "concept": "StockholdersEquity",
+    "value": 11065240000,
+    "unit": "USD",
+    "accession": "0001065280-24-000030",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    90323000000,
+    11065240000
+   ],
+   "difference": 79257760000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-051",
+  "layer": "generated",
+  "author": "template",
+  "question": "Compare Amazon's and UnitedHealth Group's net income attributable to the company for fiscal 2021.",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "net_income",
+   "companies": [
+    "AMZN",
+    "UNH"
+   ],
+   "periods": [
+    "FY2021"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "AMZN",
+    "metric": "net_income",
+    "period": "FY2021",
+    "concept": "NetIncomeLoss",
+    "value": 33364000000,
+    "unit": "USD",
+    "accession": "0001018724-24-000008",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UNH",
+    "metric": "net_income",
+    "period": "FY2021",
+    "concept": "NetIncomeLoss",
+    "value": 17285000000,
+    "unit": "USD",
+    "accession": "0000731766-24-000081",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    33364000000,
+    17285000000
+   ],
+   "difference": 16079000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-052",
+  "layer": "generated",
+  "author": "template",
+  "question": "Compare Arista Networks's and Medtronic's income tax expense for fiscal 2024.",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "income_tax_expense",
+   "companies": [
+    "ANET",
+    "MDT"
+   ],
+   "periods": [
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ANET",
+    "metric": "income_tax_expense",
+    "period": "FY2024",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 413000000,
+    "unit": "USD",
+    "accession": "0001596532-26-000013",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "MDT",
+    "metric": "income_tax_expense",
+    "period": "FY2024",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 1133000000,
+    "unit": "USD",
+    "accession": "0001628280-26-044354",
+    "period_end": "2024-04-26",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    413000000,
+    1133000000
+   ],
+   "difference": -720000000
+  },
+  "required_warnings": [
+   "period_mismatch"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-053",
+  "layer": "generated",
+  "author": "template",
+  "question": "Which was larger in fiscal 2025, GE Vernova's or Netflix's revenue, and by how much?",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "revenue",
+   "companies": [
+    "GEV",
+    "NFLX"
+   ],
+   "periods": [
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "GEV",
+    "metric": "revenue",
+    "period": "FY2025",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 38068000000,
+    "unit": "USD",
+    "accession": "0001996810-26-000015",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "NFLX",
+    "metric": "revenue",
+    "period": "FY2025",
+    "concept": "Revenues",
+    "value": 45183036000,
+    "unit": "USD",
+    "accession": "0001065280-26-000034",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    38068000000,
+    45183036000
+   ],
+   "difference": -7115036000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-054",
+  "layer": "generated",
+  "author": "template",
+  "question": "Which was larger in fiscal 2022, McDonald's's or Meta Platforms's goodwill, and by how much?",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "goodwill",
+   "companies": [
+    "MCD",
+    "META"
+   ],
+   "periods": [
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MCD",
+    "metric": "goodwill",
+    "period": "FY2022",
+    "concept": "Goodwill",
+    "value": 2900400000,
+    "unit": "USD",
+    "accession": "0000063908-24-000072",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "META",
+    "metric": "goodwill",
+    "period": "FY2022",
+    "concept": "Goodwill",
+    "value": 20306000000,
+    "unit": "USD",
+    "accession": "0001326801-25-000017",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    2900400000,
+    20306000000
+   ],
+   "difference": -17405600000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-055",
+  "layer": "generated",
+  "author": "template",
+  "question": "Compare Arista Networks's and Coca-Cola's total assets for fiscal 2023.",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "total_assets",
+   "companies": [
+    "ANET",
+    "KO"
+   ],
+   "periods": [
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ANET",
+    "metric": "total_assets",
+    "period": "FY2023",
+    "concept": "Assets",
+    "value": 9956635000,
+    "unit": "USD",
+    "accession": "0001596532-25-000028",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "KO",
+    "metric": "total_assets",
+    "period": "FY2023",
+    "concept": "Assets",
+    "value": 97703000000,
+    "unit": "USD",
+    "accession": "0000021344-25-000011",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    9956635000,
+    97703000000
+   ],
+   "difference": -87746365000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-056",
+  "layer": "generated",
+  "author": "template",
+  "question": "Which was larger in fiscal 2023, Boeing's or Comcast's income tax expense, and by how much?",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "income_tax_expense",
+   "companies": [
+    "BA",
+    "CMCSA"
+   ],
+   "periods": [
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "BA",
+    "metric": "income_tax_expense",
+    "period": "FY2023",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 237000000,
+    "unit": "USD",
+    "accession": "0001628280-26-004357",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "CMCSA",
+    "metric": "income_tax_expense",
+    "period": "FY2023",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 5371000000,
+    "unit": "USD",
+    "accession": "0001628280-26-004994",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    237000000,
+    5371000000
+   ],
+   "difference": -5134000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-057",
+  "layer": "generated",
+  "author": "template",
+  "question": "Which was larger in fiscal 2023, Palo Alto Networks's or Union Pacific's stock-based compensation expense, and by how much?",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "share_based_compensation",
+   "companies": [
+    "PANW",
+    "UNP"
+   ],
+   "periods": [
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PANW",
+    "metric": "share_based_compensation",
+    "period": "FY2023",
+    "concept": "ShareBasedCompensation",
+    "value": 1074500000,
+    "unit": "USD",
+    "accession": "0001327567-25-000027",
+    "period_end": "2023-07-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UNP",
+    "metric": "share_based_compensation",
+    "period": "FY2023",
+    "concept": "ShareBasedCompensation",
+    "value": 107000000,
+    "unit": "USD",
+    "accession": "0001437749-24-003599",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    1074500000,
+    107000000
+   ],
+   "difference": 967500000
+  },
+  "required_warnings": [
+   "period_mismatch"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-058",
+  "layer": "generated",
+  "author": "template",
+  "question": "Which was larger in fiscal 2020, Danaher's or RTX's operating income, and by how much?",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "operating_income",
+   "companies": [
+    "DHR",
+    "RTX"
+   ],
+   "periods": [
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "DHR",
+    "metric": "operating_income",
+    "period": "FY2020",
+    "concept": "OperatingIncomeLoss",
+    "value": 4231000000,
+    "unit": "USD",
+    "accession": "0000313616-23-000087",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "RTX",
+    "metric": "operating_income",
+    "period": "FY2020",
+    "concept": "OperatingIncomeLoss",
+    "value": -1889000000,
+    "unit": "USD",
+    "accession": "0000101829-23-000009",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    4231000000,
+    -1889000000
+   ],
+   "difference": 6120000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-059",
+  "layer": "generated",
+  "author": "template",
+  "question": "Which was larger in fiscal 2022, Dell Technologies's or Medtronic's cost of revenue, and by how much?",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "cost_of_revenue",
+   "companies": [
+    "DELL",
+    "MDT"
+   ],
+   "periods": [
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "DELL",
+    "metric": "cost_of_revenue",
+    "period": "FY2022",
+    "concept": "CostOfRevenue",
+    "value": 79306000000,
+    "unit": "USD",
+    "accession": "0001571996-24-000036",
+    "period_end": "2022-01-28",
+    "use": "primary"
+   },
+   {
+    "ticker": "MDT",
+    "metric": "cost_of_revenue",
+    "period": "FY2022",
+    "concept": "CostOfGoodsAndServicesSold",
+    "value": 10145000000,
+    "unit": "USD",
+    "accession": "0001613103-24-000072",
+    "period_end": "2022-04-29",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    79306000000,
+    10145000000
+   ],
+   "difference": 69161000000
+  },
+  "required_warnings": [
+   "period_mismatch"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-060",
+  "layer": "generated",
+  "author": "template",
+  "question": "Which was larger in fiscal 2020, Intuit's or United Parcel Service's income tax expense, and by how much?",
+  "gold_plan": {
+   "intent": "cross_company_comparison",
+   "metric": "income_tax_expense",
+   "companies": [
+    "INTU",
+    "UPS"
+   ],
+   "periods": [
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "INTU",
+    "metric": "income_tax_expense",
+    "period": "FY2020",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 372000000,
+    "unit": "USD",
+    "accession": "0000896878-22-000028",
+    "period_end": "2020-07-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UPS",
+    "metric": "income_tax_expense",
+    "period": "FY2020",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 501000000,
+    "unit": "USD",
+    "accession": "0001090727-23-000006",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    372000000,
+    501000000
+   ],
+   "difference": -129000000
+  },
+  "required_warnings": [
+   "period_mismatch"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-061",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the dollar change in Philip Morris International's total liabilities between FY2023 and FY2024?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "total_liabilities",
+   "companies": [
+    "PM"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PM",
+    "metric": "total_liabilities",
+    "period": "FY2023",
+    "concept": "Liabilities",
+    "value": 74750000000,
+    "unit": "USD",
+    "accession": "0001413329-25-000013",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PM",
+    "metric": "total_liabilities",
+    "period": "FY2024",
+    "concept": "Liabilities",
+    "value": 71654000000,
+    "unit": "USD",
+    "accession": "0001628280-26-005939",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -3096000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-062",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the dollar change in Philip Morris International's research and development expense between FY2021 and FY2022?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "research_and_development",
+   "companies": [
+    "PM"
+   ],
+   "periods": [
+    "FY2021",
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PM",
+    "metric": "research_and_development",
+    "period": "FY2021",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 617000000,
+    "unit": "USD",
+    "accession": "0001413329-24-000013",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PM",
+    "metric": "research_and_development",
+    "period": "FY2022",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 642000000,
+    "unit": "USD",
+    "accession": "0001413329-25-000013",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 25000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-063",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the dollar change in Sandisk's inventory between FY2024 and FY2025?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "inventory",
+   "companies": [
+    "SNDK"
+   ],
+   "periods": [
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "SNDK",
+    "metric": "inventory",
+    "period": "FY2024",
+    "concept": "InventoryNet",
+    "value": 1955000000,
+    "unit": "USD",
+    "accession": "0002023554-25-000034",
+    "period_end": "2024-06-28",
+    "use": "primary"
+   },
+   {
+    "ticker": "SNDK",
+    "metric": "inventory",
+    "period": "FY2025",
+    "concept": "InventoryNet",
+    "value": 2079000000,
+    "unit": "USD",
+    "accession": "0001628280-26-057406",
+    "period_end": "2025-06-27",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 124000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-064",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how much did T-Mobile US's total assets change from fiscal 2023 to fiscal 2024?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "total_assets",
+   "companies": [
+    "TMUS"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "TMUS",
+    "metric": "total_assets",
+    "period": "FY2023",
+    "concept": "Assets",
+    "value": 207682000000,
+    "unit": "USD",
+    "accession": "0001283699-25-000012",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TMUS",
+    "metric": "total_assets",
+    "period": "FY2024",
+    "concept": "Assets",
+    "value": 208035000000,
+    "unit": "USD",
+    "accession": "0001283699-26-000010",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 353000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-065",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the dollar change in Alphabet's net income attributable to the company between FY2023 and FY2024?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "net_income",
+   "companies": [
+    "GOOGL"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "GOOGL",
+    "metric": "net_income",
+    "period": "FY2023",
+    "concept": "NetIncomeLoss",
+    "value": 73795000000,
+    "unit": "USD",
+    "accession": "0001652044-26-000018",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "GOOGL",
+    "metric": "net_income",
+    "period": "FY2024",
+    "concept": "NetIncomeLoss",
+    "value": 100118000000,
+    "unit": "USD",
+    "accession": "0001652044-26-000018",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 26323000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-066",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the dollar change in Coca-Cola's total assets between FY2020 and FY2021?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "total_assets",
+   "companies": [
+    "KO"
+   ],
+   "periods": [
+    "FY2020",
+    "FY2021"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "KO",
+    "metric": "total_assets",
+    "period": "FY2020",
+    "concept": "Assets",
+    "value": 87296000000,
+    "unit": "USD",
+    "accession": "0000021344-22-000009",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "KO",
+    "metric": "total_assets",
+    "period": "FY2021",
+    "concept": "Assets",
+    "value": 94354000000,
+    "unit": "USD",
+    "accession": "0000021344-23-000011",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 7058000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-067",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how much did McDonald's's goodwill change from fiscal 2024 to fiscal 2025?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "goodwill",
+   "companies": [
+    "MCD"
+   ],
+   "periods": [
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MCD",
+    "metric": "goodwill",
+    "period": "FY2024",
+    "concept": "Goodwill",
+    "value": 3145000000,
+    "unit": "USD",
+    "accession": "0000063908-26-000035",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "MCD",
+    "metric": "goodwill",
+    "period": "FY2025",
+    "concept": "Goodwill",
+    "value": 3354000000,
+    "unit": "USD",
+    "accession": "0000063908-26-000035",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 209000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-068",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how much did McDonald's's goodwill change from fiscal 2023 to fiscal 2024?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "goodwill",
+   "companies": [
+    "MCD"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MCD",
+    "metric": "goodwill",
+    "period": "FY2023",
+    "concept": "Goodwill",
+    "value": 3040000000,
+    "unit": "USD",
+    "accession": "0000063908-25-000012",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "MCD",
+    "metric": "goodwill",
+    "period": "FY2024",
+    "concept": "Goodwill",
+    "value": 3145000000,
+    "unit": "USD",
+    "accession": "0000063908-26-000035",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 105000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-069",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the dollar change in Pfizer's goodwill between FY2023 and FY2024?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "goodwill",
+   "companies": [
+    "PFE"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PFE",
+    "metric": "goodwill",
+    "period": "FY2023",
+    "concept": "Goodwill",
+    "value": 67783000000,
+    "unit": "USD",
+    "accession": "0000078003-26-000026",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PFE",
+    "metric": "goodwill",
+    "period": "FY2024",
+    "concept": "Goodwill",
+    "value": 68527000000,
+    "unit": "USD",
+    "accession": "0000078003-26-000026",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 744000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-070",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how much did Palantir Technologies's total assets change from fiscal 2022 to fiscal 2023?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "total_assets",
+   "companies": [
+    "PLTR"
+   ],
+   "periods": [
+    "FY2022",
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PLTR",
+    "metric": "total_assets",
+    "period": "FY2022",
+    "concept": "Assets",
+    "value": 3461239000,
+    "unit": "USD",
+    "accession": "0001321655-24-000022",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PLTR",
+    "metric": "total_assets",
+    "period": "FY2023",
+    "concept": "Assets",
+    "value": 4522425000,
+    "unit": "USD",
+    "accession": "0001321655-25-000022",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 1061186000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-071",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how much did Palantir Technologies's income tax expense change from fiscal 2022 to fiscal 2023?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "income_tax_expense",
+   "companies": [
+    "PLTR"
+   ],
+   "periods": [
+    "FY2022",
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PLTR",
+    "metric": "income_tax_expense",
+    "period": "FY2022",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 10067000,
+    "unit": "USD",
+    "accession": "0001321655-25-000022",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PLTR",
+    "metric": "income_tax_expense",
+    "period": "FY2023",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 19716000,
+    "unit": "USD",
+    "accession": "0001321655-26-000011",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 9649000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-072",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the dollar change in UnitedHealth Group's net cash from operating activities between FY2021 and FY2022?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "operating_cash_flow",
+   "companies": [
+    "UNH"
+   ],
+   "periods": [
+    "FY2021",
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "UNH",
+    "metric": "operating_cash_flow",
+    "period": "FY2021",
+    "concept": "NetCashProvidedByUsedInOperatingActivities",
+    "value": 22343000000,
+    "unit": "USD",
+    "accession": "0000731766-24-000081",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UNH",
+    "metric": "operating_cash_flow",
+    "period": "FY2022",
+    "concept": "NetCashProvidedByUsedInOperatingActivities",
+    "value": 26206000000,
+    "unit": "USD",
+    "accession": "0000731766-25-000063",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 3863000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-073",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the dollar change in Coca-Cola's stock-based compensation expense between FY2021 and FY2022?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "share_based_compensation",
+   "companies": [
+    "KO"
+   ],
+   "periods": [
+    "FY2021",
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "KO",
+    "metric": "share_based_compensation",
+    "period": "FY2021",
+    "concept": "ShareBasedCompensation",
+    "value": 337000000,
+    "unit": "USD",
+    "accession": "0000021344-24-000009",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "KO",
+    "metric": "share_based_compensation",
+    "period": "FY2022",
+    "concept": "ShareBasedCompensation",
+    "value": 356000000,
+    "unit": "USD",
+    "accession": "0000021344-25-000011",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 19000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-074",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how much did Philip Morris International's inventory change from fiscal 2020 to fiscal 2021?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "inventory",
+   "companies": [
+    "PM"
+   ],
+   "periods": [
+    "FY2020",
+    "FY2021"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PM",
+    "metric": "inventory",
+    "period": "FY2020",
+    "concept": "InventoryNet",
+    "value": 9591000000,
+    "unit": "USD",
+    "accession": "0001413329-22-000011",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PM",
+    "metric": "inventory",
+    "period": "FY2021",
+    "concept": "InventoryNet",
+    "value": 8720000000,
+    "unit": "USD",
+    "accession": "0001413329-23-000025",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -871000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-075",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the dollar change in Palo Alto Networks's total operating expenses between FY2022 and FY2023?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "operating_expenses",
+   "companies": [
+    "PANW"
+   ],
+   "periods": [
+    "FY2022",
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PANW",
+    "metric": "operating_expenses",
+    "period": "FY2022",
+    "concept": "OperatingExpenses",
+    "value": 3971600000,
+    "unit": "USD",
+    "accession": "0001327567-24-000029",
+    "period_end": "2022-07-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PANW",
+    "metric": "operating_expenses",
+    "period": "FY2023",
+    "concept": "OperatingExpenses",
+    "value": 4595700000,
+    "unit": "USD",
+    "accession": "0001327567-25-000027",
+    "period_end": "2023-07-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 624100000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-076",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the dollar change in Alphabet's stock-based compensation expense between FY2021 and FY2022?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "share_based_compensation",
+   "companies": [
+    "GOOGL"
+   ],
+   "periods": [
+    "FY2021",
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "GOOGL",
+    "metric": "share_based_compensation",
+    "period": "FY2021",
+    "concept": "ShareBasedCompensation",
+    "value": 15376000000,
+    "unit": "USD",
+    "accession": "0001652044-24-000022",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "GOOGL",
+    "metric": "share_based_compensation",
+    "period": "FY2022",
+    "concept": "ShareBasedCompensation",
+    "value": 19362000000,
+    "unit": "USD",
+    "accession": "0001652044-25-000014",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 3986000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-077",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how much did ServiceNow's operating income change from fiscal 2020 to fiscal 2021?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "operating_income",
+   "companies": [
+    "NOW"
+   ],
+   "periods": [
+    "FY2020",
+    "FY2021"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "NOW",
+    "metric": "operating_income",
+    "period": "FY2020",
+    "concept": "OperatingIncomeLoss",
+    "value": 199000000,
+    "unit": "USD",
+    "accession": "0001373715-23-000035",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "NOW",
+    "metric": "operating_income",
+    "period": "FY2021",
+    "concept": "OperatingIncomeLoss",
+    "value": 257000000,
+    "unit": "USD",
+    "accession": "0001373715-24-000030",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 58000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-078",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the dollar change in Eli Lilly's total assets between FY2021 and FY2022?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "total_assets",
+   "companies": [
+    "LLY"
+   ],
+   "periods": [
+    "FY2021",
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "LLY",
+    "metric": "total_assets",
+    "period": "FY2021",
+    "concept": "Assets",
+    "value": 48806000000,
+    "unit": "USD",
+    "accession": "0000059478-23-000082",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "LLY",
+    "metric": "total_assets",
+    "period": "FY2022",
+    "concept": "Assets",
+    "value": 49489800000,
+    "unit": "USD",
+    "accession": "0000059478-24-000065",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 683800000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-079",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the dollar change in Coca-Cola's cash and cash equivalents between FY2021 and FY2022?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "cash_and_equivalents",
+   "companies": [
+    "KO"
+   ],
+   "periods": [
+    "FY2021",
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "KO",
+    "metric": "cash_and_equivalents",
+    "period": "FY2021",
+    "concept": "CashAndCashEquivalentsAtCarryingValue",
+    "value": 9684000000,
+    "unit": "USD",
+    "accession": "0000021344-24-000009",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "KO",
+    "metric": "cash_and_equivalents",
+    "period": "FY2022",
+    "concept": "CashAndCashEquivalentsAtCarryingValue",
+    "value": 9519000000,
+    "unit": "USD",
+    "accession": "0000021344-25-000011",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -165000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-080",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the dollar change in PepsiCo's cost of revenue between FY2024 and FY2025?",
+  "gold_plan": {
+   "intent": "absolute_change",
+   "metric": "cost_of_revenue",
+   "companies": [
+    "PEP"
+   ],
+   "periods": [
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PEP",
+    "metric": "cost_of_revenue",
+    "period": "FY2024",
+    "concept": "CostOfGoodsAndServicesSold",
+    "value": 41744000000,
+    "unit": "USD",
+    "accession": "0000077476-26-000007",
+    "period_end": "2024-12-28",
+    "use": "primary"
+   },
+   {
+    "ticker": "PEP",
+    "metric": "cost_of_revenue",
+    "period": "FY2025",
+    "concept": "CostOfGoodsAndServicesSold",
+    "value": 43066000000,
+    "unit": "USD",
+    "accession": "0000077476-26-000007",
+    "period_end": "2025-12-27",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 1322000000,
+   "unit": "USD"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-081",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the year-over-year percent change in Uber's net income attributable to the company in fiscal 2023?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "net_income",
+   "companies": [
+    "UBER"
+   ],
+   "periods": [
+    "FY2022",
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "not_meaningful",
+  "gold_cells": [
+   {
+    "ticker": "UBER",
+    "metric": "net_income",
+    "period": "FY2022",
+    "concept": "NetIncomeLoss",
+    "value": -9141000000,
+    "unit": "USD",
+    "accession": "0001543151-25-000008",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UBER",
+    "metric": "net_income",
+    "period": "FY2023",
+    "concept": "NetIncomeLoss",
+    "value": 1887000000,
+    "unit": "USD",
+    "accession": "0001543151-26-000015",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "not_meaningful",
+   "absolute_change": 11028000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-082",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the year-over-year percent change in Lowe's's total stockholders' equity in fiscal 2023?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "stockholders_equity",
+   "companies": [
+    "LOW"
+   ],
+   "periods": [
+    "FY2022",
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "not_meaningful",
+  "gold_cells": [
+   {
+    "ticker": "LOW",
+    "metric": "stockholders_equity",
+    "period": "FY2022",
+    "concept": "StockholdersEquity",
+    "value": -14254000000,
+    "unit": "USD",
+    "accession": "0000060667-26-000029",
+    "period_end": "2023-02-03",
+    "use": "primary"
+   },
+   {
+    "ticker": "LOW",
+    "metric": "stockholders_equity",
+    "period": "FY2023",
+    "concept": "StockholdersEquity",
+    "value": -15050000000,
+    "unit": "USD",
+    "accession": "0000060667-26-000029",
+    "period_end": "2024-02-02",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "not_meaningful",
+   "absolute_change": -796000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-083",
+  "layer": "generated",
+  "author": "template",
+  "question": "By what percentage did Dell Technologies's operating income change from fiscal 2019 to fiscal 2020?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "operating_income",
+   "companies": [
+    "DELL"
+   ],
+   "periods": [
+    "FY2019",
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "not_meaningful",
+  "gold_cells": [
+   {
+    "ticker": "DELL",
+    "metric": "operating_income",
+    "period": "FY2019",
+    "concept": "OperatingIncomeLoss",
+    "value": -191000000,
+    "unit": "USD",
+    "accession": "0001571996-21-000007",
+    "period_end": "2019-02-01",
+    "use": "primary"
+   },
+   {
+    "ticker": "DELL",
+    "metric": "operating_income",
+    "period": "FY2020",
+    "concept": "OperatingIncomeLoss",
+    "value": 2366000000,
+    "unit": "USD",
+    "accession": "0001571996-22-000009",
+    "period_end": "2020-01-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "not_meaningful",
+   "absolute_change": 2557000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [
+   "restated"
+  ],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-084",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the year-over-year percent change in GE Vernova's net cash from operating activities in fiscal 2023?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "operating_cash_flow",
+   "companies": [
+    "GEV"
+   ],
+   "periods": [
+    "FY2022",
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "not_meaningful",
+  "gold_cells": [
+   {
+    "ticker": "GEV",
+    "metric": "operating_cash_flow",
+    "period": "FY2022",
+    "concept": "NetCashProvidedByUsedInOperatingActivities",
+    "value": -114000000,
+    "unit": "USD",
+    "accession": "0001996810-25-000011",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "GEV",
+    "metric": "operating_cash_flow",
+    "period": "FY2023",
+    "concept": "NetCashProvidedByUsedInOperatingActivities",
+    "value": 1186000000,
+    "unit": "USD",
+    "accession": "0001996810-26-000015",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "not_meaningful",
+   "absolute_change": 1300000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-085",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the year-over-year percent change in Altria's diluted earnings per share in fiscal 2020?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "eps_diluted",
+   "companies": [
+    "MO"
+   ],
+   "periods": [
+    "FY2019",
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "not_meaningful",
+  "gold_cells": [
+   {
+    "ticker": "MO",
+    "metric": "eps_diluted",
+    "period": "FY2019",
+    "concept": "EarningsPerShareDiluted",
+    "value": -0.7,
+    "unit": "USD/shares",
+    "accession": "0000764180-22-000019",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "MO",
+    "metric": "eps_diluted",
+    "period": "FY2020",
+    "concept": "EarningsPerShareDiluted",
+    "value": 2.4,
+    "unit": "USD/shares",
+    "accession": "0000764180-23-000020",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "not_meaningful",
+   "absolute_change": 3.0999999999999996
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-086",
+  "layer": "generated",
+  "author": "template",
+  "question": "By what percentage did IBM's income tax expense change from fiscal 2020 to fiscal 2021?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "income_tax_expense",
+   "companies": [
+    "IBM"
+   ],
+   "periods": [
+    "FY2020",
+    "FY2021"
+   ]
+  },
+  "gold_outcome": "not_meaningful",
+  "gold_cells": [
+   {
+    "ticker": "IBM",
+    "metric": "income_tax_expense",
+    "period": "FY2020",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": -1360000000,
+    "unit": "USD",
+    "accession": "0001558370-23-002376",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "IBM",
+    "metric": "income_tax_expense",
+    "period": "FY2021",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 124000000,
+    "unit": "USD",
+    "accession": "0000051143-24-000012",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "not_meaningful",
+   "absolute_change": 1484000000
+  },
+  "required_warnings": [],
+  "advisory_warnings": [
+   "restated"
+  ],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-087",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the year-over-year percent change in Tesla's goodwill in fiscal 2022?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "goodwill",
+   "companies": [
+    "TSLA"
+   ],
+   "periods": [
+    "FY2021",
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "TSLA",
+    "metric": "goodwill",
+    "period": "FY2021",
+    "concept": "Goodwill",
+    "value": 200000000,
+    "unit": "USD",
+    "accession": "0000950170-23-001409",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TSLA",
+    "metric": "goodwill",
+    "period": "FY2022",
+    "concept": "Goodwill",
+    "value": 194000000,
+    "unit": "USD",
+    "accession": "0001628280-24-002390",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -3.0,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-088",
+  "layer": "generated",
+  "author": "template",
+  "question": "By what percentage did Netflix's research and development expense change from fiscal 2020 to fiscal 2021?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "research_and_development",
+   "companies": [
+    "NFLX"
+   ],
+   "periods": [
+    "FY2020",
+    "FY2021"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "NFLX",
+    "metric": "research_and_development",
+    "period": "FY2020",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 1829600000,
+    "unit": "USD",
+    "accession": "0001065280-23-000035",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "NFLX",
+    "metric": "research_and_development",
+    "period": "FY2021",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 2273885000,
+    "unit": "USD",
+    "accession": "0001065280-24-000030",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 24.28317665063402,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [
+   "restated"
+  ],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-089",
+  "layer": "generated",
+  "author": "template",
+  "question": "By what percentage did Palo Alto Networks's total stockholders' equity change from fiscal 2021 to fiscal 2022?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "stockholders_equity",
+   "companies": [
+    "PANW"
+   ],
+   "periods": [
+    "FY2021",
+    "FY2022"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PANW",
+    "metric": "stockholders_equity",
+    "period": "FY2021",
+    "concept": "StockholdersEquity",
+    "value": 634500000,
+    "unit": "USD",
+    "accession": "0001327567-24-000029",
+    "period_end": "2021-07-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PANW",
+    "metric": "stockholders_equity",
+    "period": "FY2022",
+    "concept": "StockholdersEquity",
+    "value": 210000000,
+    "unit": "USD",
+    "accession": "0001327567-25-000027",
+    "period_end": "2022-07-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -66.903073286052,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-090",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the year-over-year percent change in Walt Disney's inventory in fiscal 2025?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "inventory",
+   "companies": [
+    "DIS"
+   ],
+   "periods": [
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "DIS",
+    "metric": "inventory",
+    "period": "FY2024",
+    "concept": "InventoryNet",
+    "value": 2022000000,
+    "unit": "USD",
+    "accession": "0001744489-25-000155",
+    "period_end": "2024-09-28",
+    "use": "primary"
+   },
+   {
+    "ticker": "DIS",
+    "metric": "inventory",
+    "period": "FY2025",
+    "concept": "InventoryNet",
+    "value": 2134000000,
+    "unit": "USD",
+    "accession": "0001744489-25-000155",
+    "period_end": "2025-09-27",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 5.539070227497527,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-091",
+  "layer": "generated",
+  "author": "template",
+  "question": "By what percentage did Lam Research's total assets change from fiscal 2024 to fiscal 2025?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "total_assets",
+   "companies": [
+    "LRCX"
+   ],
+   "periods": [
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "LRCX",
+    "metric": "total_assets",
+    "period": "FY2024",
+    "concept": "Assets",
+    "value": 18744728000,
+    "unit": "USD",
+    "accession": "0000707549-25-000075",
+    "period_end": "2024-06-30",
+    "use": "primary"
+   },
+   {
+    "ticker": "LRCX",
+    "metric": "total_assets",
+    "period": "FY2025",
+    "concept": "Assets",
+    "value": 21345260000,
+    "unit": "USD",
+    "accession": "0000707549-26-000037",
+    "period_end": "2025-06-29",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 13.873404831481151,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-092",
+  "layer": "generated",
+  "author": "template",
+  "question": "By what percentage did Dell Technologies's goodwill change from fiscal 2022 to fiscal 2023?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "goodwill",
+   "companies": [
+    "DELL"
+   ],
+   "periods": [
+    "FY2022",
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "DELL",
+    "metric": "goodwill",
+    "period": "FY2022",
+    "concept": "Goodwill",
+    "value": 19770000000,
+    "unit": "USD",
+    "accession": "0001571996-23-000007",
+    "period_end": "2022-01-28",
+    "use": "primary"
+   },
+   {
+    "ticker": "DELL",
+    "metric": "goodwill",
+    "period": "FY2023",
+    "concept": "Goodwill",
+    "value": 19676000000,
+    "unit": "USD",
+    "accession": "0001571996-25-000034",
+    "period_end": "2023-02-03",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -0.47546788062721296,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-093",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the year-over-year percent change in Intuitive Surgical's total operating expenses in fiscal 2020?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "operating_expenses",
+   "companies": [
+    "ISRG"
+   ],
+   "periods": [
+    "FY2019",
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ISRG",
+    "metric": "operating_expenses",
+    "period": "FY2019",
+    "concept": "OperatingExpenses",
+    "value": 1735700000,
+    "unit": "USD",
+    "accession": "0001035267-22-000014",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "ISRG",
+    "metric": "operating_expenses",
+    "period": "FY2020",
+    "concept": "OperatingExpenses",
+    "value": 1811400000,
+    "unit": "USD",
+    "accession": "0001035267-23-000019",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 4.361352768335542,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-094",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the year-over-year percent change in Pfizer's diluted earnings per share in fiscal 2020?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "eps_diluted",
+   "companies": [
+    "PFE"
+   ],
+   "periods": [
+    "FY2019",
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PFE",
+    "metric": "eps_diluted",
+    "period": "FY2019",
+    "concept": "EarningsPerShareDiluted",
+    "value": 2.82,
+    "unit": "USD/shares",
+    "accession": "0000078003-22-000027",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PFE",
+    "metric": "eps_diluted",
+    "period": "FY2020",
+    "concept": "EarningsPerShareDiluted",
+    "value": 1.63,
+    "unit": "USD/shares",
+    "accession": "0000078003-23-000024",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -42.198581560283685,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [
+   "restated"
+  ],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-095",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the year-over-year percent change in RTX's net income attributable to the company in fiscal 2020?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "net_income",
+   "companies": [
+    "RTX"
+   ],
+   "periods": [
+    "FY2019",
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "RTX",
+    "metric": "net_income",
+    "period": "FY2019",
+    "concept": "NetIncomeLoss",
+    "value": 5537000000,
+    "unit": "USD",
+    "accession": "0000101829-22-000005",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "RTX",
+    "metric": "net_income",
+    "period": "FY2020",
+    "concept": "NetIncomeLoss",
+    "value": -3519000000,
+    "unit": "USD",
+    "accession": "0000101829-23-000009",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -163.55427126602854,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-096",
+  "layer": "generated",
+  "author": "template",
+  "question": "By what percentage did Lam Research's revenue change from fiscal 2020 to fiscal 2021?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "revenue",
+   "companies": [
+    "LRCX"
+   ],
+   "periods": [
+    "FY2020",
+    "FY2021"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "LRCX",
+    "metric": "revenue",
+    "period": "FY2020",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 10044736000,
+    "unit": "USD",
+    "accession": "0000707549-22-000107",
+    "period_end": "2020-06-28",
+    "use": "primary"
+   },
+   {
+    "ticker": "LRCX",
+    "metric": "revenue",
+    "period": "FY2021",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 14626150000,
+    "unit": "USD",
+    "accession": "0000707549-23-000102",
+    "period_end": "2021-06-27",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 45.61009866262289,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-097",
+  "layer": "generated",
+  "author": "template",
+  "question": "By what percentage did UnitedHealth Group's selling, general and administrative expense change from fiscal 2023 to fiscal 2024?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "selling_general_administrative",
+   "companies": [
+    "UNH"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "UNH",
+    "metric": "selling_general_administrative",
+    "period": "FY2023",
+    "concept": "SellingGeneralAndAdministrativeExpense",
+    "value": 54628000000,
+    "unit": "USD",
+    "accession": "0000731766-26-000062",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UNH",
+    "metric": "selling_general_administrative",
+    "period": "FY2024",
+    "concept": "SellingGeneralAndAdministrativeExpense",
+    "value": 53013000000,
+    "unit": "USD",
+    "accession": "0000731766-26-000062",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -2.956359376144102,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-098",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the year-over-year percent change in GE Vernova's cost of revenue in fiscal 2025?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "cost_of_revenue",
+   "companies": [
+    "GEV"
+   ],
+   "periods": [
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "GEV",
+    "metric": "cost_of_revenue",
+    "period": "FY2024",
+    "concept": "CostOfGoodsAndServicesSold",
+    "value": 28850000000,
+    "unit": "USD",
+    "accession": "0001996810-26-000015",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "GEV",
+    "metric": "cost_of_revenue",
+    "period": "FY2025",
+    "concept": "CostOfGoodsAndServicesSold",
+    "value": 30533000000,
+    "unit": "USD",
+    "accession": "0001996810-26-000015",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 5.8336221837088384,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-099",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the year-over-year percent change in Verizon's selling, general and administrative expense in fiscal 2020?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "selling_general_administrative",
+   "companies": [
+    "VZ"
+   ],
+   "periods": [
+    "FY2019",
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "VZ",
+    "metric": "selling_general_administrative",
+    "period": "FY2019",
+    "concept": "SellingGeneralAndAdministrativeExpense",
+    "value": 29896000000,
+    "unit": "USD",
+    "accession": "0000732712-22-000008",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "VZ",
+    "metric": "selling_general_administrative",
+    "period": "FY2020",
+    "concept": "SellingGeneralAndAdministrativeExpense",
+    "value": 31573000000,
+    "unit": "USD",
+    "accession": "0000732712-23-000012",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 5.609446079743109,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-100",
+  "layer": "generated",
+  "author": "template",
+  "question": "By what percentage did American Tower's total stockholders' equity change from fiscal 2019 to fiscal 2020?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "stockholders_equity",
+   "companies": [
+    "AMT"
+   ],
+   "periods": [
+    "FY2019",
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "AMT",
+    "metric": "stockholders_equity",
+    "period": "FY2019",
+    "concept": "StockholdersEquity",
+    "value": 5055400000,
+    "unit": "USD",
+    "accession": "0001053507-21-000026",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "AMT",
+    "metric": "stockholders_equity",
+    "period": "FY2020",
+    "concept": "StockholdersEquity",
+    "value": 4093500000,
+    "unit": "USD",
+    "accession": "0001053507-22-000017",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -19.027178858250586,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-101",
+  "layer": "generated",
+  "author": "template",
+  "question": "By what percentage did Lam Research's selling, general and administrative expense change from fiscal 2022 to fiscal 2023?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "selling_general_administrative",
+   "companies": [
+    "LRCX"
+   ],
+   "periods": [
+    "FY2022",
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "LRCX",
+    "metric": "selling_general_administrative",
+    "period": "FY2022",
+    "concept": "SellingGeneralAndAdministrativeExpense",
+    "value": 885737000,
+    "unit": "USD",
+    "accession": "0000707549-24-000106",
+    "period_end": "2022-06-26",
+    "use": "primary"
+   },
+   {
+    "ticker": "LRCX",
+    "metric": "selling_general_administrative",
+    "period": "FY2023",
+    "concept": "SellingGeneralAndAdministrativeExpense",
+    "value": 832753000,
+    "unit": "USD",
+    "accession": "0000707549-25-000075",
+    "period_end": "2023-06-25",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -5.981911109053816,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-102",
+  "layer": "generated",
+  "author": "template",
+  "question": "By what percentage did Micron Technology's gross profit change from fiscal 2019 to fiscal 2020?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "gross_profit",
+   "companies": [
+    "MU"
+   ],
+   "periods": [
+    "FY2019",
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MU",
+    "metric": "gross_profit",
+    "period": "FY2019",
+    "concept": "GrossProfit",
+    "value": 10702000000,
+    "unit": "USD",
+    "accession": "0000723125-21-000065",
+    "period_end": "2019-08-29",
+    "use": "primary"
+   },
+   {
+    "ticker": "MU",
+    "metric": "gross_profit",
+    "period": "FY2020",
+    "concept": "GrossProfit",
+    "value": 6552000000,
+    "unit": "USD",
+    "accession": "0000723125-22-000048",
+    "period_end": "2020-09-03",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -38.77779854232853,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-103",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was the year-over-year percent change in IBM's stock-based compensation expense in fiscal 2021?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "share_based_compensation",
+   "companies": [
+    "IBM"
+   ],
+   "periods": [
+    "FY2020",
+    "FY2021"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "IBM",
+    "metric": "share_based_compensation",
+    "period": "FY2020",
+    "concept": "ShareBasedCompensation",
+    "value": 937000000,
+    "unit": "USD",
+    "accession": "0001558370-23-002376",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "IBM",
+    "metric": "share_based_compensation",
+    "period": "FY2021",
+    "concept": "ShareBasedCompensation",
+    "value": 982000000,
+    "unit": "USD",
+    "accession": "0000051143-24-000012",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 4.8025613660619,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-104",
+  "layer": "generated",
+  "author": "template",
+  "question": "By what percentage did Dell Technologies's capital expenditures change from fiscal 2023 to fiscal 2024?",
+  "gold_plan": {
+   "intent": "percent_change",
+   "metric": "capital_expenditures",
+   "companies": [
+    "DELL"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "DELL",
+    "metric": "capital_expenditures",
+    "period": "FY2023",
+    "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "value": 3003000000,
+    "unit": "USD",
+    "accession": "0001571996-25-000034",
+    "period_end": "2023-02-03",
+    "use": "primary"
+   },
+   {
+    "ticker": "DELL",
+    "metric": "capital_expenditures",
+    "period": "FY2024",
+    "concept": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "value": 2756000000,
+    "unit": "USD",
+    "accession": "0001571996-26-000008",
+    "period_end": "2024-02-02",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -8.225108225108226,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-105",
+  "layer": "generated",
+  "author": "template",
+  "question": "How did Arista Networks's R&D as a share of revenue move between FY2024 and FY2025, in percentage points?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "rd_intensity",
+   "companies": [
+    "ANET"
+   ],
+   "periods": [
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ANET",
+    "metric": "research_and_development",
+    "period": "FY2024",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 996700000,
+    "unit": "USD",
+    "accession": "0001596532-26-000013",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "ANET",
+    "metric": "revenue",
+    "period": "FY2024",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 7003100000,
+    "unit": "USD",
+    "accession": "0001596532-26-000013",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "ANET",
+    "metric": "research_and_development",
+    "period": "FY2025",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 1237300000,
+    "unit": "USD",
+    "accession": "0001596532-26-000013",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "ANET",
+    "metric": "revenue",
+    "period": "FY2025",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 9005700000,
+    "unit": "USD",
+    "accession": "0001596532-26-000013",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -0.4931922040295328,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-106",
+  "layer": "generated",
+  "author": "template",
+  "question": "How did Palantir Technologies's net margin move between FY2019 and FY2020, in percentage points?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "net_margin",
+   "companies": [
+    "PLTR"
+   ],
+   "periods": [
+    "FY2019",
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PLTR",
+    "metric": "net_income",
+    "period": "FY2019",
+    "concept": "NetIncomeLoss",
+    "value": -579646000,
+    "unit": "USD",
+    "accession": "0001193125-22-050913",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PLTR",
+    "metric": "revenue",
+    "period": "FY2019",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 742555000,
+    "unit": "USD",
+    "accession": "0001193125-22-050913",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PLTR",
+    "metric": "net_income",
+    "period": "FY2020",
+    "concept": "NetIncomeLoss",
+    "value": -1166391000,
+    "unit": "USD",
+    "accession": "0001321655-23-000011",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PLTR",
+    "metric": "revenue",
+    "period": "FY2020",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 1092673000,
+    "unit": "USD",
+    "accession": "0001321655-23-000011",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -28.68555563518941,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-107",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how many percentage points did GE Aerospace's net margin change from fiscal 2019 to fiscal 2020?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "net_margin",
+   "companies": [
+    "GE"
+   ],
+   "periods": [
+    "FY2019",
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "GE",
+    "metric": "net_income",
+    "period": "FY2019",
+    "concept": "NetIncomeLoss",
+    "value": -4979000000,
+    "unit": "USD",
+    "accession": "0000040545-22-000008",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "GE",
+    "metric": "revenue",
+    "period": "FY2019",
+    "concept": "Revenues",
+    "value": 90221000000,
+    "unit": "USD",
+    "accession": "0000040545-22-000008",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "GE",
+    "metric": "net_income",
+    "period": "FY2020",
+    "concept": "NetIncomeLoss",
+    "value": 5704000000,
+    "unit": "USD",
+    "accession": "0000040545-23-000023",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "GE",
+    "metric": "revenue",
+    "period": "FY2020",
+    "concept": "Revenues",
+    "value": 75833000000,
+    "unit": "USD",
+    "accession": "0000040545-23-000023",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 13.040462124009448,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [
+   "restated"
+  ],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-108",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how many percentage points did United Parcel Service's operating margin change from fiscal 2022 to fiscal 2023?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "operating_margin",
+   "companies": [
+    "UPS"
+   ],
+   "periods": [
+    "FY2022",
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "UPS",
+    "metric": "operating_income",
+    "period": "FY2022",
+    "concept": "OperatingIncomeLoss",
+    "value": 13094000000,
+    "unit": "USD",
+    "accession": "0001090727-25-000019",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UPS",
+    "metric": "revenue",
+    "period": "FY2022",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 100338000000,
+    "unit": "USD",
+    "accession": "0001090727-25-000019",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UPS",
+    "metric": "operating_income",
+    "period": "FY2023",
+    "concept": "OperatingIncomeLoss",
+    "value": 9141000000,
+    "unit": "USD",
+    "accession": "0001628280-26-008432",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UPS",
+    "metric": "revenue",
+    "period": "FY2023",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 90958000000,
+    "unit": "USD",
+    "accession": "0001628280-26-008432",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -3.000198102155517,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-109",
+  "layer": "generated",
+  "author": "template",
+  "question": "How did Tesla's gross margin move between FY2024 and FY2025, in percentage points?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "gross_margin",
+   "companies": [
+    "TSLA"
+   ],
+   "periods": [
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "TSLA",
+    "metric": "gross_profit",
+    "period": "FY2024",
+    "concept": "GrossProfit",
+    "value": 17450000000,
+    "unit": "USD",
+    "accession": "0001628280-26-003952",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TSLA",
+    "metric": "revenue",
+    "period": "FY2024",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 97690000000,
+    "unit": "USD",
+    "accession": "0001628280-26-003952",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TSLA",
+    "metric": "gross_profit",
+    "period": "FY2025",
+    "concept": "GrossProfit",
+    "value": 17094000000,
+    "unit": "USD",
+    "accession": "0001628280-26-003952",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TSLA",
+    "metric": "revenue",
+    "period": "FY2025",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 94827000000,
+    "unit": "USD",
+    "accession": "0001628280-26-003952",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 0.16388476039545796,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-110",
+  "layer": "generated",
+  "author": "template",
+  "question": "How did T-Mobile US's net margin move between FY2022 and FY2023, in percentage points?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "net_margin",
+   "companies": [
+    "TMUS"
+   ],
+   "periods": [
+    "FY2022",
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "TMUS",
+    "metric": "net_income",
+    "period": "FY2022",
+    "concept": "NetIncomeLoss",
+    "value": 2590000000,
+    "unit": "USD",
+    "accession": "0001283699-25-000012",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TMUS",
+    "metric": "revenue",
+    "period": "FY2022",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 79571000000,
+    "unit": "USD",
+    "accession": "0001283699-25-000012",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TMUS",
+    "metric": "net_income",
+    "period": "FY2023",
+    "concept": "NetIncomeLoss",
+    "value": 8317000000,
+    "unit": "USD",
+    "accession": "0001283699-26-000010",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TMUS",
+    "metric": "revenue",
+    "period": "FY2023",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 78558000000,
+    "unit": "USD",
+    "accession": "0001283699-26-000010",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 7.332127461309843,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-111",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how many percentage points did Medtronic's net margin change from fiscal 2019 to fiscal 2020?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "net_margin",
+   "companies": [
+    "MDT"
+   ],
+   "periods": [
+    "FY2019",
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MDT",
+    "metric": "net_income",
+    "period": "FY2019",
+    "concept": "NetIncomeLoss",
+    "value": 4631000000,
+    "unit": "USD",
+    "accession": "0001613103-21-000027",
+    "period_end": "2019-04-26",
+    "use": "primary"
+   },
+   {
+    "ticker": "MDT",
+    "metric": "revenue",
+    "period": "FY2019",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 30557000000,
+    "unit": "USD",
+    "accession": "0001613103-21-000027",
+    "period_end": "2019-04-26",
+    "use": "primary"
+   },
+   {
+    "ticker": "MDT",
+    "metric": "net_income",
+    "period": "FY2020",
+    "concept": "NetIncomeLoss",
+    "value": 4789000000,
+    "unit": "USD",
+    "accession": "0001613103-22-000023",
+    "period_end": "2020-04-24",
+    "use": "primary"
+   },
+   {
+    "ticker": "MDT",
+    "metric": "revenue",
+    "period": "FY2020",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 28913000000,
+    "unit": "USD",
+    "accession": "0001613103-22-000023",
+    "period_end": "2020-04-24",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 1.408199985697478,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-112",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how many percentage points did Tesla's gross margin change from fiscal 2022 to fiscal 2023?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "gross_margin",
+   "companies": [
+    "TSLA"
+   ],
+   "periods": [
+    "FY2022",
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "TSLA",
+    "metric": "gross_profit",
+    "period": "FY2022",
+    "concept": "GrossProfit",
+    "value": 20853000000,
+    "unit": "USD",
+    "accession": "0001628280-25-003063",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TSLA",
+    "metric": "revenue",
+    "period": "FY2022",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 81462000000,
+    "unit": "USD",
+    "accession": "0001628280-25-003063",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TSLA",
+    "metric": "gross_profit",
+    "period": "FY2023",
+    "concept": "GrossProfit",
+    "value": 17660000000,
+    "unit": "USD",
+    "accession": "0001628280-26-003952",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TSLA",
+    "metric": "revenue",
+    "period": "FY2023",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 96773000000,
+    "unit": "USD",
+    "accession": "0001628280-26-003952",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -7.349546799427589,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-113",
+  "layer": "generated",
+  "author": "template",
+  "question": "How did Boeing's net margin move between FY2023 and FY2024, in percentage points?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "net_margin",
+   "companies": [
+    "BA"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "BA",
+    "metric": "net_income",
+    "period": "FY2023",
+    "concept": "NetIncomeLoss",
+    "value": -2222000000,
+    "unit": "USD",
+    "accession": "0001628280-26-004357",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "BA",
+    "metric": "revenue",
+    "period": "FY2023",
+    "concept": "Revenues",
+    "value": 77794000000,
+    "unit": "USD",
+    "accession": "0001628280-26-004357",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "BA",
+    "metric": "net_income",
+    "period": "FY2024",
+    "concept": "NetIncomeLoss",
+    "value": -11817000000,
+    "unit": "USD",
+    "accession": "0001628280-26-004357",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "BA",
+    "metric": "revenue",
+    "period": "FY2024",
+    "concept": "Revenues",
+    "value": 66517000000,
+    "unit": "USD",
+    "accession": "0001628280-26-004357",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -14.90912187714106,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-114",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how many percentage points did Qualcomm's net margin change from fiscal 2022 to fiscal 2023?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "net_margin",
+   "companies": [
+    "QCOM"
+   ],
+   "periods": [
+    "FY2022",
+    "FY2023"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "QCOM",
+    "metric": "net_income",
+    "period": "FY2022",
+    "concept": "NetIncomeLoss",
+    "value": 12936000000,
+    "unit": "USD",
+    "accession": "0000804328-24-000075",
+    "period_end": "2022-09-25",
+    "use": "primary"
+   },
+   {
+    "ticker": "QCOM",
+    "metric": "revenue",
+    "period": "FY2022",
+    "concept": "Revenues",
+    "value": 44200000000,
+    "unit": "USD",
+    "accession": "0000804328-24-000075",
+    "period_end": "2022-09-25",
+    "use": "primary"
+   },
+   {
+    "ticker": "QCOM",
+    "metric": "net_income",
+    "period": "FY2023",
+    "concept": "NetIncomeLoss",
+    "value": 7232000000,
+    "unit": "USD",
+    "accession": "0000804328-25-000085",
+    "period_end": "2023-09-24",
+    "use": "primary"
+   },
+   {
+    "ticker": "QCOM",
+    "metric": "revenue",
+    "period": "FY2023",
+    "concept": "Revenues",
+    "value": 35820000000,
+    "unit": "USD",
+    "accession": "0000804328-25-000085",
+    "period_end": "2023-09-24",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -9.077130246506538,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-115",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how many percentage points did Altria's gross margin change from fiscal 2020 to fiscal 2021?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "gross_margin",
+   "companies": [
+    "MO"
+   ],
+   "periods": [
+    "FY2020",
+    "FY2021"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MO",
+    "metric": "gross_profit",
+    "period": "FY2020",
+    "concept": "GrossProfit",
+    "value": 13023000000,
+    "unit": "USD",
+    "accession": "0000764180-23-000020",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "MO",
+    "metric": "revenue",
+    "period": "FY2020",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 26153000000,
+    "unit": "USD",
+    "accession": "0000764180-23-000020",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "MO",
+    "metric": "gross_profit",
+    "period": "FY2021",
+    "concept": "GrossProfit",
+    "value": 13992000000,
+    "unit": "USD",
+    "accession": "0000764180-24-000018",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "MO",
+    "metric": "revenue",
+    "period": "FY2021",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 26013000000,
+    "unit": "USD",
+    "accession": "0000764180-24-000018",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 3.993055812022633,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-116",
+  "layer": "generated",
+  "author": "template",
+  "question": "How did Mondelēz International's R&D as a share of revenue move between FY2019 and FY2020, in percentage points?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "rd_intensity",
+   "companies": [
+    "MDLZ"
+   ],
+   "periods": [
+    "FY2019",
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MDLZ",
+    "metric": "research_and_development",
+    "period": "FY2019",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 351000000,
+    "unit": "USD",
+    "accession": "0001103982-22-000003",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "MDLZ",
+    "metric": "revenue",
+    "period": "FY2019",
+    "concept": "Revenues",
+    "value": 25868000000,
+    "unit": "USD",
+    "accession": "0001103982-22-000003",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "MDLZ",
+    "metric": "research_and_development",
+    "period": "FY2020",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 332000000,
+    "unit": "USD",
+    "accession": "0001103982-23-000006",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "MDLZ",
+    "metric": "revenue",
+    "period": "FY2020",
+    "concept": "Revenues",
+    "value": 26581000000,
+    "unit": "USD",
+    "accession": "0001103982-23-000006",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -0.10787636766024095,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-117",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how many percentage points did Eli Lilly's net margin change from fiscal 2024 to fiscal 2025?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "net_margin",
+   "companies": [
+    "LLY"
+   ],
+   "periods": [
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "LLY",
+    "metric": "net_income",
+    "period": "FY2024",
+    "concept": "NetIncomeLoss",
+    "value": 10590000000,
+    "unit": "USD",
+    "accession": "0000059478-26-000013",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "LLY",
+    "metric": "revenue",
+    "period": "FY2024",
+    "concept": "Revenues",
+    "value": 45043000000,
+    "unit": "USD",
+    "accession": "0000059478-26-000013",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "LLY",
+    "metric": "net_income",
+    "period": "FY2025",
+    "concept": "NetIncomeLoss",
+    "value": 20640000000,
+    "unit": "USD",
+    "accession": "0000059478-26-000013",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "LLY",
+    "metric": "revenue",
+    "period": "FY2025",
+    "concept": "Revenues",
+    "value": 65179000000,
+    "unit": "USD",
+    "accession": "0000059478-26-000013",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 8.155773702678887,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-118",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how many percentage points did PepsiCo's net margin change from fiscal 2024 to fiscal 2025?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "net_margin",
+   "companies": [
+    "PEP"
+   ],
+   "periods": [
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PEP",
+    "metric": "net_income",
+    "period": "FY2024",
+    "concept": "NetIncomeLoss",
+    "value": 9578000000,
+    "unit": "USD",
+    "accession": "0000077476-26-000007",
+    "period_end": "2024-12-28",
+    "use": "primary"
+   },
+   {
+    "ticker": "PEP",
+    "metric": "revenue",
+    "period": "FY2024",
+    "concept": "Revenues",
+    "value": 91854000000,
+    "unit": "USD",
+    "accession": "0000077476-26-000007",
+    "period_end": "2024-12-28",
+    "use": "primary"
+   },
+   {
+    "ticker": "PEP",
+    "metric": "net_income",
+    "period": "FY2025",
+    "concept": "NetIncomeLoss",
+    "value": 8240000000,
+    "unit": "USD",
+    "accession": "0000077476-26-000007",
+    "period_end": "2025-12-27",
+    "use": "primary"
+   },
+   {
+    "ticker": "PEP",
+    "metric": "revenue",
+    "period": "FY2025",
+    "concept": "Revenues",
+    "value": 93925000000,
+    "unit": "USD",
+    "accession": "0000077476-26-000007",
+    "period_end": "2025-12-27",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -1.6544602766426288,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-119",
+  "layer": "generated",
+  "author": "template",
+  "question": "By how many percentage points did United Parcel Service's net margin change from fiscal 2019 to fiscal 2020?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "net_margin",
+   "companies": [
+    "UPS"
+   ],
+   "periods": [
+    "FY2019",
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "UPS",
+    "metric": "net_income",
+    "period": "FY2019",
+    "concept": "NetIncomeLoss",
+    "value": 4440000000,
+    "unit": "USD",
+    "accession": "0001090727-22-000007",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UPS",
+    "metric": "revenue",
+    "period": "FY2019",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 74094000000,
+    "unit": "USD",
+    "accession": "0001090727-22-000007",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UPS",
+    "metric": "net_income",
+    "period": "FY2020",
+    "concept": "NetIncomeLoss",
+    "value": 1343000000,
+    "unit": "USD",
+    "accession": "0001090727-23-000006",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UPS",
+    "metric": "revenue",
+    "period": "FY2020",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 84628000000,
+    "unit": "USD",
+    "accession": "0001090727-23-000006",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -4.405442828538763,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-120",
+  "layer": "generated",
+  "author": "template",
+  "question": "How did Meta Platforms's net margin move between FY2023 and FY2024, in percentage points?",
+  "gold_plan": {
+   "intent": "percentage_point_change",
+   "metric": "net_margin",
+   "companies": [
+    "META"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "META",
+    "metric": "net_income",
+    "period": "FY2023",
+    "concept": "NetIncomeLoss",
+    "value": 39098000000,
+    "unit": "USD",
+    "accession": "0001628280-26-003942",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "META",
+    "metric": "revenue",
+    "period": "FY2023",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 134902000000,
+    "unit": "USD",
+    "accession": "0001628280-26-003942",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "META",
+    "metric": "net_income",
+    "period": "FY2024",
+    "concept": "NetIncomeLoss",
+    "value": 62360000000,
+    "unit": "USD",
+    "accession": "0001628280-26-003942",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "META",
+    "metric": "revenue",
+    "period": "FY2024",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 164501000000,
+    "unit": "USD",
+    "accession": "0001628280-26-003942",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 8.926063497729547,
+   "unit": "pp"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-121",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Palo Alto Networks's operating margin in fiscal 2019?",
+  "gold_plan": {
+   "intent": "ratio",
+   "metric": "operating_margin",
+   "companies": [
+    "PANW"
+   ],
+   "periods": [
+    "FY2019"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PANW",
+    "metric": "operating_income",
+    "period": "FY2019",
+    "concept": "OperatingIncomeLoss",
+    "value": -54100000,
+    "unit": "USD",
+    "accession": "0001327567-21-000029",
+    "period_end": "2019-07-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PANW",
+    "metric": "revenue",
+    "period": "FY2019",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 2899600000,
+    "unit": "USD",
+    "accession": "0001327567-21-000029",
+    "period_end": "2019-07-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -1.8657745895985653,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-122",
+  "layer": "generated",
+  "author": "template",
+  "question": "Calculate Salesforce's operating margin for FY2020.",
+  "gold_plan": {
+   "intent": "ratio",
+   "metric": "operating_margin",
+   "companies": [
+    "CRM"
+   ],
+   "periods": [
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "CRM",
+    "metric": "operating_income",
+    "period": "FY2020",
+    "concept": "OperatingIncomeLoss",
+    "value": 297000000,
+    "unit": "USD",
+    "accession": "0001108524-22-000013",
+    "period_end": "2020-01-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "CRM",
+    "metric": "revenue",
+    "period": "FY2020",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 17098000000,
+    "unit": "USD",
+    "accession": "0001108524-22-000013",
+    "period_end": "2020-01-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 1.7370452684524504,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-123",
+  "layer": "generated",
+  "author": "template",
+  "question": "Calculate Texas Instruments's R&D as a share of revenue for FY2024.",
+  "gold_plan": {
+   "intent": "ratio",
+   "metric": "rd_intensity",
+   "companies": [
+    "TXN"
+   ],
+   "periods": [
+    "FY2024"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "TXN",
+    "metric": "research_and_development",
+    "period": "FY2024",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 1959000000,
+    "unit": "USD",
+    "accession": "0000097476-26-000059",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TXN",
+    "metric": "revenue",
+    "period": "FY2024",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 15641000000,
+    "unit": "USD",
+    "accession": "0000097476-26-000059",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 12.524774630778083,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-124",
+  "layer": "generated",
+  "author": "template",
+  "question": "Calculate United Parcel Service's operating margin for FY2025.",
+  "gold_plan": {
+   "intent": "ratio",
+   "metric": "operating_margin",
+   "companies": [
+    "UPS"
+   ],
+   "periods": [
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "UPS",
+    "metric": "operating_income",
+    "period": "FY2025",
+    "concept": "OperatingIncomeLoss",
+    "value": 7867000000,
+    "unit": "USD",
+    "accession": "0001628280-26-008432",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UPS",
+    "metric": "revenue",
+    "period": "FY2025",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 88661000000,
+    "unit": "USD",
+    "accession": "0001628280-26-008432",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 8.873123470296974,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-125",
+  "layer": "generated",
+  "author": "template",
+  "question": "Calculate Amgen's net margin for FY2025.",
+  "gold_plan": {
+   "intent": "ratio",
+   "metric": "net_margin",
+   "companies": [
+    "AMGN"
+   ],
+   "periods": [
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "AMGN",
+    "metric": "net_income",
+    "period": "FY2025",
+    "concept": "NetIncomeLoss",
+    "value": 7711000000,
+    "unit": "USD",
+    "accession": "0000318154-26-000010",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "AMGN",
+    "metric": "revenue",
+    "period": "FY2025",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 36751000000,
+    "unit": "USD",
+    "accession": "0000318154-26-000010",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 20.981741993415145,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-126",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was RTX's net margin in fiscal 2025?",
+  "gold_plan": {
+   "intent": "ratio",
+   "metric": "net_margin",
+   "companies": [
+    "RTX"
+   ],
+   "periods": [
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "RTX",
+    "metric": "net_income",
+    "period": "FY2025",
+    "concept": "NetIncomeLoss",
+    "value": 6732000000,
+    "unit": "USD",
+    "accession": "0000101829-26-000006",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "RTX",
+    "metric": "revenue",
+    "period": "FY2025",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 88603000000,
+    "unit": "USD",
+    "accession": "0000101829-26-000006",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 7.597936864440256,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-127",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was McDonald's's net margin in fiscal 2019?",
+  "gold_plan": {
+   "intent": "ratio",
+   "metric": "net_margin",
+   "companies": [
+    "MCD"
+   ],
+   "periods": [
+    "FY2019"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MCD",
+    "metric": "net_income",
+    "period": "FY2019",
+    "concept": "NetIncomeLoss",
+    "value": 6025400000,
+    "unit": "USD",
+    "accession": "0000063908-22-000011",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "MCD",
+    "metric": "revenue",
+    "period": "FY2019",
+    "concept": "Revenues",
+    "value": 21364400000,
+    "unit": "USD",
+    "accession": "0000063908-22-000011",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 28.20299189305574,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [
+   "restated"
+  ],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-128",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Qualcomm's R&D as a share of revenue in fiscal 2025?",
+  "gold_plan": {
+   "intent": "ratio",
+   "metric": "rd_intensity",
+   "companies": [
+    "QCOM"
+   ],
+   "periods": [
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "QCOM",
+    "metric": "research_and_development",
+    "period": "FY2025",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 9042000000,
+    "unit": "USD",
+    "accession": "0000804328-25-000085",
+    "period_end": "2025-09-28",
+    "use": "primary"
+   },
+   {
+    "ticker": "QCOM",
+    "metric": "revenue",
+    "period": "FY2025",
+    "concept": "Revenues",
+    "value": 44284000000,
+    "unit": "USD",
+    "accession": "0000804328-25-000085",
+    "period_end": "2025-09-28",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 20.418209737151116,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-129",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Lam Research's R&D as a share of revenue in fiscal 2019?",
+  "gold_plan": {
+   "intent": "ratio",
+   "metric": "rd_intensity",
+   "companies": [
+    "LRCX"
+   ],
+   "periods": [
+    "FY2019"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "LRCX",
+    "metric": "research_and_development",
+    "period": "FY2019",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 1191320000,
+    "unit": "USD",
+    "accession": "0000707549-21-000136",
+    "period_end": "2019-06-30",
+    "use": "primary"
+   },
+   {
+    "ticker": "LRCX",
+    "metric": "revenue",
+    "period": "FY2019",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 9653559000,
+    "unit": "USD",
+    "accession": "0000707549-21-000136",
+    "period_end": "2019-06-30",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 12.340733609231581,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-130",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Home Depot's net margin in fiscal 2019?",
+  "gold_plan": {
+   "intent": "ratio",
+   "metric": "net_margin",
+   "companies": [
+    "HD"
+   ],
+   "periods": [
+    "FY2019"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "HD",
+    "metric": "net_income",
+    "period": "FY2019",
+    "concept": "NetIncomeLoss",
+    "value": 11242000000,
+    "unit": "USD",
+    "accession": "0000354950-22-000070",
+    "period_end": "2020-02-02",
+    "use": "primary"
+   },
+   {
+    "ticker": "HD",
+    "metric": "revenue",
+    "period": "FY2019",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 110225000000,
+    "unit": "USD",
+    "accession": "0000354950-22-000070",
+    "period_end": "2020-02-02",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 10.19913812655931,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-131",
+  "layer": "generated",
+  "author": "template",
+  "question": "Calculate Meta Platforms's operating margin for FY2020.",
+  "gold_plan": {
+   "intent": "ratio",
+   "metric": "operating_margin",
+   "companies": [
+    "META"
+   ],
+   "periods": [
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "META",
+    "metric": "operating_income",
+    "period": "FY2020",
+    "concept": "OperatingIncomeLoss",
+    "value": 32671000000,
+    "unit": "USD",
+    "accession": "0001326801-23-000013",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "META",
+    "metric": "revenue",
+    "period": "FY2020",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 85965000000,
+    "unit": "USD",
+    "accession": "0001326801-23-000013",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 38.00500203571221,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-132",
+  "layer": "generated",
+  "author": "template",
+  "question": "Calculate Texas Instruments's gross margin for FY2020.",
+  "gold_plan": {
+   "intent": "ratio",
+   "metric": "gross_margin",
+   "companies": [
+    "TXN"
+   ],
+   "periods": [
+    "FY2020"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "TXN",
+    "metric": "gross_profit",
+    "period": "FY2020",
+    "concept": "GrossProfit",
+    "value": 9269000000,
+    "unit": "USD",
+    "accession": "0000097476-23-000007",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TXN",
+    "metric": "revenue",
+    "period": "FY2020",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 14461000000,
+    "unit": "USD",
+    "accession": "0000097476-23-000007",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 64.09653550930088,
+   "unit": "percent"
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "percentage_points",
+   "abs": 0.1
+  }
+ },
+ {
+  "id": "V4-2608-133",
+  "layer": "generated",
+  "author": "template",
+  "question": "Has 3M's reported research and development expense for fiscal 2023 been revised? Give the original and current figures.",
+  "gold_plan": {
+   "intent": "restated_value_lookup",
+   "metric": "research_and_development",
+   "companies": [
+    "MMM"
+   ],
+   "periods": [
+    "FY2023"
+   ],
+   "revision_cause": "recast"
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MMM",
+    "metric": "research_and_development",
+    "period": "FY2023",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 700000000,
+    "unit": "USD",
+    "accession": "0000066740-25-000006",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 700000000,
+   "original_val": 1000000000,
+   "original_accession": "0000066740-24-000016"
+  },
+  "required_warnings": [
+   "restated"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-134",
+  "layer": "generated",
+  "author": "template",
+  "question": "What did NextEra Energy originally report as its total operating expenses for fiscal 2019, and what is the figure now?",
+  "gold_plan": {
+   "intent": "restated_value_lookup",
+   "metric": "operating_expenses",
+   "companies": [
+    "NEE"
+   ],
+   "periods": [
+    "FY2019"
+   ],
+   "revision_cause": "recast"
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "NEE",
+    "metric": "operating_expenses",
+    "period": "FY2019",
+    "concept": "OperatingExpenses",
+    "value": 14257000000,
+    "unit": "USD",
+    "accession": "0000753308-22-000014",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 14257000000,
+   "original_val": 13851000000,
+   "original_accession": "0000753308-20-000021"
+  },
+  "required_warnings": [
+   "restated"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-135",
+  "layer": "generated",
+  "author": "template",
+  "question": "What did 3M originally report as its income tax expense for fiscal 2022, and what is the figure now?",
+  "gold_plan": {
+   "intent": "restated_value_lookup",
+   "metric": "income_tax_expense",
+   "companies": [
+    "MMM"
+   ],
+   "periods": [
+    "FY2022"
+   ],
+   "revision_cause": "recast"
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MMM",
+    "metric": "income_tax_expense",
+    "period": "FY2022",
+    "concept": "IncomeTaxExpenseBenefit",
+    "value": 188000000,
+    "unit": "USD",
+    "accession": "0000066740-25-000006",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 188000000,
+   "original_val": 612000000,
+   "original_accession": "0000066740-23-000014"
+  },
+  "required_warnings": [
+   "restated"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-136",
+  "layer": "generated",
+  "author": "template",
+  "question": "Has IBM's reported revenue for fiscal 2020 been revised? Give the original and current figures.",
+  "gold_plan": {
+   "intent": "restated_value_lookup",
+   "metric": "revenue",
+   "companies": [
+    "IBM"
+   ],
+   "periods": [
+    "FY2020"
+   ],
+   "revision_cause": "recast"
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "IBM",
+    "metric": "revenue",
+    "period": "FY2020",
+    "concept": "Revenues",
+    "value": 55179000000,
+    "unit": "USD",
+    "accession": "0001558370-23-002376",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 55179000000,
+   "original_val": 73620000000,
+   "original_accession": "0001558370-21-001489"
+  },
+  "required_warnings": [
+   "restated"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-137",
+  "layer": "generated",
+  "author": "template",
+  "question": "What did Mondelēz International originally report as its net income attributable to the company for fiscal 2019, and what is the figure now?",
+  "gold_plan": {
+   "intent": "restated_value_lookup",
+   "metric": "net_income",
+   "companies": [
+    "MDLZ"
+   ],
+   "periods": [
+    "FY2019"
+   ],
+   "revision_cause": "recast"
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MDLZ",
+    "metric": "net_income",
+    "period": "FY2019",
+    "concept": "NetIncomeLoss",
+    "value": 3929000000,
+    "unit": "USD",
+    "accession": "0001103982-22-000003",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 3929000000,
+   "original_val": 3870000000,
+   "original_accession": "0001103982-20-000003"
+  },
+  "required_warnings": [
+   "restated"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-138",
+  "layer": "generated",
+  "author": "template",
+  "question": "What did RTX originally report as its operating income for fiscal 2019, and what is the figure now?",
+  "gold_plan": {
+   "intent": "restated_value_lookup",
+   "metric": "operating_income",
+   "companies": [
+    "RTX"
+   ],
+   "periods": [
+    "FY2019"
+   ],
+   "revision_cause": "recast"
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "RTX",
+    "metric": "operating_income",
+    "period": "FY2019",
+    "concept": "OperatingIncomeLoss",
+    "value": 4914000000,
+    "unit": "USD",
+    "accession": "0000101829-22-000005",
+    "period_end": "2019-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 4914000000,
+   "original_val": 8966000000,
+   "original_accession": "0000101829-20-000013"
+  },
+  "required_warnings": [
+   "restated"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-139",
+  "layer": "generated",
+  "author": "template",
+  "question": "Has GE Aerospace's reported total assets for fiscal 2023 been revised? Give the original and current figures.",
+  "gold_plan": {
+   "intent": "restated_value_lookup",
+   "metric": "total_assets",
+   "companies": [
+    "GE"
+   ],
+   "periods": [
+    "FY2023"
+   ],
+   "revision_cause": "recast"
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "GE",
+    "metric": "total_assets",
+    "period": "FY2023",
+    "concept": "Assets",
+    "value": 173300000000,
+    "unit": "USD",
+    "accession": "0000040545-25-000015",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 173300000000,
+   "original_val": 163045000000,
+   "original_accession": "0000040545-24-000027"
+  },
+  "required_warnings": [
+   "restated"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-140",
+  "layer": "generated",
+  "author": "template",
+  "question": "Has GE Aerospace's reported total stockholders' equity for fiscal 2022 been revised? Give the original and current figures.",
+  "gold_plan": {
+   "intent": "restated_value_lookup",
+   "metric": "stockholders_equity",
+   "companies": [
+    "GE"
+   ],
+   "periods": [
+    "FY2022"
+   ],
+   "revision_cause": "recast"
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "GE",
+    "metric": "stockholders_equity",
+    "period": "FY2022",
+    "concept": "StockholdersEquity",
+    "value": 33696000000,
+    "unit": "USD",
+    "accession": "0000040545-24-000027",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 33696000000,
+   "original_val": 36366000000,
+   "original_accession": "0000040545-23-000023"
+  },
+  "required_warnings": [
+   "restated"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-141",
+  "layer": "generated",
+  "author": "template",
+  "question": "What did Eli Lilly originally report as its net cash from operating activities for fiscal 2021, and what is the figure now?",
+  "gold_plan": {
+   "intent": "restated_value_lookup",
+   "metric": "operating_cash_flow",
+   "companies": [
+    "LLY"
+   ],
+   "periods": [
+    "FY2021"
+   ],
+   "revision_cause": "recast"
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "LLY",
+    "metric": "operating_cash_flow",
+    "period": "FY2021",
+    "concept": "NetCashProvidedByUsedInOperatingActivities",
+    "value": 7365900000,
+    "unit": "USD",
+    "accession": "0000059478-24-000065",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 7365900000,
+   "original_val": 7260700000,
+   "original_accession": "0000059478-22-000068"
+  },
+  "required_warnings": [
+   "restated"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-142",
+  "layer": "generated",
+  "author": "template",
+  "question": "What did Pfizer originally report as its stock-based compensation expense for fiscal 2020, and what is the figure now?",
+  "gold_plan": {
+   "intent": "restated_value_lookup",
+   "metric": "share_based_compensation",
+   "companies": [
+    "PFE"
+   ],
+   "periods": [
+    "FY2020"
+   ],
+   "revision_cause": "recast"
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PFE",
+    "metric": "share_based_compensation",
+    "period": "FY2020",
+    "concept": "ShareBasedCompensation",
+    "value": 755000000,
+    "unit": "USD",
+    "accession": "0000078003-23-000024",
+    "period_end": "2020-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 755000000,
+   "original_val": 756000000,
+   "original_accession": "0000078003-21-000038"
+  },
+  "required_warnings": [
+   "restated"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-143",
+  "layer": "generated",
+  "author": "template",
+  "question": "What did Boeing originally report as its operating income for fiscal 2021, and what is the figure now?",
+  "gold_plan": {
+   "intent": "restated_value_lookup",
+   "metric": "operating_income",
+   "companies": [
+    "BA"
+   ],
+   "periods": [
+    "FY2021"
+   ],
+   "revision_cause": "recast"
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "BA",
+    "metric": "operating_income",
+    "period": "FY2021",
+    "concept": "OperatingIncomeLoss",
+    "value": -2870000000,
+    "unit": "USD",
+    "accession": "0000012927-24-000010",
+    "period_end": "2021-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": -2870000000,
+   "original_val": -2902000000,
+   "original_accession": "0000012927-22-000010"
+  },
+  "required_warnings": [
+   "restated"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-144",
+  "layer": "generated",
+  "author": "template",
+  "question": "Has GE Aerospace's reported total assets for fiscal 2022 been revised? Give the original and current figures.",
+  "gold_plan": {
+   "intent": "restated_value_lookup",
+   "metric": "total_assets",
+   "companies": [
+    "GE"
+   ],
+   "periods": [
+    "FY2022"
+   ],
+   "revision_cause": "recast"
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "GE",
+    "metric": "total_assets",
+    "period": "FY2022",
+    "concept": "Assets",
+    "value": 188851000000,
+    "unit": "USD",
+    "accession": "0000040545-24-000027",
+    "period_end": "2022-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "val": 188851000000,
+   "original_val": 187788000000,
+   "original_accession": "0000040545-23-000023"
+  },
+  "required_warnings": [
+   "restated"
+  ],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-145",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Accenture's research and development expense in each of fiscal 2023, 2024 and 2025?",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "research_and_development",
+   "companies": [
+    "ACN"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ACN",
+    "metric": "research_and_development",
+    "period": "FY2023",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 1298657000,
+    "unit": "USD",
+    "accession": "0001467373-25-000217",
+    "period_end": "2023-08-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "ACN",
+    "metric": "research_and_development",
+    "period": "FY2024",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 1150430000,
+    "unit": "USD",
+    "accession": "0001467373-26-000049",
+    "period_end": "2024-08-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "ACN",
+    "metric": "research_and_development",
+    "period": "FY2025",
+    "concept": "ResearchAndDevelopmentExpense",
+    "value": 817300000,
+    "unit": "USD",
+    "accession": "0001467373-26-000049",
+    "period_end": "2025-08-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    1298657000,
+    1150430000,
+    817300000
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-146",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was T-Mobile US's selling, general and administrative expense in each of fiscal 2023, 2024 and 2025?",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "selling_general_administrative",
+   "companies": [
+    "TMUS"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "TMUS",
+    "metric": "selling_general_administrative",
+    "period": "FY2023",
+    "concept": "SellingGeneralAndAdministrativeExpense",
+    "value": 21311000000,
+    "unit": "USD",
+    "accession": "0001283699-26-000010",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TMUS",
+    "metric": "selling_general_administrative",
+    "period": "FY2024",
+    "concept": "SellingGeneralAndAdministrativeExpense",
+    "value": 20818000000,
+    "unit": "USD",
+    "accession": "0001283699-26-000010",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TMUS",
+    "metric": "selling_general_administrative",
+    "period": "FY2025",
+    "concept": "SellingGeneralAndAdministrativeExpense",
+    "value": 23470000000,
+    "unit": "USD",
+    "accession": "0001283699-26-000010",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    21311000000,
+    20818000000,
+    23470000000
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-147",
+  "layer": "generated",
+  "author": "template",
+  "question": "List Home Depot's weighted-average basic shares outstanding for FY2023 through FY2025.",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "weighted_shares_basic",
+   "companies": [
+    "HD"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "HD",
+    "metric": "weighted_shares_basic",
+    "period": "FY2023",
+    "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+    "value": 999000000,
+    "unit": "shares",
+    "accession": "0001628280-26-019436",
+    "period_end": "2024-01-28",
+    "use": "primary"
+   },
+   {
+    "ticker": "HD",
+    "metric": "weighted_shares_basic",
+    "period": "FY2024",
+    "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+    "value": 990000000,
+    "unit": "shares",
+    "accession": "0001628280-26-019436",
+    "period_end": "2025-02-02",
+    "use": "primary"
+   },
+   {
+    "ticker": "HD",
+    "metric": "weighted_shares_basic",
+    "period": "FY2025",
+    "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+    "value": 993000000,
+    "unit": "shares",
+    "accession": "0001628280-26-019436",
+    "period_end": "2026-02-01",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    999000000,
+    990000000,
+    993000000
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-148",
+  "layer": "generated",
+  "author": "template",
+  "question": "List McDonald's's basic earnings per share for FY2023 through FY2025.",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "eps_basic",
+   "companies": [
+    "MCD"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "MCD",
+    "metric": "eps_basic",
+    "period": "FY2023",
+    "concept": "EarningsPerShareBasic",
+    "value": 11.63,
+    "unit": "USD/shares",
+    "accession": "0000063908-26-000035",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "MCD",
+    "metric": "eps_basic",
+    "period": "FY2024",
+    "concept": "EarningsPerShareBasic",
+    "value": 11.45,
+    "unit": "USD/shares",
+    "accession": "0000063908-26-000035",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "MCD",
+    "metric": "eps_basic",
+    "period": "FY2025",
+    "concept": "EarningsPerShareBasic",
+    "value": 12,
+    "unit": "USD/shares",
+    "accession": "0000063908-26-000035",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    11.63,
+    11.45,
+    12
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "absolute",
+   "abs": 0.01
+  }
+ },
+ {
+  "id": "V4-2608-149",
+  "layer": "generated",
+  "author": "template",
+  "question": "List Accenture's total assets at each fiscal year end from FY2023 through FY2025.",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "total_assets",
+   "companies": [
+    "ACN"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ACN",
+    "metric": "total_assets",
+    "period": "FY2023",
+    "concept": "Assets",
+    "value": 51245305000,
+    "unit": "USD",
+    "accession": "0001467373-24-000278",
+    "period_end": "2023-08-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "ACN",
+    "metric": "total_assets",
+    "period": "FY2024",
+    "concept": "Assets",
+    "value": 55932363000,
+    "unit": "USD",
+    "accession": "0001467373-25-000217",
+    "period_end": "2024-08-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "ACN",
+    "metric": "total_assets",
+    "period": "FY2025",
+    "concept": "Assets",
+    "value": 65394897000,
+    "unit": "USD",
+    "accession": "0001467373-26-000049",
+    "period_end": "2025-08-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    51245305000,
+    55932363000,
+    65394897000
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-150",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Salesforce's revenue in each of fiscal 2023, 2024 and 2025?",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "revenue",
+   "companies": [
+    "CRM"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "CRM",
+    "metric": "revenue",
+    "period": "FY2023",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 31352000000,
+    "unit": "USD",
+    "accession": "0001108524-25-000006",
+    "period_end": "2023-01-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "CRM",
+    "metric": "revenue",
+    "period": "FY2024",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 34857000000,
+    "unit": "USD",
+    "accession": "0001108524-26-000060",
+    "period_end": "2024-01-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "CRM",
+    "metric": "revenue",
+    "period": "FY2025",
+    "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "value": 37895000000,
+    "unit": "USD",
+    "accession": "0001108524-26-000060",
+    "period_end": "2025-01-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    31352000000,
+    34857000000,
+    37895000000
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-151",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Philip Morris International's weighted-average basic shares outstanding in each of fiscal 2023, 2024 and 2025?",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "weighted_shares_basic",
+   "companies": [
+    "PM"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "PM",
+    "metric": "weighted_shares_basic",
+    "period": "FY2023",
+    "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+    "value": 1552000000,
+    "unit": "shares",
+    "accession": "0001628280-26-005939",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PM",
+    "metric": "weighted_shares_basic",
+    "period": "FY2024",
+    "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+    "value": 1554000000,
+    "unit": "shares",
+    "accession": "0001628280-26-005939",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "PM",
+    "metric": "weighted_shares_basic",
+    "period": "FY2025",
+    "concept": "WeightedAverageNumberOfSharesOutstandingBasic",
+    "value": 1556000000,
+    "unit": "shares",
+    "accession": "0001628280-26-005939",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    1552000000,
+    1554000000,
+    1556000000
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-152",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Tesla's total assets at the end of each of fiscal 2023, 2024 and 2025?",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "total_assets",
+   "companies": [
+    "TSLA"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "TSLA",
+    "metric": "total_assets",
+    "period": "FY2023",
+    "concept": "Assets",
+    "value": 106618000000,
+    "unit": "USD",
+    "accession": "0001628280-25-003063",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TSLA",
+    "metric": "total_assets",
+    "period": "FY2024",
+    "concept": "Assets",
+    "value": 122070000000,
+    "unit": "USD",
+    "accession": "0001628280-26-003952",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "TSLA",
+    "metric": "total_assets",
+    "period": "FY2025",
+    "concept": "Assets",
+    "value": 137806000000,
+    "unit": "USD",
+    "accession": "0001628280-26-003952",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    106618000000,
+    122070000000,
+    137806000000
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-153",
+  "layer": "generated",
+  "author": "template",
+  "question": "List UnitedHealth Group's net income attributable to the company for FY2023 through FY2025.",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "net_income",
+   "companies": [
+    "UNH"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "UNH",
+    "metric": "net_income",
+    "period": "FY2023",
+    "concept": "NetIncomeLoss",
+    "value": 22381000000,
+    "unit": "USD",
+    "accession": "0000731766-26-000062",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UNH",
+    "metric": "net_income",
+    "period": "FY2024",
+    "concept": "NetIncomeLoss",
+    "value": 14405000000,
+    "unit": "USD",
+    "accession": "0000731766-26-000062",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UNH",
+    "metric": "net_income",
+    "period": "FY2025",
+    "concept": "NetIncomeLoss",
+    "value": 12056000000,
+    "unit": "USD",
+    "accession": "0000731766-26-000062",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    22381000000,
+    14405000000,
+    12056000000
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-154",
+  "layer": "generated",
+  "author": "template",
+  "question": "List NextEra Energy's basic earnings per share for FY2023 through FY2025.",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "eps_basic",
+   "companies": [
+    "NEE"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "NEE",
+    "metric": "eps_basic",
+    "period": "FY2023",
+    "concept": "EarningsPerShareBasic",
+    "value": 3.61,
+    "unit": "USD/shares",
+    "accession": "0000753308-26-000015",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "NEE",
+    "metric": "eps_basic",
+    "period": "FY2024",
+    "concept": "EarningsPerShareBasic",
+    "value": 3.38,
+    "unit": "USD/shares",
+    "accession": "0000753308-26-000015",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "NEE",
+    "metric": "eps_basic",
+    "period": "FY2025",
+    "concept": "EarningsPerShareBasic",
+    "value": 3.31,
+    "unit": "USD/shares",
+    "accession": "0000753308-26-000015",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    3.61,
+    3.38,
+    3.31
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "absolute",
+   "abs": 0.01
+  }
+ },
+ {
+  "id": "V4-2608-155",
+  "layer": "generated",
+  "author": "template",
+  "question": "List Uber's stock-based compensation expense for FY2023 through FY2025.",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "share_based_compensation",
+   "companies": [
+    "UBER"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "UBER",
+    "metric": "share_based_compensation",
+    "period": "FY2023",
+    "concept": "ShareBasedCompensation",
+    "value": 1935000000,
+    "unit": "USD",
+    "accession": "0001543151-26-000015",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UBER",
+    "metric": "share_based_compensation",
+    "period": "FY2024",
+    "concept": "ShareBasedCompensation",
+    "value": 1796000000,
+    "unit": "USD",
+    "accession": "0001543151-26-000015",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UBER",
+    "metric": "share_based_compensation",
+    "period": "FY2025",
+    "concept": "ShareBasedCompensation",
+    "value": 1826000000,
+    "unit": "USD",
+    "accession": "0001543151-26-000015",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    1935000000,
+    1796000000,
+    1826000000
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-156",
+  "layer": "generated",
+  "author": "template",
+  "question": "List Intuitive Surgical's total stockholders' equity at each fiscal year end from FY2023 through FY2025.",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "stockholders_equity",
+   "companies": [
+    "ISRG"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ISRG",
+    "metric": "stockholders_equity",
+    "period": "FY2023",
+    "concept": "StockholdersEquity",
+    "value": 13307600000,
+    "unit": "USD",
+    "accession": "0001035267-25-000017",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "ISRG",
+    "metric": "stockholders_equity",
+    "period": "FY2024",
+    "concept": "StockholdersEquity",
+    "value": 16433700000,
+    "unit": "USD",
+    "accession": "0001035267-26-000010",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "ISRG",
+    "metric": "stockholders_equity",
+    "period": "FY2025",
+    "concept": "StockholdersEquity",
+    "value": 17824000000,
+    "unit": "USD",
+    "accession": "0001035267-26-000010",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    13307600000,
+    16433700000,
+    17824000000
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-157",
+  "layer": "generated",
+  "author": "template",
+  "question": "What was Accenture's net cash from operating activities in each of fiscal 2023, 2024 and 2025?",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "operating_cash_flow",
+   "companies": [
+    "ACN"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ACN",
+    "metric": "operating_cash_flow",
+    "period": "FY2023",
+    "concept": "NetCashProvidedByUsedInOperatingActivities",
+    "value": 9524268000,
+    "unit": "USD",
+    "accession": "0001467373-25-000217",
+    "period_end": "2023-08-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "ACN",
+    "metric": "operating_cash_flow",
+    "period": "FY2024",
+    "concept": "NetCashProvidedByUsedInOperatingActivities",
+    "value": 9131027000,
+    "unit": "USD",
+    "accession": "0001467373-26-000049",
+    "period_end": "2024-08-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "ACN",
+    "metric": "operating_cash_flow",
+    "period": "FY2025",
+    "concept": "NetCashProvidedByUsedInOperatingActivities",
+    "value": 11474399000,
+    "unit": "USD",
+    "accession": "0001467373-26-000049",
+    "period_end": "2025-08-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    9524268000,
+    9131027000,
+    11474399000
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-158",
+  "layer": "generated",
+  "author": "template",
+  "question": "List United Parcel Service's stock-based compensation expense for FY2023 through FY2025.",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "share_based_compensation",
+   "companies": [
+    "UPS"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "UPS",
+    "metric": "share_based_compensation",
+    "period": "FY2023",
+    "concept": "ShareBasedCompensation",
+    "value": 220000000,
+    "unit": "USD",
+    "accession": "0001628280-26-008432",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UPS",
+    "metric": "share_based_compensation",
+    "period": "FY2024",
+    "concept": "ShareBasedCompensation",
+    "value": 24000000,
+    "unit": "USD",
+    "accession": "0001628280-26-008432",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "UPS",
+    "metric": "share_based_compensation",
+    "period": "FY2025",
+    "concept": "ShareBasedCompensation",
+    "value": 73000000,
+    "unit": "USD",
+    "accession": "0001628280-26-008432",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    220000000,
+    24000000,
+    73000000
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-159",
+  "layer": "generated",
+  "author": "template",
+  "question": "List Arista Networks's cost of revenue for FY2023 through FY2025.",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "cost_of_revenue",
+   "companies": [
+    "ANET"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "ANET",
+    "metric": "cost_of_revenue",
+    "period": "FY2023",
+    "concept": "CostOfGoodsAndServicesSold",
+    "value": 2229900000,
+    "unit": "USD",
+    "accession": "0001596532-26-000013",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "ANET",
+    "metric": "cost_of_revenue",
+    "period": "FY2024",
+    "concept": "CostOfGoodsAndServicesSold",
+    "value": 2511800000,
+    "unit": "USD",
+    "accession": "0001596532-26-000013",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "ANET",
+    "metric": "cost_of_revenue",
+    "period": "FY2025",
+    "concept": "CostOfGoodsAndServicesSold",
+    "value": 3237000000,
+    "unit": "USD",
+    "accession": "0001596532-26-000013",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    2229900000,
+    2511800000,
+    3237000000
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ },
+ {
+  "id": "V4-2608-160",
+  "layer": "generated",
+  "author": "template",
+  "question": "List Alphabet's goodwill at each fiscal year end from FY2023 through FY2025.",
+  "gold_plan": {
+   "intent": "multi_period_lookup",
+   "metric": "goodwill",
+   "companies": [
+    "GOOGL"
+   ],
+   "periods": [
+    "FY2023",
+    "FY2024",
+    "FY2025"
+   ]
+  },
+  "gold_outcome": "answer",
+  "gold_cells": [
+   {
+    "ticker": "GOOGL",
+    "metric": "goodwill",
+    "period": "FY2023",
+    "concept": "Goodwill",
+    "value": 29198000000,
+    "unit": "USD",
+    "accession": "0001652044-26-000018",
+    "period_end": "2023-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "GOOGL",
+    "metric": "goodwill",
+    "period": "FY2024",
+    "concept": "Goodwill",
+    "value": 31885000000,
+    "unit": "USD",
+    "accession": "0001652044-26-000018",
+    "period_end": "2024-12-31",
+    "use": "primary"
+   },
+   {
+    "ticker": "GOOGL",
+    "metric": "goodwill",
+    "period": "FY2025",
+    "concept": "Goodwill",
+    "value": 33380000000,
+    "unit": "USD",
+    "accession": "0001652044-26-000018",
+    "period_end": "2025-12-31",
+    "use": "primary"
+   }
+  ],
+  "gold_result": {
+   "outcome": "answer",
+   "vals": [
+    29198000000,
+    31885000000,
+    33380000000
+   ]
+  },
+  "required_warnings": [],
+  "advisory_warnings": [],
+  "tolerance": {
+   "kind": "relative",
+   "rel": 0.005
+  }
+ }
+]

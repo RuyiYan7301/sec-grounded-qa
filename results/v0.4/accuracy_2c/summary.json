@@ -1,0 +1,11 @@
+{
+ "snapshot": "2026-10-16",
+ "counts": {
+  "resolved": 9709,
+  "not_reported": 2041,
+  "fallback_with_warning": 281,
+  "derived_sum": 45,
+  "ambiguous_concept": 45,
+  "no_10k": 276
+ }
+}
