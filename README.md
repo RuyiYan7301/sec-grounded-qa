@@ -207,6 +207,7 @@ git clone https://github.com/RuyiYan7301/sec-grounded-qa.git
 cd sec-grounded-qa
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -e ".[web]"          # or ".[demo]" for the Gradio demo
+                                # Windows: clone to a short path (e.g. C:\src); torch's headers exceed the 260-character path limit
 
 cp .env.example .env            # then set SEC_USER_AGENT="Your Name you@example.com" (SEC policy)
 ollama pull qwen3:8b
