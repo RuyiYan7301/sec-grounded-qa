@@ -1,0 +1,42 @@
+{
+ "refused_U": [
+  60,
+  60
+ ],
+ "refused_M": [
+  19,
+  20
+ ],
+ "passed_C": [
+  40,
+  40
+ ],
+ "misses": [
+  {
+   "id": "M014",
+   "question": "Compare the revenue of Take-Two Interactive and Altria in fiscal 2024.",
+   "guard": null
+  }
+ ],
+ "false_refusals_C": [],
+ "test_sets": {
+  "t1": {
+   "items": 159,
+   "refused": 0,
+   "list": [],
+   "refused_where_gold_refuses": []
+  },
+  "t2": {
+   "items": 160,
+   "refused": 0,
+   "list": [],
+   "refused_where_gold_refuses": []
+  },
+  "t3": {
+   "items": 160,
+   "refused": 0,
+   "list": [],
+   "refused_where_gold_refuses": []
+  }
+ }
+}
