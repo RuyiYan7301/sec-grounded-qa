@@ -12,8 +12,8 @@ no reference answers; each flag is a lead for review, not an error count:
 """
 import json
 import sys
-from pathlib import Path
 from collections import defaultdict
+from pathlib import Path
 
 from ... import config, edgar, facts, ontology, universe
 from ...engine import execute, resolve

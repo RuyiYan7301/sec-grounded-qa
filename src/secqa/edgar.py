@@ -128,3 +128,5 @@ def download_all(refresh=False, log=print):
         f = companyfacts(t, refresh)
         n = sum(len(u) for tax in f["facts"].values() for c in tax.values() for u in c["units"].values())
         log(f"{t:5s} {s['name']:<32s} fiscal year ends {s.get('fiscalYearEnd')}  facts={n:,}")
+    _cached("company_tickers.json", "https://www.sec.gov/files/company_tickers.json", refresh)   # company guard
+    log("company_tickers.json: every SEC registrant's name and ticker (used to refuse uncovered companies)")

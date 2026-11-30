@@ -49,6 +49,11 @@ def check_input(question, company=None, fiscal_year=None):
         raise InputError("The question is empty.")
     if len(q) > MAX_QUESTION:
         raise InputError(f"The question is {len(q):,} characters; the limit is {MAX_QUESTION:,}.")
+    from .engine import company_guard  # v0.5: a named company outside the universe, before any model call
+    refusal = company_guard.check(q)
+    if refusal:
+        raise InputError(refusal["detail"] + ". Covered companies: "
+                         + ", ".join(f"{NAMES.get(t, t)} ({t})" for t in FILERS) + ".")
     ticker = None
     if company not in (None, "", "Any"):
         key = str(company).strip().upper()
