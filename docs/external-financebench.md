@@ -45,9 +45,11 @@ In-scope misses, one per cause:
 The 16 out-of-scope questions not refused, each read by hand:
 - **Another company substituted (6, silent wrong):** Best Buy -> BMY, Block -> BMY, General Mills -> MMM, Nike -> NFLX
   (the plan's assumption says "Nike's ticker is NFLX"), JPMorgan -> JNJ ("JPM is likely a typo for JNJ"), American
-  Express -> AMT. None of these companies is in the universe. The planner's output is constrained to the schema,
-  whose company field is an enum of the 85 tickers, so the model has no way to say "a company I do not cover" and
-  picks the nearest ticker. This is a failure mode the constrained decoding creates.
+  Express -> AMT. None of these companies is in the universe. The planner's output is constrained to the schema:
+  the answer branch's company field is an enum of the 85 tickers, and the refusal branch has no reason for "a
+  company not covered" (only out_of_ontology, not_reported, unsupported, out_of_range, unsupported_operation).
+  The model chose the nearest ticker in 6 of these cases rather than a generic refusal. Consistent with the
+  constraint shaping the failure; not tested by a run without it.
 - **Another metric or operation substituted (5, silent wrong):** PepsiCo restructuring costs -> R&D; Lockheed
   2-year revenue CAGR -> total percent change; J&J Q2 net margin (an earnings release) -> annual net margin; Pfizer
   PP&E growth -> operating cash flow growth; Adobe FCF conversion -> FCF growth.
