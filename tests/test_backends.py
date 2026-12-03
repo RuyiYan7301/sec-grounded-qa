@@ -112,3 +112,34 @@ def test_tracing_is_a_no_op_when_off():
     with tracing.span("x", a=1) as s:
         s.set("b", 2)
     assert not tracing.enabled()
+
+
+def test_anthropic_messages_keep_tool_ids_and_group_results():
+    msgs = [{"role": "system", "content": "s"}, {"role": "user", "content": "q"},
+            {"role": "assistant", "content": "", "tool_calls": [
+                {"id": "a", "function": {"name": "get_fact", "arguments": {"ticker": "NVDA"}}},
+                {"id": "b", "function": {"name": "filer_info", "arguments": {}}}]},
+            {"role": "tool", "content": "{}", "tool_name": "get_fact"},
+            {"role": "tool", "content": "{}", "tool_name": "filer_info"},
+            {"role": "user", "content": "go on"}]
+    system, out, specs = backends.to_anthropic(msgs, [{"type": "function", "function": {
+        "name": "get_fact", "description": "d", "parameters": {"type": "object", "properties": {}}}}])
+    assert system == "s" and specs[0]["name"] == "get_fact" and "input_schema" in specs[0]
+    assert [m["role"] for m in out] == ["user", "assistant", "user", "user"]
+    assert [b["tool_use_id"] for b in out[2]["content"]] == ["a", "b"]
+
+
+def test_anthropic_replies_are_sent_back_unchanged():
+    raw = [{"type": "thinking", "thinking": "", "signature": "sig"}, {"type": "tool_use", "id": "t1", "name": "x", "input": {}}]
+    _, out, _ = backends.to_anthropic([{"role": "user", "content": "q"},
+                                       {"role": "assistant", "content": "", "_anthropic": raw},
+                                       {"role": "tool", "content": "r"}], None)
+    assert out[1]["content"] is raw and out[2]["content"][0]["tool_use_id"] == "t1"
+
+
+def test_anthropic_schema_is_reduced_to_supported_keywords():
+    s = backends.anthropic_schema({"$schema": "x", "oneOf": [{"type": "object", "properties": {
+        "p": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^FY"}}}}]})
+    assert s == {"anyOf": [{"type": "object", "additionalProperties": False, "properties": {
+        "p": {"type": "array", "items": {"type": "string"}}}}]}
+    assert backends.cost_usd("claude-sonnet-5-5", 1_000_000, 100_000) == 3.0

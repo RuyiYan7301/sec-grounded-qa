@@ -5,14 +5,17 @@ Two wire formats cover the servers people run:
 - ``ollama`` (default): Ollama's native ``/api/chat``. The request body is exactly what every evaluated run
   used (think off, temperature 0, num_ctx 16384), so results stay reproducible.
 - ``openai``: any OpenAI-compatible ``/chat/completions`` endpoint: vLLM, SGLang, LM Studio, llama.cpp
-  server, OpenAI, OpenRouter, and the OpenAI-compatible endpoints of Gemini and Anthropic.
+  server, OpenAI, OpenRouter, Gemini's OpenAI-compatible endpoint.
+- ``anthropic``: Claude through the official Anthropic SDK (``pip install -e ".[anthropic]"``; credentials from
+  ANTHROPIC_API_KEY or an ``ant auth login`` profile). Thinking stays at the model's default; the raw content
+  blocks of each reply are kept on the message and sent back unchanged on the next turn.
 
 Callers pass and receive messages in one shape (Ollama's): tool-call arguments are dicts, and tool results are
 ``{"role": "tool", "content": ..., "tool_name": ...}``. The ``openai`` adapter converts both ways, including the
 tool-call ids that format needs.
 
 Settings (environment or .env):
-    SECQA_BACKEND   ollama | openai (default: ollama)
+    SECQA_BACKEND   ollama | openai | anthropic (default: ollama)
     SECQA_BASE_URL  OpenAI-compatible base URL (default: https://api.openai.com/v1)
     SECQA_API_KEY   key for that endpoint (falls back to OPENAI_API_KEY); never logged
 """
@@ -24,7 +27,7 @@ import requests
 
 from . import config, tracing
 
-BACKENDS = ("ollama", "openai")
+BACKENDS = ("ollama", "openai", "anthropic")
 TEMPERATURE = 0
 NUM_CTX = 16384
 
@@ -50,7 +53,8 @@ def _api_key():
 
 def describe():
     """Where model calls go, for `secqa doctor` and run records (no secrets)."""
-    return {"backend": backend(), "endpoint": config.OLLAMA_HOST if backend() == "ollama" else base_url()}
+    b = backend()
+    return {"backend": b, "endpoint": {"ollama": config.OLLAMA_HOST, "anthropic": "Anthropic API"}.get(b) or base_url()}
 
 
 def complete(model, messages, *, role="chat", tools=None, fmt=None, post=None, timeout=900):
@@ -64,6 +68,8 @@ def complete(model, messages, *, role="chat", tools=None, fmt=None, post=None, t
         t0 = time.perf_counter()
         if kind == "ollama":
             out = _ollama(model, messages, tools, fmt, post, timeout)
+        elif kind == "anthropic":
+            out = _anthropic(model, messages, tools, fmt, timeout)
         else:
             out = _openai(model, messages, tools, fmt, post, timeout)
         out["seconds"] = time.perf_counter() - t0
@@ -166,6 +172,114 @@ def _openai(model, messages, tools, fmt, post, timeout):
     usage = data.get("usage") or {}
     return {"message": from_openai_message(data["choices"][0]["message"]),
             "prompt_tokens": usage.get("prompt_tokens"), "output_tokens": usage.get("completion_tokens")}
+
+
+# ---------------------------------------------------------------- Anthropic (official SDK)
+
+PRICES = {   # USD per million input / output tokens, Anthropic list prices (cached 2026-11-03)
+    "claude-sonnet-5-5": (2.00, 10.00), "claude-haiku-5-5": (0.10, 0.50), "claude-opus-5-5": (4.00, 20.00)}
+_UNSUPPORTED = {"pattern", "minItems", "maxItems", "uniqueItems", "minimum", "maximum", "multipleOf",
+                "minLength", "maxLength", "format", "$schema", "$id", "title", "description"}
+_client = None
+
+
+def anthropic_schema(schema):
+    """A JSON schema reduced to what structured outputs accept: oneOf -> anyOf, constraints the API does not
+    support dropped (callers validate the full schema themselves), every object closed."""
+    if isinstance(schema, list):
+        return [anthropic_schema(x) for x in schema]
+    if not isinstance(schema, dict):
+        return schema
+    out = {}
+    for k, v in schema.items():
+        if k in _UNSUPPORTED and not isinstance(v, dict):
+            continue
+        out["anyOf" if k == "oneOf" else k] = anthropic_schema(v)
+    if out.get("type") == "object":
+        out["additionalProperties"] = False
+    return out
+
+
+def to_anthropic(messages, tools):
+    """Ollama-shaped messages -> (system, messages, tools) for the Messages API."""
+    system, out, pending, n = [], [], [], 0
+    for m in messages:
+        role = m.get("role")
+        if role == "system":
+            if out:                    # a later operator note: keep it as user text
+                out.append({"role": "user", "content": f"[note] {m.get('content', '')}"})
+            else:
+                system.append(m.get("content", ""))
+        elif role == "assistant":
+            if m.get("_anthropic"):    # this backend's own reply: send the blocks back unchanged
+                blocks = m["_anthropic"]
+            else:
+                blocks = [{"type": "text", "text": m["content"]}] if m.get("content") else []
+                for c in m.get("tool_calls") or []:
+                    blocks.append({"type": "tool_use", "id": c.get("id") or f"toolu_{n}",
+                                   "name": c["function"]["name"], "input": c["function"].get("arguments") or {}})
+                    n += 1
+            pending = [b["id"] for b in blocks if b.get("type") == "tool_use"]
+            out.append({"role": "assistant", "content": blocks or [{"type": "text", "text": "(no text)"}]})
+        elif role == "tool":
+            block = {"type": "tool_result", "tool_use_id": pending.pop(0) if pending else f"toolu_{n}",
+                     "content": m.get("content", "")}
+            if out and out[-1]["role"] == "user" and isinstance(out[-1]["content"], list) and \
+                    all(b.get("type") == "tool_result" for b in out[-1]["content"]):
+                out[-1]["content"].append(block)   # all results of one turn in one user message
+            else:
+                out.append({"role": "user", "content": [block]})
+        else:
+            out.append({"role": "user", "content": m.get("content", "")})
+    specs = [{"name": t["function"]["name"], "description": t["function"].get("description", ""),
+              "input_schema": t["function"].get("parameters") or {"type": "object", "properties": {}}}
+             for t in tools or []]
+    return "\n\n".join(system), out, specs
+
+
+def _strip_fences(text):
+    t = text.strip()
+    if t.startswith("```"):
+        t = t.split("\n", 1)[1] if "\n" in t else ""
+        t = t.rsplit("```", 1)[0]
+    return t.strip()
+
+
+def _anthropic(model, messages, tools, fmt, timeout):
+    global _client
+    import anthropic
+    if _client is None:
+        _client = anthropic.Anthropic(timeout=timeout)
+    system, msgs, specs = to_anthropic(messages, tools)
+    kw = {"model": model, "max_tokens": 16000, "messages": msgs}
+    if system:
+        kw["system"] = system
+    if specs:
+        kw["tools"] = specs
+    if isinstance(fmt, dict):
+        kw["output_config"] = {"format": {"type": "json_schema", "schema": anthropic_schema(fmt)}}
+    try:
+        r = _client.messages.create(**kw)
+    except anthropic.AuthenticationError as e:
+        raise ModelUnavailable("Anthropic refused the credentials. Run `ant auth login` or set ANTHROPIC_API_KEY.") from e
+    except anthropic.NotFoundError as e:
+        raise ModelUnavailable(f"Anthropic has no model {model!r}.") from e
+    except anthropic.APIConnectionError as e:
+        raise ModelUnavailable("Cannot reach the Anthropic API.") from e
+    text = "".join(b.text for b in r.content if b.type == "text")
+    if fmt == "json":
+        text = _strip_fences(text)
+    msg = {"role": "assistant", "content": text,
+           "_anthropic": [b.to_dict() for b in r.content], "_stop_reason": r.stop_reason}
+    calls = [{"id": b.id, "function": {"name": b.name, "arguments": b.input}} for b in r.content if b.type == "tool_use"]
+    if calls:
+        msg["tool_calls"] = calls
+    return {"message": msg, "prompt_tokens": r.usage.input_tokens, "output_tokens": r.usage.output_tokens}
+
+
+def cost_usd(model, tokens_in, tokens_out):
+    p = PRICES.get(model)
+    return None if p is None else round((tokens_in * p[0] + tokens_out * p[1]) / 1e6, 4)
 
 
 # ---------------------------------------------------------------- the frozen v0.1 agent

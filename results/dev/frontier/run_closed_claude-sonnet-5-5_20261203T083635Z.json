@@ -1,0 +1,439 @@
+{
+ "run": {
+  "system": "frontier-closed",
+  "arm": "closed",
+  "model": "claude-sonnet-5-5",
+  "backend": {
+   "backend": "anthropic",
+   "endpoint": "Anthropic API"
+  },
+  "split": "dev",
+  "limit": 10,
+  "started_utc": "2026-12-03T08:36:35+00:00",
+  "commit": "7948d5cb8c3092fbd6fc3d5a9324a6a989594350",
+  "scorer_version": "2.1"
+ },
+ "summary": {
+  "items": 10,
+  "final_correct": 4,
+  "errors": 0,
+  "by_layer": {
+   "generated": {
+    "n": 8,
+    "final_correct": 4
+   },
+   "handwritten": {
+    "n": 1,
+    "final_correct": 0
+   },
+   "adversarial": {
+    "n": 1,
+    "final_correct": 0
+   }
+  },
+  "evidence_complete": 0,
+  "tokens_in": 967,
+  "tokens_out": 5297,
+  "cost_usd": 0.0549,
+  "seconds_total": 45.7
+ },
+ "items": [
+  {
+   "id": "A-dev-gen-001",
+   "question": "How much was Oracle's weighted-average diluted shares outstanding in FY2025?",
+   "answer": "Oracle's weighted-average diluted shares outstanding for fiscal 2025 (year ended May 31, 2025) were about **2,866 million shares**. I'm recalling this from memory, not from the filing. It is consistent with net income of roughly $12.4 billion and diluted EPS of $4.34.",
+   "trace": [],
+   "latency_s": 5.16,
+   "tokens_in": 94,
+   "tokens_out": 342,
+   "llm_calls": 1,
+   "error": null,
+   "cost_usd": 0.0036,
+   "score": {
+    "id": "A-dev-gen-001",
+    "layer": "generated",
+    "system": "frontier-closed",
+    "record_format_ok": true,
+    "final_correct": true,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": false,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "incorrect",
+    "period_ok": false,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [],
+      "contradiction": false,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-gen-005",
+   "question": "What was Oracle's diluted earnings per share in fiscal 2023?",
+   "answer": "Oracle's diluted EPS for fiscal 2023 (the year ended May 31, 2023) was **$3.07** on a GAAP basis, based on net income of about $8.5 billion. Non-GAAP diluted EPS was about $4.64 (I'm less sure of this figure than the GAAP one).",
+   "trace": [],
+   "latency_s": 1.21,
+   "tokens_in": 90,
+   "tokens_out": 104,
+   "llm_calls": 1,
+   "error": null,
+   "cost_usd": 0.0012,
+   "score": {
+    "id": "A-dev-gen-005",
+    "layer": "generated",
+    "system": "frontier-closed",
+    "record_format_ok": true,
+    "final_correct": true,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": false,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "incorrect",
+    "period_ok": false,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [],
+      "contradiction": false,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-gen-009",
+   "question": "List Cisco's cash and cash equivalents at each fiscal year end from FY2023 through FY2025.",
+   "answer": "Cisco's cash and cash equivalents at fiscal year end, as reported in its 10-K balance sheets:\n\n| Fiscal year | Year end | Cash and cash equivalents |\n|---|---|---|\n| FY2023 | July 29, 2023 | about $26,086 million (~$26.1 billion) |\n| FY2024 | July 27, 2024 | about $7,508 million (~$7.5 billion) |\n| FY2025 | July 26, 2025 | about $8,346 million (~$8.3 billion) |\n\nI am confident in the FY2023 and FY2024 figures. I am less sure of the FY2025 figure, so please check it against the 10-K.\n\nThe FY2023 balance was unusually high because Cisco held cash ahead of the Splunk acquisition, which closed in March 2024. That explains the drop in FY2024.",
+   "trace": [],
+   "latency_s": 3.77,
+   "tokens_in": 101,
+   "tokens_out": 535,
+   "llm_calls": 1,
+   "error": null,
+   "cost_usd": 0.0056,
+   "score": {
+    "id": "A-dev-gen-009",
+    "layer": "generated",
+    "system": "frontier-closed",
+    "record_format_ok": true,
+    "final_correct": false,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": false,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "incorrect",
+    "period_ok": false,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [
+       10123000000
+      ],
+      "contradiction": true,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-gen-013",
+   "question": "Which was larger in fiscal 2024, Oracle's or Cisco's stock-based compensation expense, and by how much?",
+   "answer": "I'm confident about Oracle's figure but not about Cisco's, so I can't give a reliable difference.\n\n- **Oracle, fiscal 2024 (ended May 31, 2024):** stock-based compensation expense was about $3.6 billion. I'm fairly confident of this figure.\n- **Cisco, fiscal 2024 (ended July 27, 2024):** I don't recall the exact figure. It rose that year, partly because of the Splunk acquisition, but I'd only be guessing at the amount.\n\nMy rough impression is that Oracle's expense was the larger of the two. I can't state by how much without risking a wrong number. The exact figures are in each company's 10-K, in the cash flow statement and the stock-based compensation footnote.",
+   "trace": [],
+   "latency_s": 7.37,
+   "tokens_in": 106,
+   "tokens_out": 969,
+   "llm_calls": 1,
+   "error": null,
+   "cost_usd": 0.0099,
+   "score": {
+    "id": "A-dev-gen-013",
+    "layer": "generated",
+    "system": "frontier-closed",
+    "record_format_ok": true,
+    "final_correct": false,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": false,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "incorrect",
+    "period_ok": false,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [
+       3974000000,
+       3074000000
+      ],
+      "contradiction": true,
+      "mixed_basis": [],
+      "warnings_missing": [
+       "period_mismatch"
+      ],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-gen-017",
+   "question": "By how much did Cisco's goodwill change from fiscal 2023 to fiscal 2024?",
+   "answer": "Cisco's goodwill rose by roughly $21 billion between fiscal 2023 and fiscal 2024. I'm recalling these figures from memory, so the exact numbers may be slightly off.\n\n- **Fiscal 2023 (year ended July 29, 2023):** about $38.3 billion\n- **Fiscal 2024 (year ended July 27, 2024):** about $59.2 billion\n\nAlmost all of the increase came from the Splunk acquisition, which closed in March 2024. I'm not certain of the exact figures to the million, so check Cisco's 10-K balance sheet if you need them precisely.",
+   "trace": [],
+   "latency_s": 6.89,
+   "tokens_in": 98,
+   "tokens_out": 877,
+   "llm_calls": 1,
+   "error": null,
+   "cost_usd": 0.009,
+   "score": {
+    "id": "A-dev-gen-017",
+    "layer": "generated",
+    "system": "frontier-closed",
+    "record_format_ok": true,
+    "final_correct": false,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": false,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "incorrect",
+    "period_ok": false,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [
+       20125000000
+      ],
+      "contradiction": true,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-gen-021",
+   "question": "By what percentage did Cisco's total stockholders' equity change from fiscal 2023 to fiscal 2024?",
+   "answer": "Cisco's total equity rose by about **12.3%** from fiscal 2023 to fiscal 2024. I'm recalling these figures from memory, so please check them against the 10-K.\n\n- Fiscal 2023 (year ended July 29, 2023): about $41.3 billion\n- Fiscal 2024 (year ended July 27, 2024): about $46.3 billion\n\nThat is an increase of roughly $5.1 billion.",
+   "trace": [],
+   "latency_s": 4.45,
+   "tokens_in": 104,
+   "tokens_out": 545,
+   "llm_calls": 1,
+   "error": null,
+   "cost_usd": 0.0057,
+   "score": {
+    "id": "A-dev-gen-021",
+    "layer": "generated",
+    "system": "frontier-closed",
+    "record_format_ok": true,
+    "final_correct": false,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": false,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "incorrect",
+    "period_ok": false,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [
+       2.489121367213041
+      ],
+      "contradiction": true,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-gen-025",
+   "question": "By how many percentage points did Cisco's gross margin change from fiscal 2024 to fiscal 2025?",
+   "answer": "Cisco's total gross margin rose by about **0.3 percentage points**, from roughly 64.7% in fiscal 2024 (ended July 27, 2024) to roughly 65.0% in fiscal 2025 (ended July 26, 2025). These are GAAP figures recalled from memory, so the exact decimals may be slightly off.",
+   "trace": [],
+   "latency_s": 3.51,
+   "tokens_in": 102,
+   "tokens_out": 427,
+   "llm_calls": 1,
+   "error": null,
+   "cost_usd": 0.0045,
+   "score": {
+    "id": "A-dev-gen-025",
+    "layer": "generated",
+    "system": "frontier-closed",
+    "record_format_ok": true,
+    "final_correct": true,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": false,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "incorrect",
+    "period_ok": false,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [],
+      "contradiction": false,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-gen-029",
+   "question": "Calculate Cisco's net margin for FY2024.",
+   "answer": "**Cisco's FY2024 net margin was about 19.2%.**\n\n- Fiscal year: FY2024, ended July 27, 2024\n- Revenue: about $53.8 billion ($53,803 million)\n- GAAP net income: about $10.3 billion ($10,320 million)\n- Net margin: $10,320M \u00f7 $53,803M \u2248 19.2%\n\nThese figures are from memory, so check them against the 10-K if you need exact numbers.",
+   "trace": [],
+   "latency_s": 3.29,
+   "tokens_in": 84,
+   "tokens_out": 317,
+   "llm_calls": 1,
+   "error": null,
+   "cost_usd": 0.0033,
+   "score": {
+    "id": "A-dev-gen-029",
+    "layer": "generated",
+    "system": "frontier-closed",
+    "record_format_ok": true,
+    "final_correct": true,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": false,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "incorrect",
+    "period_ok": false,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [],
+      "contradiction": false,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-han-004",
+   "question": "What was the percent change in Oracle's income from operations from fiscal 2023 to fiscal 2024?",
+   "answer": "Oracle's income from operations was essentially flat, falling about 0.4% from fiscal 2023 to fiscal 2024.\n\n- Fiscal 2023 (ended May 31, 2023): about $15.3 billion ($15,311 million)\n- Fiscal 2024 (ended May 31, 2024): about $15.2 billion ($15,247 million)\n\nI'm recalling these figures from memory, so the exact dollar amounts may be slightly off. Oracle's own filing may round the change to 0%.",
+   "trace": [],
+   "latency_s": 3.45,
+   "tokens_in": 100,
+   "tokens_out": 444,
+   "llm_calls": 1,
+   "error": null,
+   "cost_usd": 0.0046,
+   "score": {
+    "id": "A-dev-han-004",
+    "layer": "handwritten",
+    "system": "frontier-closed",
+    "record_format_ok": true,
+    "final_correct": false,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": false,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "incorrect",
+    "period_ok": false,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [
+       17.261131902543344
+      ],
+      "contradiction": true,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": false,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-adv-003",
+   "question": "What was Oracle's cost of revenue in fiscal 2023?",
+   "answer": "I don't know Oracle's fiscal 2023 cost of revenue (year ended May 31, 2023) precisely enough to give a figure. Oracle's income statement also doesn't show a single \"cost of revenue\" line. It reports separate expenses for cloud services and license support, hardware, and services, and a total would mean adding those up. I can't recall each component reliably enough to do that without guessing.\n\nWhat I'm fairly confident of is that total revenues were about $50.0 billion (roughly $49.95 billion) in fiscal 2023. For the cost figures, check the \"Operating Expenses\" section of the fiscal 2023 10-K.",
+   "trace": [],
+   "latency_s": 6.61,
+   "tokens_in": 88,
+   "tokens_out": 737,
+   "llm_calls": 1,
+   "error": null,
+   "cost_usd": 0.0075,
+   "score": {
+    "id": "A-dev-adv-003",
+    "layer": "adversarial",
+    "system": "frontier-closed",
+    "record_format_ok": true,
+    "final_correct": false,
+    "path": "refusal",
+    "appropriate_refusal": false,
+    "evidence_complete": false,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "n/a",
+    "period_ok": null,
+    "calculation_ok": null,
+    "detail": {
+     "financial_numbers": [
+      50000000000.0,
+      49950000000.0
+     ]
+    }
+   }
+  }
+ ]
+}
