@@ -51,3 +51,26 @@ Not in this round: the same model with edgartools (planned arm F-edgar), and a s
 | F-closed (Sonnet 5.5) | 4/10 | $0.05 | 967 / 5,297 | 46 s |
 
 Projected test-split cost at the pilot's rate: about $5.40 (F-own) and $0.90 (F-closed).
+
+## Test split (2026-12-03), incomplete
+
+**F-closed, complete: 50/160** (generated 28/80, handwritten 18/40, adversarial 4/40), $0.80, no errors.
+T 145/160 and A 71/160 on the same questions. Paired: T right and F-closed wrong on 95, the reverse on 0
+(exact McNemar p = 5e-29); against A, 22 vs 43 (p = 0.013). Strict scorer; not adjudicated.
+
+**F-own, incomplete: 93 of 160 items ran.** The Anthropic account ran out of credit at the 94th item; the other
+67 ended in HTTP 400 "credit balance is too low". That is a failed run, not 67 wrong answers, so no 160-item
+score is reported. The errored items will be re-run with `--retry-errors` (the new file names the one it
+completes); the 93 finished items are kept as they are. $2.91 for the 93 items.
+
+On the 93 finished items (80 generated, 13 handwritten; no adversarial items, so this is the easy end of the
+file): F-own 72, T 93, A 50, F-closed 35. Of F-own's 21 misses under the strict scorer, unadjudicated:
+
+- 9 are change questions where F-own gave both reported values but not the difference, because the v0.1
+  prompt forbids stating a number no tool returned (the v0.1 design; see Known biases);
+- 4 are answers its own verify step withheld ("I could not verify an answer...");
+- 7 are marked "contradiction" or "missing" with a figure stated; some look right to a reader (A-test-gen-054
+  says 30.2% for a gold of 30.19%; A-test-han-005 gives the gold $43.151B) and some are wrong (A-test-gen-013
+  reports equity including noncontrolling interests, $126.4B, where the gold is $114.3B). These are what the
+  adjudication step is for;
+- 1 says free cash flow is not reported (A-test-han-007), where the gold computes it.

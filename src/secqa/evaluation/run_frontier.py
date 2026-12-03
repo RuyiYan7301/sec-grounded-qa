@@ -7,6 +7,9 @@ Arms:
 
     SECQA_BACKEND=anthropic python -m secqa.evaluation.run_frontier --arm own --model claude-sonnet-5-5 --split dev --limit 10
     # writes results/<split>/frontier/run_<arm>_<model>_<UTC>.json, never over an earlier file
+    python -m secqa.evaluation.run_frontier --retry-errors results/test/frontier/run_own_..._.json
+    # re-runs only the items that ended in a provider error (e.g. the account ran out of credit) and writes a
+    # new file with the earlier items kept as they were; the run record names the file it completes
 
 The model also serves as the agent's own judge (concept and support checks), as qwen3:8b does in the v0.1 arm.
 Gold is the 2026-10-16 snapshot; a model answering from memory may give a figure that was later restated.
@@ -42,14 +45,21 @@ def ask_closed(question, model):
             "tokens_in": out["prompt_tokens"] or 0, "tokens_out": out["output_tokens"] or 0, "llm_calls": 1}
 
 
-def run(arm, model, split, limit=None):
+def run(arm, model, split, limit=None, retry_from=None):
     if backends.backend() == "ollama":
         raise SystemExit("Set SECQA_BACKEND to anthropic or openai: this harness is for hosted models.")
     backends.install_agent_backend()
     items = items_for(split, limit)
+    kept = {}
+    if retry_from:
+        prev = json.loads(open(retry_from, encoding="utf-8").read())
+        kept = {r["id"]: r for r in prev["items"] if not r.get("error")}
     started = datetime.datetime.now(datetime.timezone.utc)
     rows = []
     for it in items:                                   # production pass: no gold, no scorer
+        if it["id"] in kept:
+            rows.append({k: v for k, v in kept[it["id"]].items() if k != "score"})
+            continue
         try:
             out = agent.ask(it["question"], model=model, arm="verify") if arm == "own" else ask_closed(it["question"], model)
             err = None
@@ -79,7 +89,8 @@ def run(arm, model, split, limit=None):
                "seconds_total": round(sum(r["latency_s"] or 0 for r in rows), 1)}
     info = {"system": f"frontier-{arm}", "arm": arm, "model": model, "backend": backends.describe(), "split": split,
             "limit": limit, "started_utc": started.isoformat(timespec="seconds"), "commit": commit(),
-            "scorer_version": scorer.V}
+            "scorer_version": scorer.V, "completes": str(retry_from) if retry_from else None,
+            "items_rerun": len(items) - len(kept)}
     d = OUT / split / "frontier"
     d.mkdir(parents=True, exist_ok=True)
     path = d / f"run_{arm}_{model.replace(':', '-').replace('/', '-')}_{started.strftime('%Y%m%dT%H%M%SZ')}.json"
@@ -92,12 +103,19 @@ def run(arm, model, split, limit=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--arm", choices=["own", "closed"], required=True)
-    ap.add_argument("--model", required=True)
+    ap.add_argument("--arm", choices=["own", "closed"])
+    ap.add_argument("--model")
+    ap.add_argument("--retry-errors", metavar="RUN", help="re-run only the errored items of an earlier run")
     ap.add_argument("--split", default="dev", choices=["dev", "test"])
     ap.add_argument("--limit", type=int, help="spread sample of N questions (pilot runs)")
     a = ap.parse_args(argv)
-    run(a.arm, a.model, a.split, a.limit)
+    if a.retry_errors:
+        info = json.loads(open(a.retry_errors, encoding="utf-8").read())["run"]
+        run(info["arm"], info["model"], info["split"], info["limit"], retry_from=a.retry_errors)
+    elif a.arm and a.model:
+        run(a.arm, a.model, a.split, a.limit)
+    else:
+        ap.error("give --arm and --model, or --retry-errors")
 
 
 if __name__ == "__main__":
