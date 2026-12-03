@@ -200,7 +200,7 @@ def ask(question, model=None, post=None, route_why=None, route_calls=()):
             w["mentioned_in_answer"] = True
         checks.append("the model's wording was replaced by an answer written from the computed result")
     if ex["outcome"] != "answer":
-        status = "verified"            # no figure is given; the answer states why
+        status = "declined"            # no figure is given; the answer states why
     elif bad:
         status = "traceable"           # figures now come from code, but a check failed
     elif any(w["mentioned_in_answer"] is False for w in warns):

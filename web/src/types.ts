@@ -7,7 +7,7 @@ export type Source = { citation: string; chunk_id: string; accession: string; ur
 export type ToolCall = { tool: string; args: Record<string, unknown>; ok: boolean; summary: string };
 export type Warning = { code: string; message: string; mentioned_in_answer: boolean | null };
 export type Segment = { text: string; fact?: number };
-export type Status = "verified" | "verified_with_warnings" | "traceable" | "unverified" | "withheld";
+export type Status = "verified" | "verified_with_warnings" | "traceable" | "unverified" | "declined" | "withheld";
 
 export type Answer = {
   question: string; answer: string; status: Status; status_label: string; status_text: string; model: string; mode: string;

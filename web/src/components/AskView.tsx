@@ -23,6 +23,7 @@ const STATUS: Record<Status, { icon: typeof ShieldCheck; color: string; title: s
   verified_with_warnings: { icon: ShieldCheck, color: "text-ok", title: "Verified · with notes on the data" },
   traceable: { icon: ShieldAlert, color: "text-warn", title: "Traceable · a check is unresolved" },
   unverified: { icon: ShieldAlert, color: "text-warn", title: "Not verified" },
+  declined: { icon: Ban, color: "text-muted", title: "Declined · no figure given" },
   withheld: { icon: ShieldX, color: "text-bad", title: "Answer withheld" },
 };
 

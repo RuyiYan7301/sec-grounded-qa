@@ -72,7 +72,7 @@ def test_a_refusal_plan_gives_no_figure():
     post = scripted(json.dumps({"refuse": "unsupported", "reason": "investment advice"}),
                     "I can't give investment advice; the filings report figures, not recommendations.")
     a = typed_answer.ask("Should I buy Nvidia stock?", post=post)
-    assert a.status == "verified" and a.facts == [] and a.tool_calls[1].summary.startswith("outcome unsupported")
+    assert a.status == "declined" and a.facts == [] and a.tool_calls[1].summary.startswith("outcome unsupported")
 
 
 def test_untraced_numbers_accepts_millions_billions_and_changes():

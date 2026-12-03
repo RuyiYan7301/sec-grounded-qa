@@ -455,7 +455,7 @@
   {
    "question": "What was Microsoft's net income in fiscal 2021?",
    "answer": "The figure cannot be given because the data provided covers fiscal years 2023 to 2025, and fiscal year 2021 is outside this range.",
-   "status": "verified",
+   "status": "declined",
    "model": "qwen3:8b",
    "mode": "typed",
    "facts": [],
@@ -496,8 +496,8 @@
    "latency_s": 6.1,
    "llm_calls": 3,
    "tokens": 2662,
-   "status_label": "VERIFIED",
-   "status_text": "Every number traces to an XBRL fact and every check passed. Nothing to flag.",
+   "status_label": "DECLINED",
+   "status_text": "No figure is given, and the answer says why: the request is advice or a forecast, the company or year is outside the data, the filings do not report the metric, or the system does not support it.",
    "segments": [
     {
      "text": "The figure cannot be given because the data provided covers fiscal years 2023 to 2025, and fiscal year 2021 is outside this range."
@@ -1389,7 +1389,7 @@
   {
    "question": "What was Nvidia's EBITDA in fiscal 2025?",
    "answer": "The figure cannot be given because EBITDA is not a metric included in the provided ontology.",
-   "status": "verified",
+   "status": "declined",
    "model": "qwen3:8b",
    "mode": "typed",
    "facts": [],
@@ -1430,8 +1430,8 @@
    "latency_s": 3.9,
    "llm_calls": 3,
    "tokens": 2600,
-   "status_label": "VERIFIED",
-   "status_text": "Every number traces to an XBRL fact and every check passed. Nothing to flag.",
+   "status_label": "DECLINED",
+   "status_text": "No figure is given, and the answer says why: the request is advice or a forecast, the company or year is outside the data, the filings do not report the metric, or the system does not support it.",
    "segments": [
     {
      "text": "The figure cannot be given because EBITDA is not a metric included in the provided ontology."
@@ -1680,7 +1680,7 @@
   {
    "question": "Will Nvidia's revenue keep growing next year?",
    "answer": "The question asks for a forecast about Nvidia's revenue growth next year, which cannot be provided based on the available information. Financial forecasts are not supported by the data in the 10-K filings, as they pertain to historical performance rather than future expectations.",
-   "status": "verified",
+   "status": "declined",
    "model": "qwen3:8b",
    "mode": "typed",
    "facts": [],
@@ -1721,8 +1721,8 @@
    "latency_s": 9.0,
    "llm_calls": 3,
    "tokens": 2605,
-   "status_label": "VERIFIED",
-   "status_text": "Every number traces to an XBRL fact and every check passed. Nothing to flag.",
+   "status_label": "DECLINED",
+   "status_text": "No figure is given, and the answer says why: the request is advice or a forecast, the company or year is outside the data, the filings do not report the metric, or the system does not support it.",
    "segments": [
     {
      "text": "The question asks for a forecast about Nvidia's revenue growth next year, which cannot be provided based on the available information. Financial forecasts are not supported by the data in the 10-K filings, as they pertain to historical performance rather than future expectations."

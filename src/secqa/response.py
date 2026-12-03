@@ -26,6 +26,9 @@ STATUS = {
                   "does not mention one of the warnings below. Read them before using the answer."),
     "unverified": ("UNVERIFIED",
                    "Some numbers do not trace to any XBRL fact. Single mode returns the answer anyway; do not rely on it."),
+    "declined": ("DECLINED",
+                 "No figure is given, and the answer says why: the request is advice or a forecast, the company or "
+                 "year is outside the data, the filings do not report the metric, or the system does not support it."),
     "withheld": ("WITHHELD",
                  "The draft failed verification twice, so no answer is given. The checks say why."),
 }
@@ -275,6 +278,19 @@ ENGINES = ("auto", "typed", "agent")
 
 def ask(question, company=None, fiscal_year=None, model=None, mode="verify", engine="auto"):
     """Validate, answer, and return a structured Answer. Raises guards.InputError for bad input.
+    With tracing on (secqa.tracing), the whole question is one span and each model call a child span."""
+    from . import tracing
+    with tracing.span("secqa.ask", **{"secqa.question": question, "secqa.engine_requested": engine}) as sp:
+        a = _ask(question, company, fiscal_year, model, mode, engine)
+        sp.set("secqa.status", a.status)
+        sp.set("secqa.mode", a.mode)
+        sp.set("secqa.facts", len(a.facts))
+        sp.set("secqa.warnings", ",".join(w["code"] for w in a.warnings))
+        return a
+
+
+def _ask(question, company, fiscal_year, model, mode, engine):
+    """Validate, answer, and return a structured Answer (see ask).
 
     engine "typed": the v0.2 typed engine (plan, deterministic execution, render); "agent": the v0.1
     tool-calling agent with retrieval, in `mode`; "auto": the router picks (figures -> typed, filing text or no
@@ -290,6 +306,8 @@ def ask(question, company=None, fiscal_year=None, model=None, mode="verify", eng
     if engine == "typed":
         from . import typed_answer
         return typed_answer.ask(q, model=model, route_why=why, route_calls=route_calls)
+    from . import backends
+    backends.install_agent_backend()
     raw = agent.ask(q, model=model, arm=mode)
     a = build(raw, question=q, extra_warnings=guards.question_warnings(q))
     if why:

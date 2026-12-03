@@ -17,7 +17,7 @@ COMPANIES = ["Any"] + [f"{guards.NAMES[t]} ({t})" for t in FILERS]
 YEARS = ["Any"] + [f"FY{y}" for y in INDEXED_FY]
 TARGET_YEARS = [f"FY{y}" for y in INDEXED_FY[1:]]
 BADGE = {"verified": "#1f7a3a", "verified_with_warnings": "#2e6b4f", "traceable": "#9a6700",
-         "unverified": "#b54708", "withheld": "#b42318"}
+         "unverified": "#b54708", "declined": "#475467", "withheld": "#b42318"}
 FACT_COLS = ["fact", "value", "value taken from", "provenance"]
 TRACE_COLS = ["#", "tool", "arguments", "result"]
 CHANGE_COLS = ["metric", "earlier year", "later year", "change", "size"]
