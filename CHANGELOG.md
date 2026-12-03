@@ -1,6 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.5.0 (2026-12-03)
+
+Package version catches up with the evaluation milestones (v0.2 typed engine and benchmark freeze, v0.3 Item 1A,
+v0.4-v0.5 data-layer fixes, recorded under "Evaluation history" below), plus:
 
 - Model backend layer (`src/secqa/backends.py`): Ollama by default, with the request body unchanged (tested against
   the frozen agent); any OpenAI-compatible endpoint via `SECQA_BACKEND=openai`. No reported result uses it yet.
