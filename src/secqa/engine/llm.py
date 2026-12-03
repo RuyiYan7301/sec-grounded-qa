@@ -2,21 +2,16 @@
 
 Options (docs/engine-v0.2-decisions.md): qwen3:8b through Ollama /api/chat, think false, temperature 0,
 num_ctx 16384, no automatic model switch. Every call is recorded with its role, latency and the token
-counts Ollama reports.
+counts the server reports. The call itself goes through `secqa.backends` (Ollama by default, or any
+OpenAI-compatible endpoint).
 """
 import json
 import re
-import time
 
-import requests
+from .. import backends
 
-from .. import config
-
-OPTIONS = {"temperature": 0, "num_ctx": 16384}
-
-
-class OllamaUnavailable(RuntimeError):
-    pass
+OPTIONS = {"temperature": backends.TEMPERATURE, "num_ctx": backends.NUM_CTX}
+OllamaUnavailable = backends.ModelUnavailable   # kept name: callers catch it
 
 
 class CallLog:
@@ -25,9 +20,9 @@ class CallLog:
     def __init__(self):
         self.calls = []
 
-    def add(self, role, seconds, data):
+    def add(self, role, seconds, out):
         self.calls.append({"role": role, "seconds": round(seconds, 3),
-                           "prompt_tokens": data.get("prompt_eval_count"), "output_tokens": data.get("eval_count")})
+                           "prompt_tokens": out.get("prompt_tokens"), "output_tokens": out.get("output_tokens")})
 
     def summary(self):
         return {"model_calls": len(self.calls), "seconds": round(sum(c["seconds"] for c in self.calls), 3),
@@ -40,24 +35,13 @@ def strip_think(text):
     return text.split("</think>")[-1].strip()
 
 
-def chat(messages, role, log, model=None, fmt=None, post=requests.post):
-    """One model call. `fmt` is an Ollama structured-output format (a JSON schema) or None.
+def chat(messages, role, log, model=None, fmt=None, post=None):
+    """One model call. `fmt` is a structured-output format (a JSON schema, or "json") or None.
     `post` is injectable so tests never reach a model."""
-    model = model or config.DEFAULT_MODEL
-    body = {"model": model, "messages": messages, "stream": False, "think": False, "options": dict(OPTIONS)}
-    if fmt is not None:
-        body["format"] = fmt
-    t0 = time.perf_counter()
-    try:
-        r = post(f"{config.OLLAMA_HOST}/api/chat", json=body, timeout=900)
-    except requests.ConnectionError as e:
-        raise OllamaUnavailable(f"Cannot reach Ollama at {config.OLLAMA_HOST}. Start it with `ollama serve`.") from e
-    if getattr(r, "status_code", 200) == 404:
-        raise OllamaUnavailable(f"Ollama has no model {model!r}. Pull it with `ollama pull {model}`.")
-    r.raise_for_status()
-    data = r.json()
-    log.add(role, time.perf_counter() - t0, data)
-    return strip_think(data.get("message", {}).get("content", ""))
+    from .. import config
+    out = backends.complete(model or config.DEFAULT_MODEL, messages, role=role, fmt=fmt, post=post)
+    log.add(role, out["seconds"], out)
+    return strip_think(out["message"].get("content", ""))
 
 
 def parse_json(text):
