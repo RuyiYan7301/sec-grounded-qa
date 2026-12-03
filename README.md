@@ -237,9 +237,15 @@ no model call; returns the result with the XBRL concept, period, filing link and
 ([src/secqa/mcp_server.py](src/secqa/mcp_server.py)).
 
 **Tracing.** `pip install -e ".[trace]"`, start a local [Arize Phoenix](https://github.com/Arize-ai/phoenix)
-(`docker run -p 6006:6006 arizephoenix/phoenix`), then run with `SECQA_TRACE=otlp`: each question becomes one trace,
+(`docker run -p 6006:6006 arizephoenix/phoenix`, or `pip install arize-phoenix && phoenix serve` in its own environment), then run with `SECQA_TRACE=otlp`: each question becomes one trace,
 with a span per model call carrying the OpenTelemetry GenAI attributes (model, role, input and output tokens).
 Any OTLP backend works; `SECQA_TRACE=console` prints spans instead ([src/secqa/tracing.py](src/secqa/tracing.py)).
+
+![One question in Phoenix: router, planner, deterministic execution (0 ms, no model), renderer](docs/img/phoenix_trace_typed.png)
+
+*A typed-engine question in a local Phoenix (qwen3:8b on one RTX 5070). Model calls carry their role and token
+counts; `secqa.execute` is the engine's lookup and arithmetic; retrieval-agent questions also get one span per tool
+call.*
 
 **Public demo without a server.** `cd web && npm run build:static`, then `secqa export-static web/dist-static` writes
 every page's data as JSON (about 2 MB); the folder can be served by any static host (it is what the public demo runs).
@@ -408,9 +414,12 @@ tests/            unit and integration tests, offline (trimmed real EDGAR fixtur
 
 ```bash
 pip install -e ".[dev]"
-pytest          # ~370 tests, offline, about 20 s
+pytest          # ~380 tests, offline, about 20 s
 ruff check src tests
 ```
+
+Or, with [uv](https://docs.astral.sh/uv/): `uv sync --frozen --all-extras` installs the exact versions in `uv.lock`,
+and the `Makefile` has the common tasks (`make test`, `make gate`, `make mcp`, `make trace-ui`, ...).
 
 CI runs lint and tests on Python 3.10-3.12 (Linux) and 3.11 (Windows). Tests use a 0.5 MB
 trimmed copy of real EDGAR data (`tests/fixtures/`) and a scripted stand-in for the model, so

@@ -185,9 +185,27 @@ def agent_chat(model, msgs, sess, tools_on=True, fmt=None):
     return out["message"]
 
 
+def _traced_tool(name, fn):
+    def call(**args):
+        with tracing.span(f"tool {name}", **{"gen_ai.operation.name": "execute_tool", "gen_ai.tool.name": name,
+                                            "secqa.tool.args": args}) as s:
+            out = fn(**args)
+            if isinstance(out, dict):
+                s.set("secqa.tool.found", out.get("found"))
+                s.set("secqa.tool.error", out.get("error"))
+            return out
+    call.traced = True
+    return call
+
+
 def install_agent_backend():
-    """Route the agent's model calls through this module when a non-Ollama backend or tracing is on.
-    Otherwise the frozen code path runs unchanged."""
+    """Route the agent's model calls through this module when a non-Ollama backend or tracing is on, and give
+    each tool call a span when tracing is on. Otherwise the frozen code path runs unchanged. (agent.py is frozen,
+    so this patches its call function and tool table in memory.)"""
     from . import agent
     if backend() != "ollama" or tracing.enabled():
         agent._chat = agent_chat
+    if tracing.enabled():
+        for name, fn in list(agent.FUNCS.items()):
+            if not getattr(fn, "traced", False):
+                agent.FUNCS[name] = _traced_tool(name, fn)

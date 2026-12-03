@@ -8,6 +8,9 @@
 - MCP server (`secqa mcp`, extra `[mcp]`): `list_metrics`, `run_plan`, `ask`.
 - Evaluation replay gate (`tests/test_eval_replay.py`): re-executes the frozen test run's 160 plans with the current
   engine on a 2.3 MB fixture; any changed verdict must be declared in `data/eval/replay/expected_changes.json`.
+- Tracing spans for the typed engine's execution step and for each retrieval-agent tool call; README screenshot
+  of a trace in a local Phoenix.
+- `uv.lock` and a `Makefile`; CI actions pinned to commit SHAs, with read-only token permissions.
 
 - New answer status DECLINED: a typed-engine answer that gives no figure (advice, forecast, not reported,
   outside the data) was labelled VERIFIED. Only the label changes; no answer or score does.

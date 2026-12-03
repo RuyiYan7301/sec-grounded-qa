@@ -15,7 +15,7 @@ from functools import lru_cache
 
 import yaml
 
-from . import config, edgar, guards, response
+from . import config, edgar, guards, response, tracing
 from .engine import execute, llm, plan, render, resolve
 from .facts import Store
 
@@ -181,7 +181,11 @@ def ask(question, model=None, post=None, route_why=None, route_calls=()):
         answer = ("I could not turn this question into a plan I can execute, so I am not giving an answer. "
                   "Try naming the company, the figure and the fiscal year.")
     else:
-        ex = execute.execute(p["plan"], question, src, o)
+        with tracing.span("secqa.execute", **{"secqa.plan": p["plan"]}) as sp:
+            ex = execute.execute(p["plan"], question, src, o)
+            sp.set("secqa.outcome", ex["outcome"])
+            sp.set("secqa.evidence", len(ex.get("evidence", [])))
+            sp.set("secqa.warnings", ",".join(w["code"] for w in ex.get("warnings", [])))
         steps.append(response.ToolCall(tool="execute", args={}, ok=ex["outcome"] == "answer",
                                        summary=f"outcome {ex['outcome']}; {len(ex.get('evidence', []))} evidence items; "
                                                f"warnings: {', '.join(w['code'] for w in ex.get('warnings', [])) or 'none'}"))
