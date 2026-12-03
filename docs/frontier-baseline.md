@@ -66,11 +66,12 @@ completes); the 93 finished items are kept as they are. $2.91 for the 93 items.
 On the 93 finished items (80 generated, 13 handwritten; no adversarial items, so this is the easy end of the
 file): F-own 72, T 93, A 50, F-closed 35. Of F-own's 21 misses under the strict scorer, unadjudicated:
 
-- 9 are change questions where F-own gave both reported values but not the difference, because the v0.1
+- 8 are change questions where F-own gave both reported values but not the difference, because the v0.1
   prompt forbids stating a number no tool returned (the v0.1 design; see Known biases);
 - 4 are answers its own verify step withheld ("I could not verify an answer...");
 - 7 are marked "contradiction" or "missing" with a figure stated; some look right to a reader (A-test-gen-054
   says 30.2% for a gold of 30.19%; A-test-han-005 gives the gold $43.151B) and some are wrong (A-test-gen-013
   reports equity including noncontrolling interests, $126.4B, where the gold is $114.3B). These are what the
   adjudication step is for;
-- 1 says free cash flow is not reported (A-test-han-007), where the gold computes it.
+- 2 say the figure is not reported: free cash flow (A-test-han-007, which the gold computes) and Microsoft's
+  cost of revenue (A-test-gen-023).
