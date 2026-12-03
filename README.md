@@ -31,6 +31,8 @@ It covers Apple, Nvidia, Microsoft, Oracle, Cisco, Broadcom, Intel and AMD, fisc
 | v0.5: company guard, questions naming 60 S&P 500 companies the system does not cover (fresh test, run once) | **60/60** refused, 19/20 two-company comparisons refused; without the guard the 8B planner refused 0/80 and answered for another company; 0 false refusals on 519 questions about covered companies ([details](docs/v0.5-company-guard-plan.md)) |
 | v0.5: data layer, 150 sampled values on 77 new companies (reviewed by Claude sub-agents, not people) | 143/147 verifiable values correct (97.3%); 3 of the 4 errors carry a warning. "Not reported" is right only 31/48 times ([details](docs/v0.5-datalayer-results.md)) |
 
+Course project (CMPE 259): [COURSE.md](COURSE.md) maps each requirement to its file. Safety and robustness tests: [docs/safety-tests.md](docs/safety-tests.md).
+
 These are automated scores against references built with models (see [Limitations](#limitations)), not human-verified accuracy. What the 15 typed-engine misses are: [docs/failure-analysis.md](docs/failure-analysis.md). Why most public benchmarks do not fit: [docs/external-benchmarks.md](docs/external-benchmarks.md); FinanceBench is the one that partly does ([results](docs/external-financebench.md)).
 
 ![Ask: each figure in the answer links to its XBRL fact and filing; notes on the data; how the answer was checked](docs/screens/ask.png)
@@ -123,6 +125,7 @@ Every status is computed from the checks and the tool results, never from the mo
 | **VERIFIED WITH WARNINGS** | as above, and the data needs a caveat (mismatched periods, a restatement, an ambiguous year) that the answer mentions |
 | **TRACEABLE** | every number traces to an XBRL fact, but a check failed or the answer leaves out a warning |
 | **UNVERIFIED** | some number traces to nothing (single mode only; verify mode would withhold) |
+| **DECLINED** | no figure is given and the answer says why (advice, forecast, not reported, outside the data); typed engine |
 | **WITHHELD** | the draft failed verification twice, so no answer is given |
 
 Each fact also says which filing its value comes from. XBRL reports a figure again in later
@@ -221,6 +224,22 @@ secqa ask --example 2           # or: secqa ask "What was Nvidia's total revenue
 cd web && npm install && npm run build && cd ..   # once: build the front end (Node 18+)
 secqa web                       # web app at http://127.0.0.1:7860  (secqa app: the older Gradio demo)
 ```
+
+**Other model servers.** Ollama is the default. Any OpenAI-compatible endpoint works too (vLLM, SGLang, LM Studio,
+OpenAI, OpenRouter, the OpenAI-compatible endpoints of Gemini and Anthropic): set `SECQA_BACKEND=openai`,
+`SECQA_BASE_URL` and `SECQA_API_KEY`, and pass the model name with `--model` or `SECQA_MODEL`
+([src/secqa/backends.py](src/secqa/backends.py)). Reported results all use the Ollama path.
+
+**MCP server.** `pip install -e ".[mcp]"`, then `secqa mcp` (stdio) or `secqa mcp --http`. Client config:
+`{"command": "secqa", "args": ["mcp"]}`. Tools: `list_metrics` (the plan language), `run_plan` (execute a typed plan with
+no model call; returns the result with the XBRL concept, period, filing link and warnings behind each number) and `ask`
+(the full local pipeline). The client's own model writes the plan; the engine does the lookup and arithmetic
+([src/secqa/mcp_server.py](src/secqa/mcp_server.py)).
+
+**Tracing.** `pip install -e ".[trace]"`, start a local [Arize Phoenix](https://github.com/Arize-ai/phoenix)
+(`docker run -p 6006:6006 arizephoenix/phoenix`), then run with `SECQA_TRACE=otlp`: each question becomes one trace,
+with a span per model call carrying the OpenTelemetry GenAI attributes (model, role, input and output tokens).
+Any OTLP backend works; `SECQA_TRACE=console` prints spans instead ([src/secqa/tracing.py](src/secqa/tracing.py)).
 
 **Public demo without a server.** `cd web && npm run build:static`, then `secqa export-static web/dist-static` writes
 every page's data as JSON (about 2 MB); the folder can be served by any static host (it is what the public demo runs).
@@ -389,7 +408,7 @@ tests/            unit and integration tests, offline (trimmed real EDGAR fixtur
 
 ```bash
 pip install -e ".[dev]"
-pytest          # ~300 tests, offline, about 15 s
+pytest          # ~370 tests, offline, about 20 s
 ruff check src tests
 ```
 
@@ -399,6 +418,13 @@ they need neither network access nor Ollama. They cover the fact store, every to
 paths, the number checker, EDGAR retry and backoff, 10-K section splitting, retrieval, the
 verify loop (revise, withhold, nudge a stalled model), the CLI and the web handlers. A
 regression test rescores every saved run and checks that the reported numbers do not change.
+
+**Evaluation replay gate.** `tests/test_eval_replay.py` re-executes the 160 plans stored by the frozen test run with
+the current engine (no model) on a 2.3 MB fixture of the benchmark filers, and checks each result against the gold.
+Any answer whose verdict changes must be declared with its cause in `data/eval/replay/expected_changes.json`, or CI
+fails (today: 156/160 vs 157/160 frozen, one declared change). Changing the percent-change base in the engine drops
+it to 142/160 and fails the gate. It covers the deterministic engine only; planner and renderer outputs are replayed
+as stored. Run it on any data directory with `python -m secqa.evaluation.replay_gate`.
 
 ## Limitations
 

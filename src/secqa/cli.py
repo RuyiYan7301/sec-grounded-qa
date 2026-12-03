@@ -177,6 +177,15 @@ def cmd_report(args):
     return 0 if report.main(args.gold, args.tag) else 1
 
 
+def cmd_mcp(args):
+    if importlib.util.find_spec("mcp") is None:
+        print('The MCP server needs the mcp package: pip install -e ".[mcp]"', file=sys.stderr)
+        return 2
+    from . import mcp_server
+    mcp_server.main(http=args.http, port=args.port)
+    return 0
+
+
 def cmd_web(args):
     if importlib.util.find_spec("fastapi") is None or importlib.util.find_spec("uvicorn") is None:
         print('The web app needs FastAPI: pip install -e ".[web]"', file=sys.stderr)
@@ -252,6 +261,11 @@ def main(argv=None):
     s.add_argument("--refresh", action="store_true", help="download again even if cached")
     s.add_argument("--model")
     s.set_defaults(fn=cmd_setup)
+
+    s = sub.add_parser("mcp", help="run the MCP server (typed engine as tools for MCP clients)")
+    s.add_argument("--http", action="store_true", help="streamable HTTP instead of stdio")
+    s.add_argument("--port", type=int, default=8765)
+    s.set_defaults(fn=cmd_mcp)
 
     s = sub.add_parser("web", help="start the web app (FastAPI + the built front end in web/)")
     s.add_argument("--port", type=int, default=7860)

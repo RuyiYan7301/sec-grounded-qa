@@ -1,5 +1,23 @@
 # Changelog
 
+## Unreleased
+
+- Model backend layer (`src/secqa/backends.py`): Ollama by default, with the request body unchanged (tested against
+  the frozen agent); any OpenAI-compatible endpoint via `SECQA_BACKEND=openai`. No reported result uses it yet.
+- Optional OpenTelemetry tracing with GenAI attributes (`SECQA_TRACE`, extra `[trace]`).
+- MCP server (`secqa mcp`, extra `[mcp]`): `list_metrics`, `run_plan`, `ask`.
+- Evaluation replay gate (`tests/test_eval_replay.py`): re-executes the frozen test run's 160 plans with the current
+  engine on a 2.3 MB fixture; any changed verdict must be declared in `data/eval/replay/expected_changes.json`.
+
+- New answer status DECLINED: a typed-engine answer that gives no figure (advice, forecast, not reported,
+  outside the data) was labelled VERIFIED. Only the label changes; no answer or score does.
+- `docs/safety-tests.md`: every safety and robustness test in one place, with result files.
+- `results/test/per_question_table.csv` (`python -m secqa.evaluation.export_table`): the frozen 160-question
+  run, one row per question with both systems' answers, the scorer's verdict and a note on each miss.
+- `docs/prompts.md` (`python -m secqa.prompts_doc`): every prompt and tool description, generated from the code.
+- `notebooks/demo.ipynb` and its PDF: representative questions run end to end, and the evaluation summary.
+- `COURSE.md`: where each CMPE 259 project requirement is met.
+
 ## 0.1.0 (2026-11-14)
 
 First public release.
