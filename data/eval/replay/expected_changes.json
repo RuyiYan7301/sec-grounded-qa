@@ -1,0 +1,10 @@
+{
+ "about": "Items of the frozen v0.2 test run (results/test/pipeline/run_61b72567_20261116T174624Z.json) whose execution verdict differs when its stored plans are re-executed by the current engine. Every difference must be listed here with its cause; an unlisted one fails tests/test_eval_replay.py. The frozen score is never changed by this file.",
+ "changes": {
+  "A-test-adv-014": {
+   "frozen": true,
+   "now": false,
+   "cause": "v0.4 2c fix 5 (commit 13ba6f1) derives long-term debt from its noncurrent and current parts, so AMD FY2024 long-term debt is now answered; the v0.2 gold says not_reported by design."
+  }
+ }
+}
