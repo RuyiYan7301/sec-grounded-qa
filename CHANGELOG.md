@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+- Renderer input: each evidence item now carries a `display` string formatted by code (e.g. "$60,922 million"),
+  as the result values already did. On change questions the per-year values appear only in the evidence, and
+  the model scaled the raw integers itself: Nvidia's FY2024 revenue was written "$60922 billion", the safety net
+  replaced the text and the answer showed TRACEABLE. With the fix, five change questions (Nvidia, Intel,
+  Microsoft, Apple, Broadcom; not from the test split) return VERIFIED with no untraced number. The frozen test
+  run used the earlier input and its results are unchanged; the replay gate does not call the renderer.
+- Seen in the same check, not fixed yet: a percent change across a sign flip is reported (Intel net income
+  FY2023 to FY2024, "-1210.5%"); the renderer can misstate a filing date (AMD answer called the period end the
+  filing date), which the number check does not cover.
+
 ## 0.5.0 (2026-12-03)
 
 Package version catches up with the evaluation milestones (v0.2 typed engine and benchmark freeze, v0.3 Item 1A,

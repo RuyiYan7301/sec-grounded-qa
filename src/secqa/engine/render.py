@@ -74,8 +74,14 @@ def display(result):
 def render_input(question, plan, result):
     """The renderer's structured input: nothing else is shown to the model."""
     keep = ("outcome", "reason", "result", "alignment", "warnings")
-    ev = [{k: e.get(k) for k in ("id", "ticker", "metric", "fy", "concept", "value", "unit", "period_end", "accession",
-                                 "component_of")} for e in result.get("evidence", [])]
+    ev = []
+    for e in result.get("evidence", []):
+        item = {k: e.get(k) for k in ("id", "ticker", "metric", "fy", "concept", "value", "unit", "period_end",
+                                      "accession", "component_of")}
+        shown = fmt(e.get("value"), e.get("unit"))
+        if shown is not None:       # without it the model scales raw integers itself ("$60922 billion")
+            item["display"] = shown
+        ev.append(item)
     out = {"question": question, "plan": plan, "execution": {k: result[k] for k in keep if k in result}}
     d = display(result) if result.get("outcome") == "answer" else None
     if d:

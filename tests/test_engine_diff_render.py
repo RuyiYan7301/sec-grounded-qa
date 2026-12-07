@@ -70,6 +70,17 @@ def test_display_covers_multi_value_results():
     assert render.render_input("q", {}, r)["display"]["difference"] == "$900 million"
 
 
+def test_evidence_values_are_formatted_by_code():
+    """Change questions show each year's value only in the evidence; raw integers there were written as
+    "$60922 billion" (Nvidia revenue FY2024, 2026-12-06)."""
+    r = {"outcome": "answer", "result": {"absolute_change": 69575000000, "percent_change": 114.2, "unit": "USD"},
+         "evidence": [{"id": "ev_1", "ticker": "NVDA", "fy": "FY2024", "value": 60922000000, "unit": "USD"},
+                      {"id": "ev_2", "ticker": "NVDA", "fy": "FY2025", "value": None, "unit": "USD"}]}
+    ev = render.render_input("q", {}, r)["evidence"]
+    assert ev[0]["display"] == "$60,922 million" and ev[0]["value"] == 60922000000
+    assert "display" not in ev[1]
+
+
 def test_no_display_for_refusals():
     r = {"outcome": "out_of_range", "reason": "x", "evidence": []}
     assert "display" not in render.render_input("q", {}, r)
