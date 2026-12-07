@@ -13,6 +13,23 @@ the answer. Questions about what a filing says go to a retrieval agent over the 
 Every answer comes with its facts, filings, warnings and trace. It runs locally on
 [Ollama](https://ollama.com) with `qwen3:8b`.
 
+**In 30 seconds**
+
+- **Problem.** In financial Q&A the worst failure is a confident wrong number that looks sourced. The hard
+  parts are not retrieval: each company tags the same line item differently, fiscal years end in different
+  months, figures get restated, and some questions must be refused.
+- **Approach.** The LLM only plans; code computes. A schema-validated plan goes to a deterministic executor
+  that resolves each filer's XBRL concept, aligns fiscal periods and does the arithmetic, so every figure links
+  to the fact and filing it came from. Text questions go to a retrieval agent (BM25 + dense embeddings, reciprocal
+  rank fusion) that cites the passages it used.
+- **Result.** Same local 8B model, same 160 held-out questions, benchmark and scorer frozen before a single
+  test run: **71 → 145 correct** going from a free tool-calling agent to the typed engine, at 5.9 s instead of
+  15.2 s median latency. A 1.7B planner fine-tuned with LoRA SFT and GRPO scored 150/160 against the 8B
+  planner's 144/160 on 15 unseen companies (not a significant difference) in 3.5 GB of GPU memory.
+- **Engineering.** Python package and CLI, FastAPI + React web app, MCP server, OpenTelemetry tracing, Docker,
+  and CI that re-executes the frozen test run's 160 plans so any changed verdict that is not declared with its cause fails the build.
+- **Read next:** [Architecture](#architecture) · [Evaluation](#evaluation) · [Limitations](#limitations)
+
 It covers Apple, Nvidia, Microsoft, Oracle, Cisco, Broadcom, Intel and AMD, fiscal years 2023-2025.
 
 **Results at a glance** (frozen benchmark and scorer, test set run once; details in [Evaluation](#evaluation)):
