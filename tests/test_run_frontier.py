@@ -23,3 +23,10 @@ def test_retry_reruns_only_errored_items(tmp_path, monkeypatch):
     assert asked == [items[2]["question"]]
     assert [r["answer"] for r in out["items"]] == ["kept", "kept", "new"]
     assert out["run"]["items_rerun"] == 1 and out["summary"]["errors"] == 0
+
+
+def test_calculate_is_arithmetic_only():
+    from secqa.evaluation.frontier_native import calculate
+    assert calculate("(1,250 - 1000) / 1000 * 100")["result"] == 25.0
+    assert "error" in calculate("__import__('os').system('x')")
+    assert "error" in calculate("1/0")

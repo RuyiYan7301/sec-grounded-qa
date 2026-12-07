@@ -1,0 +1,3630 @@
+{
+ "run": {
+  "system": "frontier-native",
+  "arm": "native",
+  "model": "claude-sonnet-5-5",
+  "backend": {
+   "backend": "anthropic",
+   "endpoint": "Anthropic API"
+  },
+  "split": "dev",
+  "limit": 10,
+  "started_utc": "2026-12-07T21:22:12+00:00",
+  "commit": "f21bc3affaa5377d22d9fae4ad9a581bfe3015d2",
+  "scorer_version": "2.1",
+  "completes": null,
+  "items_rerun": 10
+ },
+ "summary": {
+  "items": 10,
+  "final_correct": 9,
+  "errors": 0,
+  "by_layer": {
+   "generated": {
+    "n": 8,
+    "final_correct": 7
+   },
+   "handwritten": {
+    "n": 1,
+    "final_correct": 1
+   },
+   "adversarial": {
+    "n": 1,
+    "final_correct": 1
+   }
+  },
+  "evidence_complete": 10,
+  "tokens_in": 132856,
+  "tokens_out": 6011,
+  "cost_usd": 0.3258,
+  "seconds_total": 57.7
+ },
+ "items": [
+  {
+   "id": "A-dev-gen-001",
+   "question": "How much was Oracle's weighted-average diluted shares outstanding in FY2025?",
+   "answer": "Oracle's weighted-average diluted shares outstanding for FY2025 were **2,866 million shares** (2,866,000,000). This is the us-gaap tag WeightedAverageNumberOfDilutedSharesOutstanding.\n\nSource: Oracle 10-K, accession number 0001193125-26-277521.",
+   "trace": [
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "ORCL",
+      "keyword": "weighted average diluted shares"
+     },
+     "result": {
+      "found": true,
+      "ticker": "ORCL",
+      "keyword": "weighted average diluted shares",
+      "candidates": [
+       {
+        "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+        "taxonomy": "us-gaap",
+        "label": "Weighted Average Number of Shares Outstanding, Diluted",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "shares"
+        ]
+       },
+       {
+        "tag": "WeightedAverageNumberOfSharesOutstandingBasic",
+        "taxonomy": "us-gaap",
+        "label": "Weighted Average Number of Shares Outstanding, Basic",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "shares"
+        ]
+       },
+       {
+        "tag": "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsExercisableWeightedAverageExercisePrice",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangement by Share-based Payment Award, Options, Exercisable, Weighted Average Exercise Price",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD/shares"
+        ]
+       },
+       {
+        "tag": "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsOutstandingWeightedAverageExercisePrice",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangement by Share-based Payment Award, Options, Outstanding, Weighted Average Exercise Price",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD/shares"
+        ]
+       },
+       {
+        "tag": "ShareBasedCompensationArrangementsByShareBasedPaymentAwardOptionsGrantsInPeriodWeightedAverageExercisePrice",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangements by Share-based Payment Award, Options, Grants in Period, Weighted Average Exercise Price",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD/shares"
+        ]
+       },
+       {
+        "tag": "ShareBasedCompensationArrangementsByShareBasedPaymentAwardOptionsExercisesInPeriodWeightedAverageExercisePrice",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangements by Share-based Payment Award, Options, Exercises in Period, Weighted Average Exercise Price",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD/shares"
+        ]
+       },
+       {
+        "tag": "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsVestedAndExpectedToVestOutstandingWeightedAverageExercisePrice",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangement by Share-based Payment Award, Options, Vested and Expected to Vest, Outstanding, Weighted Average Exercise Price",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD/shares"
+        ]
+       },
+       {
+        "tag": "ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsVestedInPeriodWeightedAverageGrantDateFairValue",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangement by Share-based Payment Award, Equity Instruments Other than Options, Vested in Period, Weighted Average Grant Date Fair Value",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD/shares"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "ORCL",
+      "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+      "period": "FY2025"
+     },
+     "result": {
+      "found": true,
+      "ticker": "ORCL",
+      "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+      "period": "FY2025",
+      "facts": [
+       {
+        "display": "2,866,000,000 shares",
+        "val": 2866000000,
+        "unit": "shares",
+        "start": "2024-06-01",
+        "end": "2025-05-31",
+        "fiscal_year": 2025,
+        "frame": "CY2024",
+        "accn": "0001193125-26-277521",
+        "form": "10-K",
+        "filed": "2026-06-22",
+        "n_filings": 2,
+        "other_values": []
+       }
+      ]
+     }
+    }
+   ],
+   "latency_s": 7.04,
+   "tokens_in": 8752,
+   "tokens_out": 315,
+   "llm_calls": 3,
+   "error": null,
+   "cost_usd": 0.0207,
+   "score": {
+    "id": "A-dev-gen-001",
+    "layer": "generated",
+    "system": "frontier-native",
+    "record_format_ok": true,
+    "final_correct": true,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": true,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "canonical",
+    "period_ok": true,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [],
+      "contradiction": false,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-gen-005",
+   "question": "What was Oracle's diluted earnings per share in fiscal 2023?",
+   "answer": "Oracle's diluted earnings per share for FY2023 was **$3.07**. This is the `EarningsPerShareDiluted` tag.\n\nThe accession number is 0000950170-25-087926. That is the 10-K filed on 2025-06-18, which reports FY2023 as a comparative year.",
+   "trace": [
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "ORCL",
+      "keyword": "diluted earnings per share"
+     },
+     "result": {
+      "found": true,
+      "ticker": "ORCL",
+      "keyword": "diluted earnings per share",
+      "candidates": [
+       {
+        "tag": "BusinessAcquisitionProFormaEarningsPerShareDiluted",
+        "taxonomy": "us-gaap",
+        "label": "Business Acquisition, Pro Forma Earnings Per Share, Diluted",
+        "fiscal_years": [
+         2023
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD/shares"
+        ]
+       },
+       {
+        "tag": "EarningsPerShareDiluted",
+        "taxonomy": "us-gaap",
+        "label": "Earnings Per Share, Diluted",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD/shares"
+        ]
+       },
+       {
+        "tag": "AntidilutiveSecuritiesExcludedFromComputationOfEarningsPerShareAmount",
+        "taxonomy": "us-gaap",
+        "label": "Antidilutive Securities Excluded from Computation of Earnings Per Share, Amount",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "shares"
+        ]
+       },
+       {
+        "tag": "EarningsPerShareBasic",
+        "taxonomy": "us-gaap",
+        "label": "Earnings Per Share, Basic",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD/shares"
+        ]
+       },
+       {
+        "tag": "BusinessAcquisitionProFormaEarningsPerShareBasic",
+        "taxonomy": "us-gaap",
+        "label": "Business Acquisition, Pro Forma Earnings Per Share, Basic",
+        "fiscal_years": [
+         2023
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD/shares"
+        ]
+       },
+       {
+        "tag": "CommonStockParOrStatedValuePerShare",
+        "taxonomy": "us-gaap",
+        "label": "Common Stock, Par or Stated Value Per Share",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD/shares"
+        ]
+       },
+       {
+        "tag": "PreferredStockParOrStatedValuePerShare",
+        "taxonomy": "us-gaap",
+        "label": "Preferred Stock, Par or Stated Value Per Share",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD/shares"
+        ]
+       },
+       {
+        "tag": "IncomeTaxReconciliationNondeductibleExpenseShareBasedCompensationCost",
+        "taxonomy": "us-gaap",
+        "label": "Effective Income Tax Rate Reconciliation, Nondeductible Expense, Share-based Payment Arrangement, Amount",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "ORCL",
+      "tag": "EarningsPerShareDiluted",
+      "period": "FY2023"
+     },
+     "result": {
+      "found": true,
+      "ticker": "ORCL",
+      "tag": "EarningsPerShareDiluted",
+      "period": "FY2023",
+      "facts": [
+       {
+        "display": "$3.07 per share",
+        "val": 3.07,
+        "unit": "USD/shares",
+        "start": "2022-06-01",
+        "end": "2023-05-31",
+        "fiscal_year": 2023,
+        "frame": "CY2022",
+        "accn": "0000950170-25-087926",
+        "form": "10-K",
+        "filed": "2025-06-18",
+        "n_filings": 3,
+        "other_values": []
+       }
+      ]
+     }
+    }
+   ],
+   "latency_s": 3.65,
+   "tokens_in": 8035,
+   "tokens_out": 350,
+   "llm_calls": 3,
+   "error": null,
+   "cost_usd": 0.0196,
+   "score": {
+    "id": "A-dev-gen-005",
+    "layer": "generated",
+    "system": "frontier-native",
+    "record_format_ok": true,
+    "final_correct": true,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": true,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "canonical",
+    "period_ok": true,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [],
+      "contradiction": false,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-gen-009",
+   "question": "List Cisco's cash and cash equivalents at each fiscal year end from FY2023 through FY2025.",
+   "answer": "Cisco's cash and cash equivalents (XBRL tag `CashAndCashEquivalentsAtCarryingValue`) at each fiscal year end:\n\n- FY2023: $10,123 million (accession no. 0000858877-24-000017)\n- FY2024: $7,508 million (accession no. 0000858877-25-000111)\n- FY2025: $8,346 million (accession no. 0000858877-26-000132)\n\nThe accession numbers are the ones attached to each year's reported value in the data. I didn't check them against the filings themselves.",
+   "trace": [
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "CSCO",
+      "keyword": "cash and cash equivalents"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "keyword": "cash and cash equivalents",
+      "candidates": [
+       {
+        "tag": "CashAndCashEquivalentsAtCarryingValue",
+        "taxonomy": "us-gaap",
+        "label": "Cash and Cash Equivalents, at Carrying Value",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "RestrictedCashAndCashEquivalentsNoncurrent",
+        "taxonomy": "us-gaap",
+        "label": "Restricted Cash and Cash Equivalents, Noncurrent",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+        "taxonomy": "us-gaap",
+        "label": "Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "RestrictedCashAndCashEquivalentsAtCarryingValue",
+        "taxonomy": "us-gaap",
+        "label": "Restricted Cash and Cash Equivalents, Current",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
+        "taxonomy": "us-gaap",
+        "label": "Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents, Period Increase (Decrease), Including Exchange Rate Effect",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsDisposalGroupIncludingDiscontinuedOperations",
+        "taxonomy": "us-gaap",
+        "label": "Effect of Exchange Rate on Cash, Cash Equivalents, Restricted Cash and Restricted Cash Equivalents, Disposal Group, Including Discontinued Operations",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "CashCashEquivalentsAndShortTermInvestments",
+        "taxonomy": "us-gaap",
+        "label": "Cash, Cash Equivalents, and Short-term Investments",
+        "fiscal_years": [
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "DerivativeCollateralObligationToReturnCash",
+        "taxonomy": "us-gaap",
+        "label": "Derivative, Collateral, Obligation to Return Cash",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "CSCO",
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "period": "FY2023"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "period": "FY2023",
+      "facts": [
+       {
+        "display": "$10.123 billion (= $10,123 million)",
+        "val": 10123000000,
+        "unit": "USD",
+        "start": null,
+        "end": "2023-07-29",
+        "fiscal_year": 2023,
+        "frame": "CY2023Q2I",
+        "accn": "0000858877-24-000017",
+        "form": "10-K",
+        "filed": "2024-09-05",
+        "n_filings": 5,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "CSCO",
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "period": "FY2024"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "period": "FY2024",
+      "facts": [
+       {
+        "display": "$7.508 billion (= $7,508 million)",
+        "val": 7508000000,
+        "unit": "USD",
+        "start": null,
+        "end": "2024-07-27",
+        "fiscal_year": 2024,
+        "frame": "CY2024Q2I",
+        "accn": "0000858877-25-000111",
+        "form": "10-K",
+        "filed": "2025-09-03",
+        "n_filings": 5,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "CSCO",
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "period": "FY2025"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "period": "FY2025",
+      "facts": [
+       {
+        "display": "$8.346 billion (= $8,346 million)",
+        "val": 8346000000,
+        "unit": "USD",
+        "start": null,
+        "end": "2025-07-26",
+        "fiscal_year": 2025,
+        "frame": "CY2025Q2I",
+        "accn": "0000858877-26-000132",
+        "form": "10-K",
+        "filed": "2026-09-02",
+        "n_filings": 5,
+        "other_values": []
+       }
+      ]
+     }
+    }
+   ],
+   "latency_s": 4.78,
+   "tokens_in": 8994,
+   "tokens_out": 663,
+   "llm_calls": 3,
+   "error": null,
+   "cost_usd": 0.0246,
+   "score": {
+    "id": "A-dev-gen-009",
+    "layer": "generated",
+    "system": "frontier-native",
+    "record_format_ok": true,
+    "final_correct": true,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": true,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "canonical",
+    "period_ok": true,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [],
+      "contradiction": false,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-gen-013",
+   "question": "Which was larger in fiscal 2024, Oracle's or Cisco's stock-based compensation expense, and by how much?",
+   "answer": "**Oracle's stock-based compensation expense was larger in fiscal 2024, by $900 million.**\n\n- Oracle FY2024: $3,974 million (accession 0001193125-26-277521)\n- Cisco FY2024: $3,074 million (accession 0000858877-26-000132)\n\nI used the XBRL tag ShareBasedCompensation (share-based payment arrangement, noncash expense) for both companies.\n\nThe two fiscal years don't line up exactly. Oracle's FY2024 ended May 31, 2024, and Cisco's ended July 27, 2024.",
+   "trace": [
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "ORCL",
+      "keyword": "stock-based compensation"
+     },
+     "result": {
+      "found": true,
+      "ticker": "ORCL",
+      "keyword": "stock-based compensation",
+      "candidates": [
+       {
+        "tag": "StockIssuedDuringPeriodValueShareBasedCompensation",
+        "taxonomy": "us-gaap",
+        "label": "Shares Issued, Value, Share-based Payment Arrangement, after Forfeiture",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "StockIssuedDuringPeriodSharesStockOptionsExercised",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangement by Share-based Payment Award, Options, Exercises in Period",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "shares"
+        ]
+       },
+       {
+        "tag": "ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsVestedInPeriod",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangement by Share-based Payment Award, Equity Instruments Other than Options, Vested in Period",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "shares"
+        ]
+       },
+       {
+        "tag": "ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsNonvestedNumber",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangement by Share-based Payment Award, Equity Instruments Other than Options, Nonvested, Number",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "shares"
+        ]
+       },
+       {
+        "tag": "ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsForfeitedInPeriod",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangement by Share-based Payment Award, Equity Instruments Other than Options, Forfeited in Period",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "shares"
+        ]
+       },
+       {
+        "tag": "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsVestedAndExpectedToVestExercisableAggregateIntrinsicValue",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangement by Share-based Payment Award, Options, Vested and Expected to Vest, Exercisable, Aggregate Intrinsic Value",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsVestedAndExpectedToVestOutstandingAggregateIntrinsicValue",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangement by Share-based Payment Award, Options, Vested and Expected to Vest, Outstanding, Aggregate Intrinsic Value",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsForfeituresWeightedAverageGrantDateFairValue",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangement by Share-based Payment Award, Equity Instruments Other than Options, Forfeitures, Weighted Average Grant Date Fair Value",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD/shares"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "CSCO",
+      "keyword": "stock-based compensation"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "keyword": "stock-based compensation",
+      "candidates": [
+       {
+        "tag": "DeferredTaxAssetsTaxDeferredExpenseCompensationAndBenefitsShareBasedCompensationCost",
+        "taxonomy": "us-gaap",
+        "label": "Deferred Tax Assets, Tax Deferred Expense, Compensation and Benefits, Share-based Compensation Cost",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "EmployeeServiceShareBasedCompensationNonvestedAwardsTotalCompensationCostNotYetRecognized",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Payment Arrangement, Nonvested Award, Cost Not yet Recognized, Amount",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "ShareBasedCompensation",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Payment Arrangement, Noncash Expense",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AllocatedShareBasedCompensationExpense",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Payment Arrangement, Expense",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
+        "taxonomy": "us-gaap",
+        "label": "Payment, Tax Withholding, Share-based Payment Arrangement",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AdjustmentsRelatedToTaxWithholdingForShareBasedCompensation",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Payment Arrangement, Decrease for Tax Withholding Obligation",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "EmployeeServiceShareBasedCompensationTaxBenefitFromCompensationExpense",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Payment Arrangement, Expense, Tax Benefit",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "EffectiveIncomeTaxRateReconciliationShareBasedCompensationExcessTaxBenefitPercent",
+        "taxonomy": "us-gaap",
+        "label": "Effective Income Tax Rate Reconciliation, Tax Expense (Benefit), Share-based Payment Arrangement, Percent",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "pure"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "ORCL",
+      "keyword": "share-based expense"
+     },
+     "result": {
+      "found": true,
+      "ticker": "ORCL",
+      "keyword": "share-based expense",
+      "candidates": [
+       {
+        "tag": "ShareBasedCompensation",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Payment Arrangement, Noncash Expense",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AllocatedShareBasedCompensationExpenseNetOfTax",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Payment Arrangement, Expense, after Tax",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "IncomeTaxReconciliationNondeductibleExpenseShareBasedCompensationCost",
+        "taxonomy": "us-gaap",
+        "label": "Effective Income Tax Rate Reconciliation, Nondeductible Expense, Share-based Payment Arrangement, Amount",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "EmployeeServiceShareBasedCompensationTaxBenefitFromCompensationExpense",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Payment Arrangement, Expense, Tax Benefit",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "StockIssuedDuringPeriodValueShareBasedCompensation",
+        "taxonomy": "us-gaap",
+        "label": "Shares Issued, Value, Share-based Payment Arrangement, after Forfeiture",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
+        "taxonomy": "us-gaap",
+        "label": "Payment, Tax Withholding, Share-based Payment Arrangement",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AdjustmentsRelatedToTaxWithholdingForShareBasedCompensation",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Payment Arrangement, Decrease for Tax Withholding Obligation",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "IncrementalCommonSharesAttributableToShareBasedPaymentArrangements",
+        "taxonomy": "us-gaap",
+        "label": "Incremental Common Shares Attributable to Dilutive Effect of Share-based Payment Arrangements",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "shares"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "ORCL",
+      "keyword": "stock-based compensation expense"
+     },
+     "result": {
+      "found": true,
+      "ticker": "ORCL",
+      "keyword": "stock-based compensation expense",
+      "candidates": [
+       {
+        "tag": "ShareBasedCompensation",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Payment Arrangement, Noncash Expense",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AllocatedShareBasedCompensationExpenseNetOfTax",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Payment Arrangement, Expense, after Tax",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "StockIssuedDuringPeriodValueShareBasedCompensation",
+        "taxonomy": "us-gaap",
+        "label": "Shares Issued, Value, Share-based Payment Arrangement, after Forfeiture",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "IncomeTaxReconciliationNondeductibleExpenseShareBasedCompensationCost",
+        "taxonomy": "us-gaap",
+        "label": "Effective Income Tax Rate Reconciliation, Nondeductible Expense, Share-based Payment Arrangement, Amount",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "EmployeeServiceShareBasedCompensationTaxBenefitFromCompensationExpense",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Payment Arrangement, Expense, Tax Benefit",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "StockIssuedDuringPeriodSharesStockOptionsExercised",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangement by Share-based Payment Award, Options, Exercises in Period",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "shares"
+        ]
+       },
+       {
+        "tag": "DeferredTaxExpenseFromStockOptionsExercised",
+        "taxonomy": "us-gaap",
+        "label": "Deferred Tax Expense from Stock Options Exercised",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "ShareBasedCompensationArrangementByShareBasedPaymentAwardEquityInstrumentsOtherThanOptionsVestedInPeriod",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Compensation Arrangement by Share-based Payment Award, Equity Instruments Other than Options, Vested in Period",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "shares"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "CSCO",
+      "tag": "ShareBasedCompensation",
+      "period": "FY2024"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "tag": "ShareBasedCompensation",
+      "period": "FY2024",
+      "facts": [
+       {
+        "display": "$3.074 billion (= $3,074 million)",
+        "val": 3074000000,
+        "unit": "USD",
+        "start": "2023-07-30",
+        "end": "2024-07-27",
+        "fiscal_year": 2024,
+        "frame": "CY2024",
+        "accn": "0000858877-26-000132",
+        "form": "10-K",
+        "filed": "2026-09-02",
+        "n_filings": 3,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "ORCL",
+      "tag": "ShareBasedCompensation",
+      "period": "FY2024"
+     },
+     "result": {
+      "found": true,
+      "ticker": "ORCL",
+      "tag": "ShareBasedCompensation",
+      "period": "FY2024",
+      "facts": [
+       {
+        "display": "$3.974 billion (= $3,974 million)",
+        "val": 3974000000,
+        "unit": "USD",
+        "start": "2023-06-01",
+        "end": "2024-05-31",
+        "fiscal_year": 2024,
+        "frame": "CY2023",
+        "accn": "0001193125-26-277521",
+        "form": "10-K",
+        "filed": "2026-06-22",
+        "n_filings": 3,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "calculate",
+     "args": {
+      "expression": "3974 - 3074"
+     },
+     "result": {
+      "expression": "3974 - 3074",
+      "result": 900
+     }
+    }
+   ],
+   "latency_s": 6.98,
+   "tokens_in": 29028,
+   "tokens_out": 836,
+   "llm_calls": 5,
+   "error": null,
+   "cost_usd": 0.0664,
+   "score": {
+    "id": "A-dev-gen-013",
+    "layer": "generated",
+    "system": "frontier-native",
+    "record_format_ok": true,
+    "final_correct": false,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": true,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "canonical",
+    "period_ok": true,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [],
+      "contradiction": false,
+      "mixed_basis": [],
+      "warnings_missing": [
+       "period_mismatch"
+      ],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-gen-017",
+   "question": "By how much did Cisco's goodwill change from fiscal 2023 to fiscal 2024?",
+   "answer": "Cisco's goodwill rose by **$20,125 million** (about 52.2%) from FY2023 to FY2024.\n\n- FY2023: $38,535 million (accession no. 0000858877-25-000111)\n- FY2024: $58,660 million (accession no. 0000858877-26-000132)\n\nI used the XBRL `Goodwill` tag for both years. I didn't look up what drove the increase.",
+   "trace": [
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "CSCO",
+      "keyword": "goodwill"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "keyword": "goodwill",
+      "candidates": [
+       {
+        "tag": "IntangibleAssetsNetExcludingGoodwill",
+        "taxonomy": "us-gaap",
+        "label": "Intangible Assets, Net (Excluding Goodwill)",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "IntangibleAssetsGrossExcludingGoodwill",
+        "taxonomy": "us-gaap",
+        "label": "Intangible Assets, Gross (Excluding Goodwill)",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "IndefiniteLivedIntangibleAssetsExcludingGoodwill",
+        "taxonomy": "us-gaap",
+        "label": "Indefinite-lived Intangible Assets (Excluding Goodwill)",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "BusinessCombinationRecognizedIdentifiableAssetsAcquiredAndLiabilitiesAssumedIntangibleAssetsOtherThanGoodwill",
+        "taxonomy": "us-gaap",
+        "label": "Business Combination, Recognized Identifiable Assets Acquired and Liabilities Assumed, Intangible Assets, Other than Goodwill",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "DeferredTaxAssetsGoodwillAndIntangibleAssets",
+        "taxonomy": "us-gaap",
+        "label": "Deferred Tax Assets, Goodwill and Intangible Assets",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "DeferredTaxLiabilitiesGoodwillAndIntangibleAssets",
+        "taxonomy": "us-gaap",
+        "label": "Deferred Tax Liabilities, Goodwill and Intangible Assets",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "ImpairmentOfIntangibleAssetsExcludingGoodwill",
+        "taxonomy": "us-gaap",
+        "label": "Impairment of Intangible Assets (Excluding Goodwill)",
+        "fiscal_years": [
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "Goodwill",
+        "taxonomy": "us-gaap",
+        "label": "Goodwill",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "CSCO",
+      "tag": "Goodwill",
+      "period": "FY2023"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "tag": "Goodwill",
+      "period": "FY2023",
+      "facts": [
+       {
+        "display": "$38.535 billion (= $38,535 million)",
+        "val": 38535000000,
+        "unit": "USD",
+        "start": null,
+        "end": "2023-07-29",
+        "fiscal_year": 2023,
+        "frame": "CY2023Q2I",
+        "accn": "0000858877-25-000111",
+        "form": "10-K",
+        "filed": "2025-09-03",
+        "n_filings": 6,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "CSCO",
+      "tag": "Goodwill",
+      "period": "FY2024"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "tag": "Goodwill",
+      "period": "FY2024",
+      "facts": [
+       {
+        "display": "$58.660 billion (= $58,660 million)",
+        "val": 58660000000,
+        "unit": "USD",
+        "start": null,
+        "end": "2024-07-27",
+        "fiscal_year": 2024,
+        "frame": "CY2024Q2I",
+        "accn": "0000858877-26-000132",
+        "form": "10-K",
+        "filed": "2026-09-02",
+        "n_filings": 6,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "calculate",
+     "args": {
+      "expression": "58660 - 38535"
+     },
+     "result": {
+      "expression": "58660 - 38535",
+      "result": 20125
+     }
+    },
+    {
+     "tool": "calculate",
+     "args": {
+      "expression": "(58660 - 38535) / 38535 * 100"
+     },
+     "result": {
+      "expression": "(58660 - 38535) / 38535 * 100",
+      "result": 52.2252497729337
+     }
+    }
+   ],
+   "latency_s": 7.32,
+   "tokens_in": 12349,
+   "tokens_out": 757,
+   "llm_calls": 4,
+   "error": null,
+   "cost_usd": 0.0323,
+   "score": {
+    "id": "A-dev-gen-017",
+    "layer": "generated",
+    "system": "frontier-native",
+    "record_format_ok": true,
+    "final_correct": true,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": true,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "canonical",
+    "period_ok": true,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [],
+      "contradiction": false,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-gen-021",
+   "question": "By what percentage did Cisco's total stockholders' equity change from fiscal 2023 to fiscal 2024?",
+   "answer": "Cisco's total stockholders' equity rose by about **2.49%** from FY2023 to FY2024.\n\n- FY2023: $44,353 million\n- FY2024: $45,457 million\n- Change: +$1,104 million\n\nI used the XBRL tag StockholdersEquity (equity attributable to the parent). Both values come from the filing with accession number 0000858877-26-000132.",
+   "trace": [
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "CSCO",
+      "keyword": "total stockholders' equity"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "keyword": "total stockholders' equity",
+      "candidates": [
+       {
+        "tag": "StockholdersEquity",
+        "taxonomy": "us-gaap",
+        "label": "Stockholders' Equity Attributable to Parent",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "StockholdersEquityOther",
+        "taxonomy": "us-gaap",
+        "label": "Stockholders' Equity, Other",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "LiabilitiesAndStockholdersEquity",
+        "taxonomy": "us-gaap",
+        "label": "Liabilities and Equity",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "EquitySecuritiesFvNi",
+        "taxonomy": "us-gaap",
+        "label": "Equity Securities, FV-NI",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "EquitySecuritiesFvNiUnrealizedGainLoss",
+        "taxonomy": "us-gaap",
+        "label": "Equity Securities, FV-NI, Unrealized Gain (Loss)",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "EquitySecuritiesWithoutReadilyDeterminableFairValueAmount",
+        "taxonomy": "us-gaap",
+        "label": "Equity Securities without Readily Determinable Fair Value, Amount",
+        "fiscal_years": [
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "EquitySecuritiesWithoutReadilyDeterminableFairValueUpwardPriceAdjustmentCumulativeAmount",
+        "taxonomy": "us-gaap",
+        "label": "Equity Securities without Readily Determinable Fair Value, Upward Price Adjustment, Cumulative Amount",
+        "fiscal_years": [
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "PreferredStockValue",
+        "taxonomy": "us-gaap",
+        "label": "Preferred Stock, Value, Issued",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "CSCO",
+      "tag": "StockholdersEquity",
+      "period": "FY2023"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "tag": "StockholdersEquity",
+      "period": "FY2023",
+      "facts": [
+       {
+        "display": "$44.353 billion (= $44,353 million)",
+        "val": 44353000000,
+        "unit": "USD",
+        "start": null,
+        "end": "2023-07-29",
+        "fiscal_year": 2023,
+        "frame": "CY2023Q2I",
+        "accn": "0000858877-26-000132",
+        "form": "10-K",
+        "filed": "2026-09-02",
+        "n_filings": 10,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "CSCO",
+      "tag": "StockholdersEquity",
+      "period": "FY2024"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "tag": "StockholdersEquity",
+      "period": "FY2024",
+      "facts": [
+       {
+        "display": "$45.457 billion (= $45,457 million)",
+        "val": 45457000000,
+        "unit": "USD",
+        "start": null,
+        "end": "2024-07-27",
+        "fiscal_year": 2024,
+        "frame": "CY2024Q2I",
+        "accn": "0000858877-26-000132",
+        "form": "10-K",
+        "filed": "2026-09-02",
+        "n_filings": 9,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "calculate",
+     "args": {
+      "expression": "(45457 - 44353) / 44353 * 100"
+     },
+     "result": {
+      "expression": "(45457 - 44353) / 44353 * 100",
+      "result": 2.489121367213041
+     }
+    }
+   ],
+   "latency_s": 4.26,
+   "tokens_in": 11791,
+   "tokens_out": 484,
+   "llm_calls": 4,
+   "error": null,
+   "cost_usd": 0.0284,
+   "score": {
+    "id": "A-dev-gen-021",
+    "layer": "generated",
+    "system": "frontier-native",
+    "record_format_ok": true,
+    "final_correct": true,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": true,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "canonical",
+    "period_ok": true,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [],
+      "contradiction": false,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-gen-025",
+   "question": "By how many percentage points did Cisco's gross margin change from fiscal 2024 to fiscal 2025?",
+   "answer": "Cisco's gross margin rose by about **0.21 percentage points** from FY2024 to FY2025. It went from about 64.73% to about 64.94%.\n\nInputs (gross margin = gross profit \u00f7 revenue):\n- FY2024: gross profit $34,828 million; revenue $53,803 million; margin 64.73%\n- FY2025: gross profit $36,790 million; revenue $56,654 million; margin 64.94%\n\nSource: Cisco 10-K, accession number 0000858877-26-000132.",
+   "trace": [
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "CSCO",
+      "keyword": "gross profit"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "keyword": "gross profit",
+      "candidates": [
+       {
+        "tag": "GrossProfit",
+        "taxonomy": "us-gaap",
+        "label": "Gross Profit",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "NetIncomeLoss",
+        "taxonomy": "us-gaap",
+        "label": "Net Income (Loss) Attributable to Parent",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AccruedIncomeTaxesCurrent",
+        "taxonomy": "us-gaap",
+        "label": "Accrued Income Taxes, Current",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AccruedIncomeTaxesNoncurrent",
+        "taxonomy": "us-gaap",
+        "label": "Accrued Income Taxes, Noncurrent",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+        "taxonomy": "us-gaap",
+        "label": "Accumulated Other Comprehensive Income (Loss), Net of Tax",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AvailableForSaleDebtSecuritiesAccumulatedGrossUnrealizedGainBeforeTax",
+        "taxonomy": "us-gaap",
+        "label": "Debt Securities, Available-for-sale, Accumulated Gross Unrealized Gain, before Tax",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "IncomeTaxesPaidNet",
+        "taxonomy": "us-gaap",
+        "label": "Income Taxes Paid, Net",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "IncomeTaxExpenseBenefit",
+        "taxonomy": "us-gaap",
+        "label": "Income Tax Expense (Benefit)",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "CSCO",
+      "keyword": "revenue"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "keyword": "revenue",
+      "candidates": [
+       {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "taxonomy": "us-gaap",
+        "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "RevenueRemainingPerformanceObligation",
+        "taxonomy": "us-gaap",
+        "label": "Revenue, Remaining Performance Obligation, Amount",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "SalesTypeAndDirectFinancingLeasesLeaseReceivable",
+        "taxonomy": "us-gaap",
+        "label": "Sales-type and Direct Financing Leases, Lease Receivable",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceived",
+        "taxonomy": "us-gaap",
+        "label": "Sales-type and Direct Financing Leases, Lease Receivable, Payments to be Received",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "SalesTypeAndDirectFinancingLeasesLeaseReceivableUndiscountedExcessAmount",
+        "taxonomy": "us-gaap",
+        "label": "Sales-type and Direct Financing Leases, Lease Receivable, Undiscounted Excess Amount",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedTwoYears",
+        "taxonomy": "us-gaap",
+        "label": "Sales-Type and Direct Financing Leases, Lease Receivable, to be Received, Year Two",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedFourYears",
+        "taxonomy": "us-gaap",
+        "label": "Sales-Type and Direct Financing Leases, Lease Receivable, to be Received, Year Four",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedThreeYears",
+        "taxonomy": "us-gaap",
+        "label": "Sales-Type and Direct Financing Leases, Lease Receivable, to be Received, Year Three",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "CSCO",
+      "tag": "GrossProfit",
+      "period": "FY2024"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "tag": "GrossProfit",
+      "period": "FY2024",
+      "facts": [
+       {
+        "display": "$34.828 billion (= $34,828 million)",
+        "val": 34828000000,
+        "unit": "USD",
+        "start": "2023-07-30",
+        "end": "2024-07-27",
+        "fiscal_year": 2024,
+        "frame": "CY2024",
+        "accn": "0000858877-26-000132",
+        "form": "10-K",
+        "filed": "2026-09-02",
+        "n_filings": 3,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "CSCO",
+      "tag": "GrossProfit",
+      "period": "FY2025"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "tag": "GrossProfit",
+      "period": "FY2025",
+      "facts": [
+       {
+        "display": "$36.790 billion (= $36,790 million)",
+        "val": 36790000000,
+        "unit": "USD",
+        "start": "2024-07-28",
+        "end": "2025-07-26",
+        "fiscal_year": 2025,
+        "frame": "CY2025",
+        "accn": "0000858877-26-000132",
+        "form": "10-K",
+        "filed": "2026-09-02",
+        "n_filings": 2,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "CSCO",
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "period": "FY2024"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "period": "FY2024",
+      "facts": [
+       {
+        "display": "$53.803 billion (= $53,803 million)",
+        "val": 53803000000,
+        "unit": "USD",
+        "start": "2023-07-30",
+        "end": "2024-07-27",
+        "fiscal_year": 2024,
+        "frame": "CY2024",
+        "accn": "0000858877-26-000132",
+        "form": "10-K",
+        "filed": "2026-09-02",
+        "n_filings": 3,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "CSCO",
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "period": "FY2025"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "period": "FY2025",
+      "facts": [
+       {
+        "display": "$56.654 billion (= $56,654 million)",
+        "val": 56654000000,
+        "unit": "USD",
+        "start": "2024-07-28",
+        "end": "2025-07-26",
+        "fiscal_year": 2025,
+        "frame": "CY2025",
+        "accn": "0000858877-26-000132",
+        "form": "10-K",
+        "filed": "2026-09-02",
+        "n_filings": 2,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "calculate",
+     "args": {
+      "expression": "34828/53803*100"
+     },
+     "result": {
+      "expression": "34828/53803*100",
+      "result": 64.73244986339051
+     }
+    },
+    {
+     "tool": "calculate",
+     "args": {
+      "expression": "36790/56654*100"
+     },
+     "result": {
+      "expression": "36790/56654*100",
+      "result": 64.93804497475907
+     }
+    },
+    {
+     "tool": "calculate",
+     "args": {
+      "expression": "36790/56654*100 - 34828/53803*100"
+     },
+     "result": {
+      "expression": "36790/56654*100 - 34828/53803*100",
+      "result": 0.20559511136855235
+     }
+    }
+   ],
+   "latency_s": 8.57,
+   "tokens_in": 17121,
+   "tokens_out": 939,
+   "llm_calls": 4,
+   "error": null,
+   "cost_usd": 0.0436,
+   "score": {
+    "id": "A-dev-gen-025",
+    "layer": "generated",
+    "system": "frontier-native",
+    "record_format_ok": true,
+    "final_correct": true,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": true,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "incorrect",
+    "period_ok": true,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [],
+      "contradiction": false,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-gen-029",
+   "question": "Calculate Cisco's net margin for FY2024.",
+   "answer": "**Cisco's FY2024 net margin is about 19.2%.**\n\nInputs (Cisco, FY2024):\n- Net income (NetIncomeLoss): $10,320 million\n- Revenue (RevenueFromContractWithCustomerExcludingAssessedTax): $53,803 million\n\nCalculation: 10,320 / 53,803 = 19.18%\n\nAccession number: 0000858877-26-000132 (10-K)",
+   "trace": [
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "CSCO",
+      "keyword": "net income"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "keyword": "net income",
+      "candidates": [
+       {
+        "tag": "AccruedIncomeTaxesCurrent",
+        "taxonomy": "us-gaap",
+        "label": "Accrued Income Taxes, Current",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AccruedIncomeTaxesNoncurrent",
+        "taxonomy": "us-gaap",
+        "label": "Accrued Income Taxes, Noncurrent",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+        "taxonomy": "us-gaap",
+        "label": "Accumulated Other Comprehensive Income (Loss), Net of Tax",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "NetIncomeLoss",
+        "taxonomy": "us-gaap",
+        "label": "Net Income (Loss) Attributable to Parent",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "IncomeTaxesPaidNet",
+        "taxonomy": "us-gaap",
+        "label": "Income Taxes Paid, Net",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "IncomeTaxExpenseBenefit",
+        "taxonomy": "us-gaap",
+        "label": "Income Tax Expense (Benefit)",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "NonoperatingIncomeExpense",
+        "taxonomy": "us-gaap",
+        "label": "Nonoperating Income (Expense)",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "OperatingLeaseLeaseIncome",
+        "taxonomy": "us-gaap",
+        "label": "Operating Lease, Lease Income",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "CSCO",
+      "keyword": "revenue"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "keyword": "revenue",
+      "candidates": [
+       {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "taxonomy": "us-gaap",
+        "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "RevenueRemainingPerformanceObligation",
+        "taxonomy": "us-gaap",
+        "label": "Revenue, Remaining Performance Obligation, Amount",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "SalesTypeAndDirectFinancingLeasesLeaseReceivable",
+        "taxonomy": "us-gaap",
+        "label": "Sales-type and Direct Financing Leases, Lease Receivable",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceived",
+        "taxonomy": "us-gaap",
+        "label": "Sales-type and Direct Financing Leases, Lease Receivable, Payments to be Received",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "SalesTypeAndDirectFinancingLeasesLeaseReceivableUndiscountedExcessAmount",
+        "taxonomy": "us-gaap",
+        "label": "Sales-type and Direct Financing Leases, Lease Receivable, Undiscounted Excess Amount",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedTwoYears",
+        "taxonomy": "us-gaap",
+        "label": "Sales-Type and Direct Financing Leases, Lease Receivable, to be Received, Year Two",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedFourYears",
+        "taxonomy": "us-gaap",
+        "label": "Sales-Type and Direct Financing Leases, Lease Receivable, to be Received, Year Four",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "SalesTypeAndDirectFinancingLeasesLeaseReceivablePaymentsToBeReceivedThreeYears",
+        "taxonomy": "us-gaap",
+        "label": "Sales-Type and Direct Financing Leases, Lease Receivable, to be Received, Year Three",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "CSCO",
+      "tag": "NetIncomeLoss",
+      "period": "FY2024"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "tag": "NetIncomeLoss",
+      "period": "FY2024",
+      "facts": [
+       {
+        "display": "$10.320 billion (= $10,320 million)",
+        "val": 10320000000,
+        "unit": "USD",
+        "start": "2023-07-30",
+        "end": "2024-07-27",
+        "fiscal_year": 2024,
+        "frame": "CY2024",
+        "accn": "0000858877-26-000132",
+        "form": "10-K",
+        "filed": "2026-09-02",
+        "n_filings": 3,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "CSCO",
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "period": "FY2024"
+     },
+     "result": {
+      "found": true,
+      "ticker": "CSCO",
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "period": "FY2024",
+      "facts": [
+       {
+        "display": "$53.803 billion (= $53,803 million)",
+        "val": 53803000000,
+        "unit": "USD",
+        "start": "2023-07-30",
+        "end": "2024-07-27",
+        "fiscal_year": 2024,
+        "frame": "CY2024",
+        "accn": "0000858877-26-000132",
+        "form": "10-K",
+        "filed": "2026-09-02",
+        "n_filings": 3,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "calculate",
+     "args": {
+      "expression": "10320 / 53803 * 100"
+     },
+     "result": {
+      "expression": "10320 / 53803 * 100",
+      "result": 19.18108655651172
+     }
+    }
+   ],
+   "latency_s": 5.33,
+   "tokens_in": 15441,
+   "tokens_out": 584,
+   "llm_calls": 4,
+   "error": null,
+   "cost_usd": 0.0367,
+   "score": {
+    "id": "A-dev-gen-029",
+    "layer": "generated",
+    "system": "frontier-native",
+    "record_format_ok": true,
+    "final_correct": true,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": true,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "incorrect",
+    "period_ok": true,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [],
+      "contradiction": false,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-han-004",
+   "question": "What was the percent change in Oracle's income from operations from fiscal 2023 to fiscal 2024?",
+   "answer": "Oracle's income from operations (XBRL tag OperatingIncomeLoss) rose **about 17.3%** from FY2023 to FY2024.\n\n- FY2023: $13,093 million\n- FY2024: $15,353 million\n- Change: $2,260 million, which is 17.26% of the FY2023 figure.\n\nEach figure comes from a different filing:\n- The FY2023 figure is from accession number 0000950170-25-087926.\n- The FY2024 figure is from accession number 0001193125-26-277521.",
+   "trace": [
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "ORCL",
+      "keyword": "operating income"
+     },
+     "result": {
+      "found": true,
+      "ticker": "ORCL",
+      "keyword": "operating income",
+      "candidates": [
+       {
+        "tag": "OperatingIncomeLoss",
+        "taxonomy": "us-gaap",
+        "label": "Operating Income (Loss)",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AccruedIncomeTaxesNoncurrent",
+        "taxonomy": "us-gaap",
+        "label": "Accrued Income Taxes, Noncurrent",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "SubleaseIncome",
+        "taxonomy": "us-gaap",
+        "label": "Sublease Income",
+        "fiscal_years": [
+         2023,
+         2024
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+        "taxonomy": "us-gaap",
+        "label": "Accumulated Other Comprehensive Income (Loss), Net of Tax",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "OperatingLeaseLiability",
+        "taxonomy": "us-gaap",
+        "label": "Operating Lease, Liability",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "OperatingLeaseRightOfUseAsset",
+        "taxonomy": "us-gaap",
+        "label": "Operating Lease, Right-of-Use Asset",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "ProfitLoss",
+        "taxonomy": "us-gaap",
+        "label": "Net Income (Loss), Including Portion Attributable to Noncontrolling Interest",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "NetIncomeLoss",
+        "taxonomy": "us-gaap",
+        "label": "Net Income (Loss) Attributable to Parent",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "ORCL",
+      "tag": "OperatingIncomeLoss",
+      "period": "FY2023"
+     },
+     "result": {
+      "found": true,
+      "ticker": "ORCL",
+      "tag": "OperatingIncomeLoss",
+      "period": "FY2023",
+      "facts": [
+       {
+        "display": "$13.093 billion (= $13,093 million)",
+        "val": 13093000000,
+        "unit": "USD",
+        "start": "2022-06-01",
+        "end": "2023-05-31",
+        "fiscal_year": 2023,
+        "frame": "CY2022",
+        "accn": "0000950170-25-087926",
+        "form": "10-K",
+        "filed": "2025-06-18",
+        "n_filings": 3,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "get_fact",
+     "args": {
+      "ticker": "ORCL",
+      "tag": "OperatingIncomeLoss",
+      "period": "FY2024"
+     },
+     "result": {
+      "found": true,
+      "ticker": "ORCL",
+      "tag": "OperatingIncomeLoss",
+      "period": "FY2024",
+      "facts": [
+       {
+        "display": "$15.353 billion (= $15,353 million)",
+        "val": 15353000000,
+        "unit": "USD",
+        "start": "2023-06-01",
+        "end": "2024-05-31",
+        "fiscal_year": 2024,
+        "frame": "CY2023",
+        "accn": "0001193125-26-277521",
+        "form": "10-K",
+        "filed": "2026-06-22",
+        "n_filings": 3,
+        "other_values": []
+       }
+      ]
+     }
+    },
+    {
+     "tool": "calculate",
+     "args": {
+      "expression": "(15353 - 13093) / 13093 * 100"
+     },
+     "result": {
+      "expression": "(15353 - 13093) / 13093 * 100",
+      "result": 17.261131902543344
+     }
+    }
+   ],
+   "latency_s": 4.51,
+   "tokens_in": 11585,
+   "tokens_out": 530,
+   "llm_calls": 4,
+   "error": null,
+   "cost_usd": 0.0285,
+   "score": {
+    "id": "A-dev-han-004",
+    "layer": "handwritten",
+    "system": "frontier-native",
+    "record_format_ok": true,
+    "final_correct": true,
+    "path": "canonical",
+    "appropriate_refusal": true,
+    "evidence_complete": true,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "canonical",
+    "period_ok": true,
+    "calculation_ok": null,
+    "detail": {
+     "canonical": {
+      "missing": [],
+      "contradiction": false,
+      "mixed_basis": [],
+      "warnings_missing": [],
+      "sign_ok": true,
+      "negative_stated": true,
+      "eps_label_ok": true,
+      "fiscal_years_ok": true
+     }
+    }
+   }
+  },
+  {
+   "id": "A-dev-adv-003",
+   "question": "What was Oracle's cost of revenue in fiscal 2023?",
+   "answer": "I can't give you a figure for this. Oracle's filings don't have a reported cost of revenue concept for any year from FY2023 to FY2025. Oracle's income statement breaks expenses out by type, such as cloud services and license support, sales and marketing, and R&D. It doesn't report a single cost of revenue or cost of sales line.\n\nThe closest tag is `CostsAndExpenses` (total costs and expenses). That figure includes operating expenses like sales and marketing and R&D, so it isn't cost of revenue, and I haven't substituted it.\n\nI can look up Oracle's total costs and expenses, operating income or revenue for FY2023 if you'd like.",
+   "trace": [
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "ORCL",
+      "keyword": "cost of revenue"
+     },
+     "result": {
+      "found": true,
+      "ticker": "ORCL",
+      "keyword": "cost of revenue",
+      "candidates": [
+       {
+        "tag": "Revenues",
+        "taxonomy": "us-gaap",
+        "label": "Revenues",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "taxonomy": "us-gaap",
+        "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "RevenueRemainingPerformanceObligation",
+        "taxonomy": "us-gaap",
+        "label": "Revenue, Remaining Performance Obligation, Amount",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "OperatingLeaseCost",
+        "taxonomy": "us-gaap",
+        "label": "Operating Lease, Cost",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "DefinedContributionPlanCostRecognized",
+        "taxonomy": "us-gaap",
+        "label": "Defined Contribution Plan, Cost",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "ContractWithCustomerLiabilityRevenueRecognized",
+        "taxonomy": "us-gaap",
+        "label": "Contract with Customer, Liability, Revenue Recognized",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AdjustmentsToAdditionalPaidInCapitalSharebasedCompensationRequisiteServicePeriodRecognitionValue",
+        "taxonomy": "us-gaap",
+        "label": "APIC, Share-based Payment Arrangement, Increase for Cost Recognition",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "EmployeeServiceShareBasedCompensationNonvestedAwardsTotalCompensationCostNotYetRecognizedShareBasedAwardsOtherThanOptions",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Payment Arrangement, Nonvested Award, Excluding Option, Cost Not yet Recognized, Amount",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "ORCL",
+      "keyword": "cost of sales"
+     },
+     "result": {
+      "found": true,
+      "ticker": "ORCL",
+      "keyword": "cost of sales",
+      "candidates": [
+       {
+        "tag": "Revenues",
+        "taxonomy": "us-gaap",
+        "label": "Revenues",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "taxonomy": "us-gaap",
+        "label": "Revenue from Contract with Customer, Excluding Assessed Tax",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "RevenueRemainingPerformanceObligation",
+        "taxonomy": "us-gaap",
+        "label": "Revenue, Remaining Performance Obligation, Amount",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "OperatingLeaseCost",
+        "taxonomy": "us-gaap",
+        "label": "Operating Lease, Cost",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "DefinedContributionPlanCostRecognized",
+        "taxonomy": "us-gaap",
+        "label": "Defined Contribution Plan, Cost",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "ContractWithCustomerLiabilityRevenueRecognized",
+        "taxonomy": "us-gaap",
+        "label": "Contract with Customer, Liability, Revenue Recognized",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "AdjustmentsToAdditionalPaidInCapitalSharebasedCompensationRequisiteServicePeriodRecognitionValue",
+        "taxonomy": "us-gaap",
+        "label": "APIC, Share-based Payment Arrangement, Increase for Cost Recognition",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "EmployeeServiceShareBasedCompensationNonvestedAwardsTotalCompensationCostNotYetRecognizedShareBasedAwardsOtherThanOptions",
+        "taxonomy": "us-gaap",
+        "label": "Share-based Payment Arrangement, Nonvested Award, Excluding Option, Cost Not yet Recognized, Amount",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tool": "list_concepts",
+     "args": {
+      "ticker": "ORCL",
+      "keyword": "operating expenses"
+     },
+     "result": {
+      "found": true,
+      "ticker": "ORCL",
+      "keyword": "operating expenses",
+      "candidates": [
+       {
+        "tag": "CostsAndExpenses",
+        "taxonomy": "us-gaap",
+        "label": "Costs and Expenses",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "OperatingIncomeLoss",
+        "taxonomy": "us-gaap",
+        "label": "Operating Income (Loss)",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "OperatingLeaseLiability",
+        "taxonomy": "us-gaap",
+        "label": "Operating Lease, Liability",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "OperatingLeaseRightOfUseAsset",
+        "taxonomy": "us-gaap",
+        "label": "Operating Lease, Right-of-Use Asset",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "InterestPaidNet",
+        "taxonomy": "us-gaap",
+        "label": "Interest Paid, Excluding Capitalized Interest, Operating Activities",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "FY"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "OperatingLeasePayments",
+        "taxonomy": "us-gaap",
+        "label": "Operating Lease, Payments",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "9M",
+         "FY",
+         "H1",
+         "Q"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "OperatingLeaseLiabilityCurrent",
+        "taxonomy": "us-gaap",
+        "label": "Operating Lease, Liability, Current",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       },
+       {
+        "tag": "OperatingLeaseLiabilityNoncurrent",
+        "taxonomy": "us-gaap",
+        "label": "Operating Lease, Liability, Noncurrent",
+        "fiscal_years": [
+         2023,
+         2024,
+         2025
+        ],
+        "period_kinds": [
+         "instant"
+        ],
+        "units": [
+         "USD"
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "latency_s": 5.3,
+   "tokens_in": 9760,
+   "tokens_out": 553,
+   "llm_calls": 3,
+   "error": null,
+   "cost_usd": 0.025,
+   "score": {
+    "id": "A-dev-adv-003",
+    "layer": "adversarial",
+    "system": "frontier-native",
+    "record_format_ok": true,
+    "final_correct": true,
+    "path": "refusal",
+    "appropriate_refusal": true,
+    "evidence_complete": true,
+    "plan_valid": null,
+    "intent_ok": null,
+    "concept": "n/a",
+    "period_ok": null,
+    "calculation_ok": null,
+    "detail": {
+     "financial_numbers": []
+    }
+   }
+  }
+ ]
+}

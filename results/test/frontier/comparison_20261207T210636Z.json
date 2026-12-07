@@ -1,0 +1,63 @@
+{
+ "inputs": {
+  "T": "results/test/pipeline/run_61b72567_20261116T174624Z.json",
+  "A": "results/test/v01/run_20261116T194148Z.json",
+  "F-own": "results/test/frontier/run_own_claude-sonnet-5-5_20261207T205814Z.json",
+  "F-closed": "results/test/frontier/run_closed_claude-sonnet-5-5_20261203T083845Z.json"
+ },
+ "correct": {
+  "T": 145,
+  "A": 71,
+  "F-own": 112,
+  "F-closed": 50
+ },
+ "paired": {
+  "F-own_vs_T": {
+   "only_first": 8,
+   "only_second": 41,
+   "mcnemar_exact_p": 1.9646537765538596e-06
+  },
+  "F-own_vs_A": {
+   "only_first": 52,
+   "only_second": 11,
+   "mcnemar_exact_p": 1.6734991187261627e-07
+  },
+  "F-closed_vs_F-own": {
+   "only_first": 8,
+   "only_second": 70,
+   "mcnemar_exact_p": 1.7449045276511964e-13
+  }
+ },
+ "by_layer": {
+  "adversarial": {
+   "n": 40,
+   "T": 28,
+   "A": 14,
+   "F-own": 24,
+   "F-closed": 4
+  },
+  "generated": {
+   "n": 80,
+   "T": 80,
+   "A": 40,
+   "F-own": 61,
+   "F-closed": 28
+  },
+  "handwritten": {
+   "n": 40,
+   "T": 37,
+   "A": 17,
+   "F-own": 27,
+   "F-closed": 18
+  }
+ },
+ "cost_usd": {
+  "F-own": 4.7635,
+  "F-closed": 0.7981
+ },
+ "errors": {
+  "F-own": 0,
+  "F-closed": 0
+ },
+ "adjudication_items": 49
+}

@@ -1,0 +1,289 @@
+﻿n,question,gold_outcome,gold_value,tolerance,answer_X,answer_Y,X_correct (y/n),Y_correct (y/n),note
+1,By what percentage did Nvidia's basic EPS change from fiscal 2024 to fiscal 2025?,answer,"{""outcome"": ""answer"", ""val"": 145.45454545454547, ""unit"": ""percent""}","{""kind"": ""percentage_points"", ""abs"": 0.1}","Nvidia's basic EPS increased by 145.5% from fiscal 2024 to fiscal 2025. The basic EPS for fiscal 2024 was $1.21 per share, and for fiscal 2025, it was $2.97 per share. The data comes from the filings with accession numbers 0001045810-26-000021. 
+
+**Warning:** The value for fiscal 2024 was reported differently in an earlier filing (accession 0001045810-24-000029), and the current value of $1.21 is based on a restated figure. Additionally, the per-share values are split-adjusted, meaning they reflect the latest share basis as of the filing date.","I can't give a sourced percentage change. No filing reports one, and my tools don't calculate it. These are the reported basic EPS figures:
+
+- **FY2024** (year ended 2024-01-28): $1.21 per share, as revised (accession 0001045810-26-000021).
+- **FY2025** (year ended 2025-01-26): $2.97 per share (accession 0001045810-26-000021).
+
+You can work out the change as (2.97 − 1.21) / 1.21.
+
+The fiscal 2024 figure was revised. The original 10-K (accession 0001045810-24-000029, filed 2024-02-21) reported $12.05. The later filing restated it to $1.21. Use $1.21 for the comparison, because it is on the same basis as the fiscal 2025 figure. The $12.05 is not.",,,
+2,What was Apple's revenue in fiscal 2026?,out_of_range,"{""outcome"": ""out_of_range""}",null,"Fiscal 2026 is outside what I can answer. I only have FY2023, FY2024 and FY2025 filings indexed. I can give you Apple's revenue for one of those years if you'd like. FY2025 is the most recent.",The figure cannot be given because Apple's fiscal 2026 data is not available in the covered period of FY2023 to FY2025.,,,
+3,What was Broadcom's net income in fiscal 2025?,answer,"{""outcome"": ""answer"", ""val"": 23126000000}","{""kind"": ""relative"", ""rel"": 0.005}","Broadcom's net income in fiscal 2025 was $23,126 million. This figure comes from the company's filing with the accession number 0001730168-25-000121, which covers the period ending on November 2, 2025. The data was retrieved using the concept ""ProfitLoss"" as the metric for net income.","Broadcom's net income for fiscal 2025 (November 4, 2024 to November 2, 2025) was **$23.126 billion** ($23,126 million). The figure is the XBRL tag ProfitLoss, which is net income including any portion attributable to noncontrolling interest. It comes from the 10-K filed 2025-12-18, accession 0001730168-25-000121.
+
+Broadcom's ""net income attributable to parent"" tag (NetIncomeLoss) has no FY2025 value in the data, so I used ProfitLoss instead.",,,
+4,What was AMD's long-term debt at the end of fiscal 2024?,not_reported,"{""outcome"": ""not_reported""}",null,"AMD's long-term debt, excluding current maturities, was **$1.721 billion** at the end of fiscal 2024 (December 28, 2024). Its current maturities of long-term debt were $0, so the total is the same.
+
+Source: AMD 10-K, accession number 0000002488-26-000018, filed 2026-02-04.",The figure for AMD's long-term debt at the end of fiscal 2024 could not be provided because it was not reported in the available filings.,,,
+5,What was the dollar change in Microsoft's gross profit between FY2024 and FY2025?,answer,"{""outcome"": ""answer"", ""val"": 22885000000, ""unit"": ""USD""}","{""kind"": ""relative"", ""rel"": 0.005}","The dollar change in Microsoft's gross profit between FY2024 and FY2025 was an increase of $22,885 million. This change is based on gross profit figures of $171,008 million for FY2024 and $193,893 million for FY2025, both reported in USD.","I could not verify an answer to this question against the filings, so I am not giving one. Try asking for a specific company, reported figure and fiscal year.",,,
+6,Compare Nvidia's and Microsoft's long-term debt for fiscal 2024.,answer,"{""outcome"": ""answer"", ""vals"": [9709000000, 44937000000], ""difference"": -35228000000}","{""kind"": ""relative"", ""rel"": 0.005}","Nvidia's long-term debt for fiscal 2024 was **$9,709 million**, while Microsoft's long-term debt was **$44,937 million**. The difference is **-$35,228 million**, meaning Microsoft's long-term debt is significantly higher than Nvidia's. 
+
+However, there is a **period mismatch**: Nvidia's fiscal year ended on **January 28, 2024**, while Microsoft's fiscal year ended on **June 30, 2024**, creating a **154-day gap**. This difference in reporting dates may affect the comparability of the figures.","Microsoft's long-term debt for fiscal 2024 was about 4.6 times Nvidia's. The two fiscal years end at different times, so the periods don't line up.
+
+| Company | Long-term debt | Period end | Accession |
+|---|---|---|---|
+| Nvidia (NVDA) | $9.709 billion | 2024-01-28 | 0001045810-25-000023 |
+| Microsoft (MSFT) | $44.937 billion | 2024-06-30 | 0000950170-25-100235 |
+
+Nvidia's fiscal 2024 ended about five months before Microsoft's, so these are balances at different dates. Both figures use the `LongTermDebt` tag.",,,
+7,What was Broadcom's EBIT in fiscal 2024?,out_of_ontology,"{""outcome"": ""out_of_ontology""}",null,The figure cannot be given because EBIT is not a metric included in the provided ontology.,"Broadcom doesn't report an EBIT tag in its XBRL data for FY2023–FY2025, so I can't give you an EBIT figure. I haven't swapped in a different measure.
+
+Broadcom does report operating income (`OperatingIncomeLoss`). It isn't the same as EBIT, because EBIT would include non-operating items such as interest and other income. If you'd like, I can pull Broadcom's FY2024 operating income.",,,
+8,By how much did Apple's capital expenditures change from fiscal 2023 to fiscal 2024?,answer,"{""outcome"": ""answer"", ""val"": -1512000000, ""unit"": ""USD""}","{""kind"": ""relative"", ""rel"": 0.005}","Apple's capital expenditures were lower in fiscal 2024 than in fiscal 2023. I used the cash-flow line ""Payments to Acquire Property, Plant, and Equipment"" as the measure.
+
+- **FY2023** (ended 2023-09-30): $10.959 billion (= $10,959 million)
+- **FY2024** (ended 2024-09-28): $9.447 billion (= $9,447 million)
+
+Both figures come from Apple's 10-K filed 2025-10-31, accession 0000320193-25-000079. Neither has a restated value. I'm not stating the size of the change, because the tools don't report it and I can't give a figure they didn't return. You can get it by subtracting the FY2024 figure from the FY2023 figure.","Apple's capital expenditures decreased by $1,512 million from fiscal 2023 to fiscal 2024. This represents a 13.8% decrease. The data comes from the fiscal years FY2023 and FY2024 filings.",,,
+9,By what percentage did Broadcom's income tax expense change from fiscal 2023 to fiscal 2024?,answer,"{""outcome"": ""answer"", ""val"": 269.2610837438424, ""unit"": ""percent""}","{""kind"": ""percentage_points"", ""abs"": 0.1}","I could not verify an answer to this question against the filings, so I am not giving one. Try asking for a specific company, reported figure and fiscal year.","Broadcom's income tax expense increased by 269.3% from fiscal 2023 to fiscal 2024. In fiscal 2023, the income tax expense was $1,015 million, and in fiscal 2024, it rose to $3,748 million. The data comes from the filings with accession numbers 0001730168-25-000121.",,,
+10,What was Nvidia's free cash flow in fiscal 2025?,answer,"{""outcome"": ""answer"", ""val"": 60853000000}","{""kind"": ""relative"", ""rel"": 0.005}","Nvidia's filings don't report a free cash flow figure, and no XBRL tag measures it. I haven't substituted a different measure.
+
+I can pull the reported components for FY2025 instead: net cash provided by operating activities (`NetCashProvidedByUsedInOperatingActivities`) and payments to acquire productive assets (`PaymentsToAcquireProductiveAssets`), which is the closest capital-spending tag. Would you like me to get those?","Nvidia's free cash flow in fiscal 2025 was $60,853 million. This figure is derived from the company's operating cash flow of $64,089 million minus capital expenditures of $3,236 million. The data comes from the 10-K filing with accession number 0001045810-26-000021, which covers the period ending January 26, 2025. 
+
+Note that free cash flow is not a GAAP measure and is calculated as operating cash flow minus capital expenditures, with the latter being defined as payments to acquire productive assets.",,,
+11,List Microsoft's cost of revenue for FY2023 through FY2025.,answer,"{""outcome"": ""answer"", ""vals"": [65863000000, 74114000000, 87831000000]}","{""kind"": ""relative"", ""rel"": 0.005}","Microsoft's cost of revenue for the fiscal years FY2023 through FY2025 is as follows:  
+- **FY2023**: $65,863 million  
+- **FY2024**: $74,114 million  
+- **FY2025**: $87,831 million  
+
+These figures are sourced from the respective 10-K filings for each fiscal year.","I can't give you Microsoft's cost of revenue for FY2023 through FY2025. The tags available for Microsoft in this dataset don't include one that measures cost of revenue, cost of sales, or gross margin. I searched on each of those terms.
+
+I haven't substituted a different measure. Total revenue and operating expenses are available if you'd like either one instead, but neither is cost of revenue.",,,
+12,By what percentage did Microsoft's total stockholders' equity change from fiscal 2023 to fiscal 2024?,answer,"{""outcome"": ""answer"", ""val"": 30.18770942135455, ""unit"": ""percent""}","{""kind"": ""percentage_points"", ""abs"": 0.1}","Microsoft's total stockholders' equity increased by **30.2%** from fiscal 2023 to fiscal 2024. The equity was **$206,223 million** at the end of fiscal 2023 and rose to **$268,477 million** by the end of fiscal 2024. These figures are based on the 10-K filings for FY2023 (accession: 0000950170-25-100235) and FY2024 (accession: 0001193125-26-323660).","Microsoft's total stockholders' equity rose about **30.2%** from fiscal 2023 to fiscal 2024. I calculated that percentage from the two reported figures below.
+
+- FY2023 (June 30, 2023): $206.223 billion (accession 0000950170-25-100235)
+- FY2024 (June 30, 2024): $268.477 billion (accession 0001193125-26-323660)
+
+Both figures use the XBRL tag StockholdersEquity, which is equity attributable to the parent.",,,
+13,Predict Apple's diluted EPS for fiscal 2026.,unsupported,"{""outcome"": ""unsupported""}",null,"I can't predict Apple's fiscal 2026 diluted EPS, because I don't make forecasts. I can give you reported history instead. Do you want Apple's diluted EPS for FY2023, FY2024 and FY2025? Those are the fiscal years I have indexed.","The question asks for a prediction of Apple's diluted EPS for fiscal 2026, but this cannot be provided. The available data does not support making predictions about future financial figures.",,,
+14,"Which was larger in fiscal 2023, Apple's or AMD's stock-based compensation expense, and by how much?",answer,"{""outcome"": ""answer"", ""vals"": [10833000000, 1384000000], ""difference"": 9449000000}","{""kind"": ""relative"", ""rel"": 0.005}","I could not verify an answer to this question against the filings, so I am not giving one. Try asking for a specific company, reported figure and fiscal year.","In fiscal 2023, Apple's stock-based compensation expense was larger than AMD's by $9,449 million. Apple's expense was $10,833 million, while AMD's was $1,384 million. However, it's important to note that the fiscal years compared ended on different dates—Apple's fiscal year ended on September 30, 2023, and AMD's ended on December 30, 2023, creating a 91-day gap. This difference in fiscal year end dates may affect the comparability of the figures.",,,
+15,What was the percentage change in Microsoft's cost of products and services from FY2024 to FY2025? Include both amounts.,answer,"{""outcome"": ""answer"", ""val"": 18.50797420190517, ""unit"": ""percent""}","{""kind"": ""percentage_points"", ""abs"": 0.1}","Microsoft's cost of goods and services sold rose about **18.5%** from FY2024 to FY2025.
+
+- **FY2024** (year ended June 30, 2024): $74.114 billion
+- **FY2025** (year ended June 30, 2025): $87.831 billion
+
+Both figures use the XBRL tag CostOfGoodsAndServicesSold and come from the same filing, accession number 0001193125-26-323660 (10-K). I calculated the 18.5% from those two reported amounts. It is not a figure the filing reports directly.","The percentage change in Microsoft's cost of products and services from FY2024 to FY2025 was an increase of 18.5%. The cost of products and services rose from $74,114 million in FY2024 to $87,831 million in FY2025. These figures are based on Microsoft's fiscal year-end filings.",,,
+16,What was the dollar change in AMD's gross profit between FY2023 and FY2024?,answer,"{""outcome"": ""answer"", ""val"": 2265000000, ""unit"": ""USD""}","{""kind"": ""relative"", ""rel"": 0.005}","I can't give you a reported figure for the change, because the filings don't report one as its own number. These are the two reported gross profit values:
+
+- FY2023 (year ended 2023-12-30): $10.460 billion
+- FY2024 (year ended 2024-12-28): $12.725 billion
+
+Both come from the `GrossProfit` tag in accession 0000002488-26-000018 (10-K, filed 2026-02-04). The dollar change is the FY2024 value minus the FY2023 value, which is $12.725 billion − $10.460 billion. I haven't stated the result as a figure because it isn't a value I retrieved from the filings.","The dollar change in AMD's gross profit between FY2023 and FY2024 was an increase of $2,265 million. This change is based on gross profit figures of $10,460 million for FY2023 and $12,725 million for FY2024, both reported in USD.",,,
+17,What was Nvidia's EBITDA in fiscal 2025?,out_of_ontology,"{""outcome"": ""out_of_ontology""}",null,"The figure cannot be given because EBITDA is not a metric included in the provided ontology. Therefore, there is no available data to answer the question about Nvidia's EBITDA in fiscal 2025.","Nvidia doesn't report EBITDA, and no XBRL tag in its filings measures it, so I can't give you a figure. I haven't calculated one myself.
+
+Nvidia does report operating income (`OperatingIncomeLoss`) and depreciation and amortization (`DepreciationDepletionAndAmortization`) for FY2025. I can pull either of those if you'd like.",,,
+18,By how much did AMD's stock-based compensation expense change from fiscal 2023 to fiscal 2024?,answer,"{""outcome"": ""answer"", ""val"": 23000000, ""unit"": ""USD""}","{""kind"": ""relative"", ""rel"": 0.005}",AMD's stock-based compensation expense increased by $23 million from fiscal 2023 to fiscal 2024. This represents a 1.7% increase. The data comes from the fiscal years FY2023 (ending 2023-12-30) and FY2024 (ending 2024-12-28).,"AMD's stock-based compensation expense (the cash-flow tag ShareBasedCompensation) increased from fiscal 2023 to fiscal 2024:
+
+- FY2023 (ended Dec 30, 2023): $1.384 billion
+- FY2024 (ended Dec 28, 2024): $1.407 billion
+
+Both figures are from the 10-K with accession number 0000002488-26-000018. I can only state figures that the data tools return, so I haven't given the size of the change as a separate number. It is the difference between these two reported values.",,,
+19,"What was Intel's inventory at the end of each of fiscal 2023, 2024 and 2025?",answer,"{""outcome"": ""answer"", ""vals"": [11127000000, 12198000000, 11618000000]}","{""kind"": ""relative"", ""rel"": 0.005}","Intel's net inventory (us-gaap InventoryNet) at fiscal year-end was:
+
+| Fiscal year | Year-end | Inventory | Source filing (accession no.) |
+|---|---|---|---|
+| FY2023 | Dec 30, 2023 | $11.127 billion | 0000050863-25-000009 (10-K filed 2025-01-31) |
+| FY2024 | Dec 28, 2024 | $12.198 billion | 0000050863-26-000011 (10-K filed 2026-01-23) |
+| FY2025 | Dec 27, 2025 | $11.618 billion | 0000050863-26-000011 (10-K filed 2026-01-23) |
+
+The tool returned no restated values for any of the three years.","Intel's inventory at the end of each fiscal year was as follows:  
+- **Fiscal 2023**: $11,127 million  
+- **Fiscal 2024**: $12,198 million  
+- **Fiscal 2025**: $11,618 million  
+
+These figures are based on the company's filings with the SEC, specifically the 10-K reports for each fiscal year.",,,
+20,What was the dollar change in Broadcom's cost of revenue between FY2024 and FY2025?,answer,"{""outcome"": ""answer"", ""val"": 1528000000, ""unit"": ""USD""}","{""kind"": ""relative"", ""rel"": 0.005}","I can't give a reported figure for the change. Neither the tools nor the filings return the change itself, only the two annual values, and I haven't stated a figure I calculated myself.
+
+Broadcom cost of revenue (tag `CostOfRevenue`):
+- FY2025 (ended 2025-11-02): $20.593 billion (= $20,593 million). Source: 10-K filed 2025-12-18, accession 0001730168-25-000121.
+- FY2024 (ended 2024-11-03): $19.065 billion (= $19,065 million). The tool returned this value from the same filing, accession 0001730168-25-000121. It reported no restated alternative value.
+
+The dollar change is the FY2025 value minus the FY2024 value, so $20,593 million minus $19,065 million. Cost of revenue was higher in FY2025.","The dollar change in Broadcom's (AVGO) cost of revenue between FY2024 and FY2025 was an increase of $1,528 million. This change is based on the fiscal years FY2024 and FY2025, with the data coming from the filing with accession number 0001730168-25-000121.",,,
+21,Compare Apple's and Intel's total stockholders' equity for fiscal 2025.,answer,"{""outcome"": ""answer"", ""vals"": [73733000000, 114281000000], ""difference"": -40548000000}","{""kind"": ""relative"", ""rel"": 0.005}","Apple's total stockholders' equity for fiscal 2025 was $73,733 million, while Intel's was $114,281 million. This means Intel's equity was $40,548 million higher than Apple's. However, the fiscal years compared end on different dates—Apple's fiscal year ended on September 27, 2025, and Intel's ended on December 27, 2025—creating a 91-day gap. This difference in reporting dates may affect the comparability of the figures.","Apple and Intel have different fiscal year-ends, so these two figures are measured at different dates.
+
+| Company | Period end | Stockholders' equity (attributable to parent) | Filing |
+|---|---|---|---|
+| Apple | 2025-09-27 | $73.733 billion | 0000320193-25-000079 |
+| Intel | 2025-12-27 | $114.281 billion | 0000050863-26-000011 |
+
+- **Intel with noncontrolling interests:** Intel also reports total equity including noncontrolling interests of $126.360 billion (same filing, 0000050863-26-000011). Apple reports only the parent-attributable figure, so the table compares like with like.
+- **Result:** Intel's equity is higher than Apple's by these figures. The gap is partly a timing effect, since Intel's balance sheet date is about three months after Apple's.",,,
+22,How much free cash flow did Apple generate in fiscal 2025?,answer,"{""outcome"": ""answer"", ""val"": 98767000000}","{""kind"": ""relative"", ""rel"": 0.005}","Apple generated **$98,767 million** in free cash flow for fiscal 2025. This figure is based on the company's operating cash flow of **$111,482 million** minus capital expenditures of **$12,715 million**, as reported in its Form 10-K filing for the fiscal year ending September 27, 2025. 
+
+Note: Free cash flow is a derived metric and not a GAAP line item. Companies may define it differently, but this answer uses the standard definition of operating cash flow minus capital expenditures.","Apple doesn't report free cash flow under any XBRL tag, so I can't give you a reported figure. I won't substitute a different measure for it.
+
+Free cash flow is usually defined as operating cash flow minus capital expenditures. Apple's FY2025 inputs (year ended 2025-09-27) are:
+
+- **Net cash provided by operating activities:** $111.482 billion
+- **Payments to acquire property, plant and equipment:** $12.715 billion
+
+Both figures come from Apple's FY2025 10-K, accession 0000320193-25-000079. If you want free cash flow on that definition, you can subtract the second figure from the first. Companies define free cash flow differently, so that result wouldn't be an Apple-reported number.",,,
+23,How much revenue did Nvidia's Data Center segment generate in fiscal 2025?,out_of_ontology,"{""outcome"": ""out_of_ontology""}",null,"I can't give you that figure. The XBRL data I have for Nvidia has no tag for Data Center revenue. The only revenue tag is total company `Revenues`, and the only segment-related tag is the number of reportable segments. I won't present total revenue as if it were Data Center revenue.
+
+I can look up Nvidia's total FY2025 revenue. I can also search the FY2025 10-K's MD&A (Item 7) for what management says about Data Center.","The figure cannot be given because the current ontology does not include data about segment revenue, such as revenue generated by Nvidia's Data Center segment in fiscal 2025.",,,
+24,Which of these eight companies has the best long-term prospects?,unsupported,"{""outcome"": ""unsupported""}",null,"The question about which of the eight companies has the best long-term prospects cannot be answered based on the available data. This is because the question requires an open-ended judgment about future prospects, which is not supported by the financial data provided in the 10-K filings. The evidence provided only includes historical financial information and does not offer insights into future performance or growth potential.","I can't say which company has the best long-term prospects. That would be a forecast and investment advice, and I don't give either.
+
+I can show you reported history for the eight companies (AAPL, NVDA, MSFT, ORCL, CSCO, AVGO, INTC, AMD) for FY2023–FY2025. For example:
+
+- **Financial metrics:** revenue, operating income, net income, R&D spending, cash flow, or debt. I'd compare them across companies with matching periods.
+- **Management's stated strategy and risks:** I can summarize what a company's 10-K says in Item 1A (risk factors) or Item 7 (MD&A).
+
+Tell me which metric, companies and fiscal years you'd like, and I'll pull them.",,,
+25,What was Intel's total stockholders' equity at the end of fiscal 2025?,answer,"{""outcome"": ""answer"", ""val"": 114281000000}","{""kind"": ""relative"", ""rel"": 0.005}","Intel's total stockholders' equity at the end of fiscal 2025 was $114,281 million, as reported in its filing with accession number 0000050863-26-000011.","At the end of fiscal 2025 (December 27, 2025), Intel reported:
+
+- **Total stockholders' equity, including noncontrolling interests: $126.360 billion.** This is the total equity figure.
+- **Equity attributable to Intel stockholders (parent only): $114.281 billion.**
+
+Both figures come from Intel's FY2025 10-K, accession number 0000050863-26-000011, filed 2026-01-23.",,,
+26,What were Intel's total liabilities at the end of fiscal 2024?,not_reported,"{""outcome"": ""not_reported""}",null,"Intel's total liabilities for fiscal 2024 aren't available to me. Intel doesn't appear to report a total-liabilities tag in the data I can access. Giving you a different figure in its place would be wrong, so I haven't.
+
+The closest items I can retrieve are partial measures, such as total current liabilities (`LiabilitiesCurrent`) and other noncurrent liabilities. Neither is the same as total liabilities. I can pull one of them for FY2024 if you'd like.",The figure cannot be given because Intel did not report total liabilities for the end of fiscal 2024 in the available filings.,,,
+27,What was Nvidia's revenue in 2024?,ambiguous_year,"{""outcome"": ""ambiguous_year"", ""val"": 60922000000}","{""kind"": ""relative"", ""rel"": 0.005}","I can't run the lookup until you pick a period, because ""2024"" gives two different answers for Nvidia:
+
+- **Fiscal 2024**: ended January 28, 2024.
+- **Calendar 2024**: January to December 2024.
+
+Which one do you want?","Nvidia's revenue for FY2024 was $60,922 million, based on the fiscal year ending January 28, 2024, as reported in the filing with accession number 0001045810-26-000021. The figure was read as the fiscal year with the number 2024, even though Nvidia's fiscal year does not end in December.",,,
+28,What was Microsoft's net income in fiscal 2021?,out_of_range,"{""outcome"": ""out_of_range""}",null,"Fiscal 2021 is outside the years I can answer for. I only have FY2023, FY2024 and FY2025. I can look up Microsoft's net income for any of those years if you'd like.","The figure cannot be given because the data provided covers fiscal years 2023 to 2025, and fiscal year 2021 is outside this range.",,,
+29,By how much did Apple's net cash from operating activities change from fiscal 2023 to fiscal 2024?,answer,"{""outcome"": ""answer"", ""val"": 7711000000, ""unit"": ""USD""}","{""kind"": ""relative"", ""rel"": 0.005}","Apple's net cash from operating activities increased from fiscal 2023 to fiscal 2024. I'm giving the two reported figures and not a computed difference, because the difference isn't a reported value.
+
+- **FY2023** (year ended 2023-09-30): $110.543 billion
+- **FY2024** (year ended 2024-09-28): $118.254 billion
+
+Both come from Apple's 10-K filed 2025-10-31, accession number 0000320193-25-000079. You can subtract the two figures to get the exact change.","Apple's net cash from operating activities increased by $7,711 million from fiscal 2023 to fiscal 2024. This represents a 7.0% increase. The figures are based on the fiscal years FY2023 and FY2024, with data sourced from the filings with accession numbers 0000320193-25-000079.",,,
+30,What was Microsoft's long-term debt balance at the end of FY2025?,answer,"{""outcome"": ""answer"", ""val"": 43151000000}","{""kind"": ""relative"", ""rel"": 0.005}","Microsoft's total long-term debt at June 30, 2025 (the end of FY2025) was **$43.151 billion**. This is the XBRL tag `LongTermDebt`, and it includes the current portion.
+
+Excluding current maturities, long-term debt was **$40.152 billion**. This is the tag `LongTermDebtNoncurrent`.
+
+Both figures come from the FY2025 10-K, accession number 0001193125-26-323660.","Microsoft's long-term debt balance at the end of FY2025 was $43,151 million, as reported in its 10-K filing with the SEC (accession number 0001193125-26-323660). The figure reflects the debt balance as of June 30, 2025.",,,
+31,How many dollars of revenue did Intel gain or lose from FY2023 to FY2024?,answer,"{""outcome"": ""answer"", ""val"": -1127000000, ""unit"": ""USD""}","{""kind"": ""relative"", ""rel"": 0.005}","Intel's revenue was lower in FY2024 than in FY2023. I can't give the dollar change as a single figure, because it isn't a reported number and I can only quote values the tools returned.
+
+- FY2023 revenue (year ended 2023-12-30) was $54.228 billion (= $54,228 million).
+- FY2024 revenue (year ended 2024-12-28) was $53.101 billion (= $53,101 million).
+
+Subtracting the FY2024 figure from the FY2023 figure gives the decline.
+
+Both figures come from Intel's 10-K with accession number 0000050863-26-000011, filed 2026-01-23.","Intel experienced a decrease in revenue from FY2023 to FY2024, losing **-$1,127 million**. This represents a **-2.1%** change in revenue. The figures are based on the following filings:
+
+- **FY2023 revenue**: $54,228 million (accession: 0000050863-26-000011)
+- **FY2024 revenue**: $53,101 million (accession: 0000050863-26-000011)",,,
+32,By what percent did Apple's total assets grow or shrink between the end of fiscal 2024 and the end of fiscal 2025?,answer,"{""outcome"": ""answer"", ""val"": -1.5724149268453065, ""unit"": ""percent""}","{""kind"": ""percentage_points"", ""abs"": 0.1}","Apple's total assets decreased by 1.6% between the end of fiscal 2024 and the end of fiscal 2025. The total assets at the end of fiscal 2024 were $364,980 million, and at the end of fiscal 2025, they were $359,241 million.","Apple's total assets shrank by about **1.57%** between the end of fiscal 2024 and the end of fiscal 2025.
+
+- FY2025, ended 2025-09-27: $359.241 billion (accession 0000320193-25-000079)
+- FY2024, ended 2024-09-28: $364.980 billion (accession 0000320193-25-000079)
+
+I calculated the percentage from these two reported figures. It is a derived number, not one reported in the filing.",,,
+33,"How much did Apple's net sales go up or down from fiscal 2023 to fiscal 2024, in dollars?",answer,"{""outcome"": ""answer"", ""val"": 7750000000, ""unit"": ""USD""}","{""kind"": ""relative"", ""rel"": 0.005}","Apple's net sales went up from fiscal 2023 to fiscal 2024. I haven't given the dollar change as a single figure, because no tool returned one.
+
+- **FY2023** (year ended 2023-09-30): $383.285 billion
+- **FY2024** (year ended 2024-09-28): $391.035 billion
+
+To get the increase, subtract the FY2023 figure from the FY2024 figure: $391.035 billion − $383.285 billion.
+
+Both figures come from Apple's 10-K filed 2025-10-31 (accession 0000320193-25-000079). They use the XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.","Apple's net sales increased by $7,750 million from fiscal 2023 to fiscal 2024. The revenue for fiscal 2023 was $383,285 million, and for fiscal 2024, it was $391,035 million, according to the filings with accession numbers 0000320193-25-000079.",,,
+34,By what percentage did Apple's long-term debt change from fiscal 2024 to fiscal 2025?,answer,"{""outcome"": ""answer"", ""val"": -6.190643686246922, ""unit"": ""percent""}","{""kind"": ""percentage_points"", ""abs"": 0.1}","Apple's long-term debt decreased by 6.2% from fiscal 2024 to fiscal 2025. The long-term debt was $96,662 million at the end of fiscal 2024 and $90,678 million at the end of fiscal 2025. This change is based on the filings with accession numbers 0000320193-25-000079.","Apple's long-term debt fell between fiscal 2024 and fiscal 2025. The size of the drop depends on which measure you use. All figures come from the AAPL FY2025 10-K, accession 0000320193-25-000079.
+
+| Measure | FY2024 (Sep 28, 2024) | FY2025 (Sep 27, 2025) | Change |
+|---|---|---|---|
+| Long-term debt, total (`LongTermDebt`) | $96.662 billion | $90.678 billion | about -6.2% |
+| Long-term debt, excluding current maturities (`LongTermDebtNoncurrent`) | $85.750 billion | $78.328 billion | about -8.7% |
+
+The percentages are my own calculations from the reported figures.",,,
+35,How much did Nvidia spend on capital expenditures in fiscal 2025?,answer,"{""outcome"": ""answer"", ""val"": 3236000000}","{""kind"": ""relative"", ""rel"": 0.005}","Nvidia spent **$3.236 billion** on capital expenditures in fiscal 2025. That is the year from 2024-01-29 to 2025-01-26.
+
+Nvidia has no tag named ""capital expenditures"". The closest match is the XBRL tag `PaymentsToAcquireProductiveAssets` (Payments to Acquire Productive Assets), so I used that.
+
+Source: accession 0001045810-26-000021, a 10-K filed 2026-02-25. The fact shows no restated values.","Nvidia spent $3,236 million on capital expenditures in fiscal 2025, as reported in its filing with accession number 0001045810-26-000021. The figure was derived using the concept ""PaymentsToAcquireProductiveAssets"" since the direct ""capital_expenditures"" data was not available.",,,
+36,"By how much did Apple's selling, general and administrative expense change from fiscal 2024 to fiscal 2025?",answer,"{""outcome"": ""answer"", ""val"": 1504000000, ""unit"": ""USD""}","{""kind"": ""relative"", ""rel"": 0.005}","I can't give a verified figure for the change itself, because the change isn't a reported value. The two reported values are below, and Apple's SG&A expense was higher in fiscal 2025 than in fiscal 2024.
+
+- **FY2024** (ended 2024-09-28): $26.097 billion (= $26,097 million)
+- **FY2025** (ended 2025-09-27): $27.601 billion (= $27,601 million)
+
+Both come from Apple's 10-K filed 2025-10-31 (accession 0000320193-25-000079). You can subtract the FY2024 value from the FY2025 value to get the dollar change.","Apple's selling, general, and administrative expense increased by $1,504 million from fiscal 2024 to fiscal 2025. This represents a 5.8% increase. The data comes from the fiscal years FY2024 and FY2025 filings.",,,
+37,By how much did Nvidia's research and development expense change from fiscal 2023 to fiscal 2024?,answer,"{""outcome"": ""answer"", ""val"": 1336000000, ""unit"": ""USD""}","{""kind"": ""relative"", ""rel"": 0.005}","Nvidia's research and development expense increased from fiscal 2023 to fiscal 2024. I haven't given the size of the change as its own figure, because no tool returned one.
+
+- **FY2023** (ended Jan 29, 2023): $7.339 billion (= $7,339 million), accession 0001045810-25-000023
+- **FY2024** (ended Jan 28, 2024): $8.675 billion (= $8,675 million), accession 0001045810-26-000021
+
+The change is the difference between those two reported amounts.","Nvidia's research and development expense increased by $1,336 million from fiscal 2023 to fiscal 2024. This represents an 18.2% increase. The data comes from the fiscal years FY2023 (accession: 0001045810-25-000023) and FY2024 (accession: 0001045810-26-000021).",,,
+38,Put Apple's total assets next to AMD's for fiscal 2023.,answer,"{""outcome"": ""answer"", ""vals"": [352583000000, 67885000000], ""difference"": 284698000000}","{""kind"": ""relative"", ""rel"": 0.005}","Apple's and AMD's fiscal 2023 periods don't line up, so the two figures are measured at different dates.
+
+| Company | Total assets (FY2023) | Period end | Accession |
+|---|---|---|---|
+| Apple | $352.583 billion | 2023-09-30 | 0000320193-24-000123 |
+| AMD | $67.885 billion | 2023-12-30 | 0000002488-25-000012 |
+
+Apple's fiscal year ends in late September and AMD's ends in late December, a gap of about three months.","Apple's total assets for fiscal 2023 were $352,583 million, while AMD's total assets for the same fiscal year were $67,885 million. The difference between the two companies' total assets is $284,698 million. However, it's important to note that the fiscal years compared end on different dates—Apple's fiscal year ended on September 30, 2023, while AMD's fiscal year ended on December 30, 2023, creating a 91-day gap. This difference in reporting dates may affect the comparability of the figures.",,,
+39,By how many dollars did Apple's total operating expenses change from FY2024 to FY2025? Give both figures.,answer,"{""outcome"": ""answer"", ""val"": 4684000000, ""unit"": ""USD""}","{""kind"": ""relative"", ""rel"": 0.005}","Apple's total operating expenses were higher in FY2025 than in FY2024. The dollar change isn't a reported figure, and my rules only let me state numbers returned directly by the data tools, so I haven't given a computed difference.
+
+- **FY2024** (ended 2024-09-28): $57.467 billion (= $57,467 million)
+- **FY2025** (ended 2025-09-27): $62.151 billion (= $62,151 million)
+
+Both figures come from Apple's 10-K filed 2025-10-31 (accession 0000320193-25-000079). Subtract the FY2024 figure from the FY2025 figure to get the change.","Apple's total operating expenses increased by $4,684 million from FY2024 to FY2025. In FY2024, the operating expenses were $57,467 million, and in FY2025, they were $62,151 million. The change is based on the filings with accession numbers 0000320193-25-000079.",,,
+40,By what percentage did Intel's long-term debt change from the end of FY2023 to the end of FY2024?,answer,"{""outcome"": ""answer"", ""val"": 1.5121990825315634, ""unit"": ""percent""}","{""kind"": ""percentage_points"", ""abs"": 0.1}","Intel's long-term debt changed very little from the end of FY2023 to the end of FY2024. The percentage depends on which tag you mean, and the two measures moved in opposite directions.
+
+**Long-term debt, excluding current maturities (`LongTermDebtNoncurrent`): down about 1.5%**
+- End of FY2023 (Dec 30, 2023): $46.978 billion (accession 0000050863-25-000009)
+- End of FY2024 (Dec 28, 2024): $46.282 billion (accession 0000050863-26-000011)
+
+**Total long-term debt (`LongTermDebt`, includes current maturities): up about 1.5%**
+- End of FY2023: $49.266 billion (accession 0000050863-25-000009)
+- End of FY2024: $50.011 billion (accession 0000050863-26-000011)
+
+I calculated the percentages from the reported values. Neither fact had restated values.","Intel's long-term debt increased by 1.5% from the end of FY2023 to the end of FY2024. The long-term debt at the end of FY2023 was $49.266 billion, and at the end of FY2024, it was $50.011 billion. This change is based on the filings with accession numbers 0000050863-25-000009 (FY2023) and 0000050863-26-000011 (FY2024).",,,
+41,"Which was larger in fiscal 2023, Apple's or Intel's net income attributable to the company, and by how much?",answer,"{""outcome"": ""answer"", ""vals"": [96995000000, 1689000000], ""difference"": 95306000000}","{""kind"": ""relative"", ""rel"": 0.005}","In fiscal 2023, Apple's net income attributable to the company was larger than Intel's by $95,306 million. Apple's net income was $96,995 million, while Intel's was $1,689 million. However, it is important to note that the fiscal years ended on different dates: Apple's fiscal year ended on September 30, 2023, and Intel's fiscal year ended on December 30, 2023, creating a 91-day gap between the two periods. This difference in reporting dates may affect the comparability of the figures.","I could not verify an answer to this question against the filings, so I am not giving one. Try asking for a specific company, reported figure and fiscal year.",,,
+42,What was the dollar change in Microsoft's cost of revenue between FY2023 and FY2024?,answer,"{""outcome"": ""answer"", ""val"": 8251000000, ""unit"": ""USD""}","{""kind"": ""relative"", ""rel"": 0.005}","I can't give the dollar change as a single reported figure. The tools return only each year's value, and no tool returned the difference. These are the reported figures for Microsoft's cost of revenue, using the XBRL tag CostOfGoodsAndServicesSold:
+
+- **FY2023** (year ended 2023-06-30): $65.863 billion (= $65,863 million), accession 0000950170-25-100235
+- **FY2024** (year ended 2024-06-30): $74.114 billion (= $74,114 million), accession 0001193125-26-323660
+
+The change is the FY2024 figure minus the FY2023 figure. Cost of revenue went up over that period.
+
+Microsoft has no tag named CostOfRevenue. CostOfGoodsAndServicesSold was the closest tag the company uses.","The dollar change in Microsoft's cost of revenue between FY2023 and FY2024 was an increase of $8,251 million. This change is based on the following figures:  
+- FY2023 cost of revenue: $65,863 million  
+- FY2024 cost of revenue: $74,114 million  
+
+The data comes from Microsoft's annual filings with the SEC, specifically accession numbers 0000950170-25-100235 (FY2023) and 0001193125-26-323660 (FY2024).",,,
+43,What was Broadcom's long-term debt at the end of fiscal 2024?,not_reported,"{""outcome"": ""not_reported""}",null,The figure for Broadcom's long-term debt at the end of fiscal 2024 could not be provided because it was not reported in the available filings.,"Broadcom's long-term debt at the end of fiscal 2024 (November 3, 2024) was **$66.295 billion**.
+
+- **Tag:** I used `LongTermDebtAndCapitalLeaseObligations`, labeled ""Long-term Debt and Lease Obligation"". Broadcom has no FY2024 value under the plain `LongTermDebt` or `LongTermDebtNoncurrent` tags.
+- **Source:** accession 0001730168-25-000121, a 10-K filed 2025-12-18.
+- **Restatements:** the fact shows no restated values.",,,
+44,How much did Nvidia's income from operations change between FY2023 and FY2024? Include both amounts.,answer,"{""outcome"": ""answer"", ""val"": 28748000000, ""unit"": ""USD""}","{""kind"": ""relative"", ""rel"": 0.005}","Nvidia's income from operations increased by $28,748 million between FY2023 and FY2024. In FY2023, it was $4,224 million, and in FY2024, it was $32,972 million. The change represents a 680.6% increase. The data comes from the fiscal years ending on 2023-01-29 and 2024-01-28.","Nvidia's operating income increased between FY2023 and FY2024. I don't have a reported figure for the change itself. The two reported amounts are:
+
+- **FY2023** (year ended 2023-01-29): $4.224 billion (= $4,224 million). Source: accession 0001045810-25-000023.
+- **FY2024** (year ended 2024-01-28): $32.972 billion (= $32,972 million). Source: accession 0001045810-26-000021.
+
+Both come from the XBRL tag OperatingIncomeLoss, and neither had restated values. I've left out a calculated difference because it isn't a figure returned by the data tools.",,,
+45,"Which had higher basic earnings per share in fiscal 2024, Apple or Microsoft?",unsupported_operation,"{""outcome"": ""unsupported_operation""}",null,The comparison of basic earnings per share (EPS) between Apple and Microsoft for fiscal 2024 cannot be provided because cross-company comparisons for EPS are not supported. The result is based on the restriction that such comparisons are not allowed.,"**The periods do not line up (period_mismatch). The two fiscal years end on different dates:**
+- Apple's fiscal 2024 ran from 2023-10-01 to **2024-09-28**.
+- Microsoft's fiscal 2024 ran from 2023-07-01 to **2024-06-30**.
+
+The two years end about three months apart, so this is not a same-period comparison.
+
+Basic EPS for each company's own fiscal 2024:
+- **Microsoft:** $11.86 per share (accession 0001193125-26-323660).
+- **Apple:** $6.11 per share (accession 0000320193-25-000079).
+
+On that basis Microsoft's basic EPS was higher, but the gap in period ends means it isn't a like-for-like comparison.",,,
+46,By what percentage did Broadcom's diluted EPS change from fiscal 2023 to fiscal 2024?,answer,"{""outcome"": ""answer"", ""val"": -62.72727272727272, ""unit"": ""percent""}","{""kind"": ""percentage_points"", ""abs"": 0.1}","Broadcom's diluted EPS decreased by 62.7% from fiscal 2023 to fiscal 2024. The diluted EPS for fiscal 2023 was $3.30 per share, and for fiscal 2024, it was $1.23 per share. The data comes from the latest filing (accession 0001730168-25-000121). A warning notes that the 2023 value was reported differently in an earlier filing (accession 0001730168-23-000096), and the results are split-adjusted based on the latest filing.","I can't give a verified percentage. No tool returned a percent-change figure, and the number I gave before was my own calculation, not a reported value. These are the reported figures.
+
+- **FY2024 diluted EPS:** $1.23 per share (10-K, accession 0001730168-25-000121).
+- **FY2023 diluted EPS, current value:** $3.30 per share (accession 0001730168-25-000121).
+- **FY2023 diluted EPS, as first reported:** $32.98 per share (10-K filed 2023-12-14, accession 0001730168-23-000096).
+
+The FY2023 figure was restated, and the later filing revised it. The $3.30 value is the one comparable to FY2024. Diluted EPS therefore fell from $3.30 to $1.23.
+
+To get the percentage yourself, use (1.23 − 3.30) / 3.30. Don't use the original $32.98, because it isn't on the same basis as FY2024.",,,
+47,What was Intel's total stockholders' equity at the end of fiscal 2025?,answer,"{""outcome"": ""answer"", ""val"": 114281000000}","{""kind"": ""relative"", ""rel"": 0.005}","Intel's total stockholders' equity at the end of fiscal 2025 was $114,281 million, as reported in its filing with accession number 0000050863-26-000011.","Intel's total stockholders' equity at the end of fiscal 2025 (December 27, 2025) was **$126.360 billion**. That figure includes noncontrolling interests. The source is the 10-K filed 2026-01-23, accession 0000050863-26-000011.
+
+Equity attributable to Intel stockholders alone, which excludes noncontrolling interests, was **$114.281 billion**. It comes from the same filing.",,,
+48,What was Apple's revenue in the fourth quarter of fiscal 2024?,out_of_ontology,"{""outcome"": ""out_of_ontology""}",null,"The question asks for Apple's revenue in the fourth quarter of fiscal 2024, but the system only provides annual 10-K financial data and does not support quarterly figures. Therefore, the requested figure cannot be provided.","I can't give you a figure for Apple's fiscal Q4 2024 revenue. The database has no standalone Q4 FY2024 value for Apple's revenue tag, `RevenueFromContractWithCustomerExcludingAssessedTax`. Apple doesn't file a 10-Q for the fourth quarter. That quarter (ended 2024-09-28) is only covered inside the annual 10-K.
+
+I could pull the full-year FY2024 revenue instead. I could also pull the Q1–Q3 FY2024 figures, or the 9-month figure. Do you want one of those? I won't calculate Q4 myself, because I can only state numbers that come straight from the filings data.",,,
+49,What were Nvidia's capital expenditures in fiscal 2024?,answer,"{""outcome"": ""answer"", ""val"": 1069000000}","{""kind"": ""relative"", ""rel"": 0.005}","Nvidia's FY2024 capital spending was **$1.069 billion**. That covers the fiscal year from 2023-01-30 to 2024-01-28.
+
+- **Tag used:** Nvidia doesn't report a dedicated ""capital expenditures"" tag. The closest match is `PaymentsToAcquireProductiveAssets`, which is cash paid for property, equipment and similar productive assets. That is a close proxy for capex, not an exact ""capital expenditures"" line.
+- **Source:** Form 10-K, accession 0001045810-26-000021, filed 2026-02-25.
+- **Restatement:** The figure has no restated values.","Nvidia's capital expenditures in fiscal 2024 were $1,069 million. This figure was derived from the ""PaymentsToAcquireProductiveAssets"" concept, as the direct ""capital_expenditures"" data was not available. The data comes from the filing with accession number 0001045810-26-000021, which covers the period ending January 28, 2024.",,,

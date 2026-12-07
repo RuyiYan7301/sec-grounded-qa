@@ -4,6 +4,8 @@ Arms:
   own      the v0.1 tool-calling agent (frozen code, verify mode) with a frontier model in place of qwen3:8b:
            same tools, same prompts, same evidence adapter as the v0.1 arm (run_v01.evidence_from_trace)
   closed   the model alone, no tools and no data: an answer from what it learned in training (memory probe)
+  native   the model with the same data tools plus a calculator and a prompt of its own, no v0.1 verify gate
+           (frontier_native.py): the fair setup for the frontier model
 
     SECQA_BACKEND=anthropic python -m secqa.evaluation.run_frontier --arm own --model claude-sonnet-5-5 --split dev --limit 10
     # writes results/<split>/frontier/run_<arm>_<model>_<UTC>.json, never over an earlier file
@@ -21,6 +23,7 @@ import time
 from collections import Counter
 
 from .. import agent, backends, config
+from . import frontier_native
 from .run_v01 import commit, evidence_from_trace, scorer_ontology
 from .v2 import score as scorer
 
@@ -61,7 +64,12 @@ def run(arm, model, split, limit=None, retry_from=None):
             rows.append({k: v for k, v in kept[it["id"]].items() if k != "score"})
             continue
         try:
-            out = agent.ask(it["question"], model=model, arm="verify") if arm == "own" else ask_closed(it["question"], model)
+            if arm == "own":
+                out = agent.ask(it["question"], model=model, arm="verify")
+            elif arm == "native":
+                out = frontier_native.ask(it["question"], model)
+            else:
+                out = ask_closed(it["question"], model)
             err = None
         except Exception as e:                         # a provider error is recorded, not retried silently
             out, err = {"answer": "", "trace": []}, f"{type(e).__name__}: {e}"
@@ -103,7 +111,7 @@ def run(arm, model, split, limit=None, retry_from=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--arm", choices=["own", "closed"])
+    ap.add_argument("--arm", choices=["own", "closed", "native"])
     ap.add_argument("--model")
     ap.add_argument("--retry-errors", metavar="RUN", help="re-run only the errored items of an earlier run")
     ap.add_argument("--split", default="dev", choices=["dev", "test"])
