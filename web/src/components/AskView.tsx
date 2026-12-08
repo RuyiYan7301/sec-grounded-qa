@@ -65,21 +65,36 @@ export function AskView({ meta }: { meta: Meta | null }) {
     return () => clearInterval(t);
   }, [busy]);
 
+  const runId = useRef(0);   // bumped on reset, so an answer that arrives afterwards is dropped
+
   useEffect(() => {   // a shared link: #/?q=...
     const shared = hashParams().get("q");
     if (shared) run(shared);
   }, []);   // eslint-disable-line react-hooks/exhaustive-deps
 
+  useEffect(() => {   // the logo or the Ask tab (#/ with no question) returns to the start page
+    const onHash = () => {
+      if (location.hash.split("?")[0] !== "#/" && location.hash !== "") return;
+      if (hashParams().get("q")) return;
+      runId.current++;
+      setQ(""); setRes(null); setErr(null); setSel(null); setBusy(false);
+    };
+    addEventListener("hashchange", onHash);
+    return () => removeEventListener("hashchange", onHash);
+  }, []);
+
   async function run(question = q) {
     if (!question.trim() || busy) return;
     setHashParams("/", { q: question });
     setQ(question); setBusy(true); setErr(null); setSel(null); started.current = Date.now(); setElapsed(0);
+    const id = ++runId.current;
     try {
-      setRes(await api.ask({ question, company: company || undefined, fiscal_year: year || undefined, engine, mode, model: model || undefined }));
+      const answer = await api.ask({ question, company: company || undefined, fiscal_year: year || undefined, engine, mode, model: model || undefined });
+      if (id === runId.current) setRes(answer);
     } catch (e) {
-      setErr((e as Error).message);
+      if (id === runId.current) setErr((e as Error).message);
     } finally {
-      setBusy(false);
+      if (id === runId.current) setBusy(false);
     }
   }
 

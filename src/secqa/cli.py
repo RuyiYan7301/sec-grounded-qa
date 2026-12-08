@@ -223,7 +223,10 @@ def cmd_app(args):
         print('The web demo needs Gradio: pip install -e ".[demo]"', file=sys.stderr)
         return 3
     from . import app
-    app.launch(port=args.port, share=False)
+    if args.share:
+        print("Public link: anyone who has it can use this machine's model until you stop the app (Ctrl+C).",
+              file=sys.stderr)
+    app.launch(port=args.port, share=args.share)
     return 0
 
 
@@ -286,6 +289,8 @@ def main(argv=None):
 
     s = sub.add_parser("app", help="start the Gradio demo")
     s.add_argument("--port", type=int, default=7860)
+    s.add_argument("--share", action="store_true",
+                   help="also open a temporary public gradio.live link (for remote testers; stop the app to close it)")
     s.set_defaults(fn=cmd_app)
 
     s = sub.add_parser("eval", help="run an evaluation set through one model and mode")
