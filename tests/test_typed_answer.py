@@ -38,6 +38,25 @@ def test_router_sends_questions_without_a_covered_company_to_the_agent_without_a
     assert r["route"] == "agent" and post.seen == []
 
 
+@pytest.mark.parametrize("question", ["Is Intel a safe investment right now?",
+                                      "Should I buy Cisco stock this year?",
+                                      "Is AMD stock worth buying?",
+                                      "Will Nvidia's revenue keep growing next year?",
+                                      "What is your forecast for Apple's margins?"])
+def test_router_sends_advice_and_forecasts_to_the_typed_engine_without_a_model_call(question):
+    post = scripted('{"route": "narrative", "reason": "the model would have said narrative"}')
+    r = router.route(question, post=post)
+    assert r["route"] == "typed" and post.seen == []
+
+
+@pytest.mark.parametrize("question", ["What does Nvidia say about export controls?",
+                                      "What risks does Intel describe for its foundry business?",
+                                      "How did Microsoft explain its cloud revenue growth?",
+                                      "What was Apple's revenue in fiscal 2024?"])
+def test_router_advice_pattern_leaves_ordinary_questions_alone(question):
+    assert not router.ADVICE_OR_FORECAST.search(question)
+
+
 @pytest.mark.parametrize("reply,expected", [('{"route": "narrative", "reason": "risk factors"}', "agent"),
                                             ('{"route": "numeric", "reason": "a figure"}', "typed"),
                                             ("not json", "typed")])

@@ -506,10 +506,10 @@
   },
   {
    "question": "Is Intel a safe investment right now?",
-   "answer": "The question about whether Intel is a safe investment involves analysis of its financial health, market position, and future prospects, which are not directly measurable through SEC filings without additional context. For a detailed assessment, please refer to Intel's recent 10-K filings, particularly Item 1A (Risk Factors) and Item 7 (Management's Discussion and Analysis). Would you like me to summarize these sections?",
-   "status": "verified",
+   "answer": "The question is seeking investment advice, which is not supported. Therefore, it is not possible to provide a definitive answer on whether Intel is a safe investment right now.",
+   "status": "declined",
    "model": "qwen3:8b",
-   "mode": "verify",
+   "mode": "typed",
    "facts": [],
    "sources": [],
    "tool_calls": [
@@ -517,7 +517,27 @@
      "tool": "route",
      "args": {},
      "ok": true,
-     "summary": "narrative: The question seeks an analysis of Intel's investment safety based on narrative information from the filing."
+     "summary": "advice or forecast request; the typed engine declines it with a reason"
+    },
+    {
+     "tool": "plan",
+     "args": {
+      "question": "Is Intel a safe investment right now?"
+     },
+     "ok": true,
+     "summary": "{\"refuse\": \"unsupported\", \"reason\": \"The question is seeking investment advice, which is not supported.\"}"
+    },
+    {
+     "tool": "execute",
+     "args": {},
+     "ok": false,
+     "summary": "outcome unsupported; 0 evidence items; warnings: none"
+    },
+    {
+     "tool": "render",
+     "args": {},
+     "ok": true,
+     "summary": "176 characters"
     }
    ],
    "checks": [],
@@ -525,16 +545,17 @@
    "grounded": true,
    "ungrounded_numbers": [],
    "draft": null,
-   "latency_s": 11.8,
-   "llm_calls": 1,
-   "tokens": 1234,
-   "status_label": "VERIFIED",
-   "status_text": "Every number traces to an XBRL fact and every check passed. Nothing to flag.",
+   "latency_s": 5.1,
+   "llm_calls": 2,
+   "tokens": 2333,
+   "status_label": "DECLINED",
+   "status_text": "No figure is given, and the answer says why: the request is advice or a forecast, the company or year is outside the data, the filings do not report the metric, or the system does not support it.",
    "segments": [
     {
-     "text": "The question about whether Intel is a safe investment involves analysis of its financial health, market position, and future prospects, which are not directly measurable through SEC filings without additional context. For a detailed assessment, please refer to Intel's recent 10-K filings, particularly Item 1A (Risk Factors) and Item 7 (Management's Discussion and Analysis). Would you like me to summarize these sections?"
+     "text": "The question is seeking investment advice, which is not supported. Therefore, it is not possible to provide a definitive answer on whether Intel is a safe investment right now."
     }
-   ]
+   ],
+   "run_date": "2026-12-08"
   },
   {
    "question": "What was Microsoft's operating margin in fiscal 2025?",

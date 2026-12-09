@@ -7,9 +7,26 @@ Rules, in order:
    advice, a forecast or an estimate count as numeric: the typed engine refuses them with a stated reason.
    A question that needs both figures and filing text is narrative (the agent has both kinds of tools).
 3. A reply that cannot be read falls back to numeric.
+
+Before rule 2, a fixed pattern catches plain requests for investment advice or a forecast and sends them to the
+typed engine without a model call: qwen3:8b had sent "Is Intel a safe investment right now?" to the agent,
+which answered evasively instead of declining.
 """
+import re
+
 from .. import guards
 from . import llm
+
+ADVICE_OR_FORECAST = re.compile(
+    r"\bshould (?:i|we|you)\b.*\b(?:buy|sell|hold|invest|short)\b"
+    r"|\b(?:good|safe|bad|smart|risky|great|solid|wise) (?:investment|buy|stock|bet|time to (?:buy|sell|invest))\b"
+    r"|\bworth (?:buying|investing|owning|holding)\b"
+    r"|\b(?:buy|sell|hold) (?:or|vs\.?) (?:buy|sell|hold)\b"
+    r"|\b(?:price target|undervalued|overvalued|fair value of (?:the )?(?:stock|shares))\b"
+    r"|\b(?:forecast|predict|projection)s?\b"
+    r"|\bwill\b.*\b(?:keep|continue|grow|rise|fall|increase|decrease|decline|go up|go down)\b.*"
+    r"\b(?:next|this coming|coming|in 20\d\d)\b",
+    re.I)
 
 SYSTEM = """You route one question about companies' annual 10-K filings to the part of a system that can answer it.
 
@@ -28,6 +45,8 @@ def route(question, log=None, model=None, post=None):
     """{"route": "typed" | "agent", "why": str}"""
     if not guards.companies_in(question):
         return {"route": "agent", "why": "no covered company named; the agent asks which one is meant"}
+    if ADVICE_OR_FORECAST.search(question):
+        return {"route": "typed", "why": "advice or forecast request; the typed engine declines it with a reason"}
     log = log or llm.CallLog()
     kw = {"post": post} if post else {}
     text = llm.chat([{"role": "system", "content": SYSTEM}, {"role": "user", "content": question}],
