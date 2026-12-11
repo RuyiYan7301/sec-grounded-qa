@@ -32,7 +32,7 @@ const ALIASES: Record<string, string[]> = {
   rd_intensity: ["r&d intensity", "r&d as a share", "r&d as a percentage"],
 };
 
-function detect(q: string, meta: Meta) {
+export function detect(q: string, meta: Meta) {
   const s = ` ${q.toLowerCase().replace(/’/g, "'")} `;
   const companies = meta.companies.filter((c) =>
     s.includes(c.name.toLowerCase()) || new RegExp(`\\b${c.ticker.toLowerCase()}\\b`).test(s));

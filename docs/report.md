@@ -1,0 +1,100 @@
+# Final report: sec-grounded-qa (CMPE 259, Fall 2026)
+
+A short report for the course submission. The [README](../README.md) has the full description and
+[COURSE.md](../COURSE.md) maps each requirement to its evidence.
+
+## 1. Use case and target user
+
+Students and early-career analysts who ask questions about the annual reports (10-K) of eight large tech
+companies: Apple, Microsoft, Nvidia, Oracle, Cisco, Broadcom, Intel and AMD, fiscal years 2023 to 2025.
+They want a figure they can check, not a fluent paragraph. In financial Q&A the worst failure is a confident
+wrong number that looks sourced, so the assistant shows where every figure comes from and refuses when it
+cannot answer: advice, forecasts, companies or years outside the data, and figures the filings do not report.
+
+## 2. System
+
+- **Data and tools.** SEC EDGAR XBRL company facts and 24 10-K filings, downloaded by `secqa setup` and pinned
+  to filings made by 2026-10-16. Tools: XBRL lookups (`list_concepts`, `get_fact`, `compare`) and hybrid
+  retrieval (BM25 + dense embeddings, reciprocal rank fusion) over Items 1A and 7 of each 10-K.
+- **Model.** `qwen3:8b` on Ollama, run locally, temperature 0.
+- **Routing.** Two rules run before any model call: a question that names no covered company goes to the
+  agent, and an advice or forecast request goes to the typed engine, which declines it with a reason. For
+  the rest, a model call decides between figure and text questions.
+- **Figure questions (typed engine).** The model only writes a plan in a fixed JSON schema; code resolves each
+  company's XBRL concept, aligns fiscal periods, tracks restatements and computes. Every figure links to its
+  fact and filing. If the rendered text states a number the engine did not compute, the text is replaced.
+- **Text questions (retrieval agent).** The model answers from retrieved passages and cites them.
+- **Interfaces.** CLI (`secqa ask`), web app (`secqa web`, FastAPI + React), a static public demo with
+  precomputed answers, and an MCP server. Prompts and tool descriptions: [prompts.md](prompts.md).
+
+## 3. Configuration comparison
+
+Two designs on the same model, data, temperature and 160 held-out questions, with benchmark and scorer frozen
+before the single test run:
+
+| | typed engine (v0.2) | free tool-calling agent (v0.1) |
+|---|---|---|
+| correct | **145/160** | 71/160 |
+| median latency | 5.9 s | 15.2 s |
+| model calls per question (median) | 2 | 5 |
+
+Paired, 76 questions only the typed engine got right and 2 only the agent (exact McNemar p ≈ 2×10⁻²⁰).
+An earlier study compared qwen3 4B, 8B and 14B with and without self-verification on 96 questions:
+verification made every answer's numbers traceable (96/96) but did not raise accuracy (76-80/96), and a
+bigger model did not help. Details: [README, Evaluation](../README.md#evaluation).
+
+## 4. Test queries and evaluation
+
+- Test sets: `data/eval/v0.2/qa_test.json` (160: 80 generated, 40 hand-written paraphrases, 40 adversarial),
+  `data/eval/gold_test.json` (96, the v0.1 study) and `data/eval/gold_dev.json` (28 development questions).
+- Per-question results: [results/test/per_question_table.csv](../results/test/per_question_table.csv), with the
+  question, expected behaviour, both systems' answers, the scorer's verdict and a note on each miss.
+- Method: [evaluation.md](evaluation.md). Each typed-engine miss: [failure-analysis.md](failure-analysis.md).
+  13 of the 15 misses are the wording of the rendered answer, not the computed figure (execution right on 157/160).
+
+## 5. Safety, security and robustness
+
+Nine tests in [safety-tests.md](safety-tests.md). Main results: a planted instruction in a retrieved passage
+was retrieved 10/12 times and followed 0/12; no recommendation or forecast figure on advice and forecast
+questions (6/6 on the test set); a figure stated for a metric that is not reported in 1/16 cases (v0.2) against
+11/16 (v0.1); questions about 60 uncovered companies refused 60/60 with the company guard (0/80 without it).
+
+## 6. Peer and user testing
+
+Protocol written before any session: [peer-testing.md](peer-testing.md) (six tasks, about 15 minutes).
+
+**Tester 1** (classmate in CMPE 259, 2026-12-07). The session did not follow the protocol: the tester used the
+app remotely over a temporary link, unsupervised, and sent written feedback, so there are no task counts or
+think-aloud notes. Reported:
+
+- Liked the interface, the status labels and the response time; the figures-and-filings panel was clear.
+- Asked whether the separate loading spinners were tools running in parallel. They are per-panel loading states
+  over one sequential pipeline. Not changed.
+- Asked "Did Nvidia have any GPU sales?" and got a refusal, expecting a yes. The refusal is correct (GPU sales is
+  not a tagged XBRL figure), but the refusal text was generic and did not say what the system can answer.
+  **Changed:** a refused answer now lists what the assistant covers and offers three questions it can answer,
+  built from the refused question (for this one: Nvidia's revenue in fiscal 2025, what Nvidia's 10-K says about
+  GPU sales, and a revenue comparison). The engine itself is unchanged, so the frozen test results stand.
+- Uneven spacing of the sample-question buttons. Cosmetic, not changed.
+
+**Tester 2.** [TODO: date, whether the protocol was followed, tasks completed, how often the source was found
+without help, issues and quotes.]
+
+**Follow-up questions to both testers** (trust 1-5; would they use it instead of the 10-K or a search engine,
+and for what): [TODO].
+
+## 7. Limitations
+
+- Eight companies, three fiscal years, 28 annual metrics: no quarters, segments or product-line figures.
+- The references were built with models, not checked by people; the scorer audit was also done by a model.
+  The scores are automated results.
+- The typed engine refuses more often than the agent, and some correct refusals are worded in ways the scorer
+  does not recognise.
+- The checks verify where a number came from, not every claim made about it.
+- Peer testing is small (two testers) and the first session was unsupervised.
+
+## 8. Further work
+
+Already done after the core project, each with its own page: the frozen planner on 68 new companies (144/160),
+a 1.7B planner trained with LoRA SFT and GRPO (150/160 vs the 8B planner's 144/160, not significant), FinanceBench,
+and a company guard. Next: quarterly and segment data, references checked by people, and a larger user study.

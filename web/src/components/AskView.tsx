@@ -4,6 +4,7 @@ import {
   FileText, History, Layers, ListChecks, Quote, ShieldAlert, ShieldCheck, ShieldX, SlidersHorizontal, TriangleAlert, XCircle,
 } from "lucide-react";
 import * as api from "../api";
+import { DeclineHelp } from "./DeclineHelp";
 import { DemoMiss } from "./DemoMiss";
 import type { Answer, Fact, Meta, Status } from "../types";
 import { Badge, Card, ErrorNote, Group, IconTile, Monogram, Row, Segmented, Select, Spinner, cx, hashParams, setHashParams } from "./ui";
@@ -195,7 +196,10 @@ export function AskView({ meta }: { meta: Meta | null }) {
           {composer}
           {err && (meta?.demo ? <DemoMiss question={q} meta={meta} onAsk={run} /> : <ErrorNote>{err}</ErrorNote>)}
           {busy && <Working elapsed={elapsed} />}
-          {res && !busy && <AnswerBlock a={res} sel={sel} onSel={setSel} />}
+          {res && !busy && (
+            <AnswerBlock a={res} sel={sel} onSel={setSel}
+              extra={res.status === "declined" && meta ? <DeclineHelp question={res.question} meta={meta} onAsk={run} /> : null} />
+          )}
         </div>
         <aside className="min-w-0">
           <div className="lg:sticky lg:top-[72px]">{res && !busy && <Evidence a={res} sel={sel} onSel={setSel} />}</div>
@@ -221,7 +225,7 @@ function Working({ elapsed }: { elapsed: number }) {
   );
 }
 
-function AnswerBlock({ a, sel, onSel }: { a: Answer; sel: number | null; onSel: (i: number | null) => void }) {
+function AnswerBlock({ a, sel, onSel, extra }: { a: Answer; sel: number | null; onSel: (i: number | null) => void; extra?: ReactNode }) {
   const s = STATUS[a.status];
   const Icon = s.icon;
   return (
@@ -250,6 +254,7 @@ function AnswerBlock({ a, sel, onSel }: { a: Answer; sel: number | null; onSel: 
           <span className="num">{a.tokens.toLocaleString()} tokens</span>
         </div>
       </Card>
+      {extra}
       {a.warnings.length > 0 && (
         <Group title="Notes on the data">
           {a.warnings.map((w, i) => (
