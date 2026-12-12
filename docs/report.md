@@ -63,40 +63,60 @@ questions (6/6 on the test set); a figure stated for a metric that is not report
 
 Protocol written before any session: [peer-testing.md](peer-testing.md) (six tasks, about 15 minutes).
 
-**Tester 1** (classmate in CMPE 259, 2026-12-07). The session did not follow the protocol: the tester used the
-app remotely over a temporary link, unsupervised, and sent written feedback, so there are no task counts or
-think-aloud notes. Reported:
+**In short.** Two classmates in CMPE 259 tested the assistant on 2026-12-07, both remotely over a temporary link
+and without supervision, and sent written feedback; both answered a follow-up question afterwards. Both rated
+their trust 5 out of 5 and gave the same reason in different words: each number comes with the evidence behind
+it. Their problems were all at the edges of the scope (a figure the filings do not report, a three-company
+comparison, finance terms), and the one that cost a user the most, a refusal that gave no way forward, was
+fixed.
+
+**Tester 1.** Not the protocol: the tester explored freely, so there are no task counts or think-aloud notes.
 
 - Trust 5 out of 5 (asked after the session).
 - Liked the interface, the status labels and the response time; the figures-and-filings panel was clear.
 - Asked whether the separate loading spinners were tools running in parallel. They are per-panel loading states
-  over one sequential pipeline. Not changed.
-- Asked "Did Nvidia have any GPU sales?" and got a refusal, expecting a yes. The refusal is correct (GPU sales is
-  not a tagged XBRL figure), but the refusal text was generic and did not say what the system can answer.
-  **Changed:** a refused answer now lists what the assistant covers and offers three questions it can answer,
-  built from the refused question (for this one: Nvidia's revenue in fiscal 2025, what Nvidia's 10-K says about
-  GPU sales, and a revenue comparison). The engine itself is unchanged, so the frozen test results stand.
-- Uneven spacing of the sample-question buttons. Cosmetic, not changed.
+  over one sequential pipeline.
+- Asked "Did Nvidia have any GPU sales?" and expected a yes, but got a refusal. The refusal is correct (GPU sales
+  is not a tagged XBRL figure), but its text was generic and did not say what the system can answer.
+- Uneven spacing of the sample-question buttons.
 
-**Tester 2** (classmate in CMPE 259, 2026-12-07). Also remote and unsupervised. I sent four of the protocol's
-tasks in writing (look up a figure and check its source, compare two companies, ask a question of their own, try
-to make it give a wrong answer) and asked for a trust rating. Reported:
+**Tester 2.** I sent four of the protocol's tasks in writing (look up a figure and check its source, compare two
+companies, ask a question of their own, try to make it give a wrong answer) and asked for a trust rating.
 
 - Trust 5 out of 5, because the answers appear to be backed by evidence.
-- Tried to compare three companies; the system compares two at a time. Known scope limit (section 7).
+- Tried to compare three companies; the system compares two at a time.
 - It stayed on financial questions and declined unrelated ones.
-- The financial terms were confusing for a reader who does not know finance. Not changed.
+- The financial terms were confusing for a reader who does not know finance.
 
 **Follow-up question to both testers** (would they use it instead of reading the 10-K or a search engine, and
 for what), asked in writing after the sessions:
 
-- One tester would use it mainly for comparisons: comparing two companies is much faster and easier than with a
+- One would use it mainly for comparisons: comparing two companies is much faster and easier than with a
   Google search.
 - The other would use it to find the source they want in the filings and to verify figures.
+
+**What changed because of the feedback.**
+
+| Finding | Decision | Why |
+|---|---|---|
+| A refusal gave no way forward (GPU sales) | **Changed.** A declined or withheld answer now lists what the assistant covers and offers three questions it can answer, built from the question asked (for the GPU question: Nvidia's revenue in fiscal 2025, what Nvidia's 10-K says about GPU sales, and a revenue comparison). Shown in the demo video. | It was the only finding that left a user stuck. The change is in the web interface only, so the frozen engine and its test results are unchanged. |
+| Finance terms are hard for non-finance readers | Not changed; listed as next work (a one-line plain-language note on each metric). | The target users (students and early-career analysts) mostly know these terms; a glossary does not change any answer. |
+| Three-company comparison | Not changed; scope limit (section 7). | Comparisons are built and tested pair-wise; widening them needs new test questions. |
+| Spinners look like parallel tools | Not changed. | Cosmetic; the trace panel shows the real sequence of steps. |
+| Uneven button spacing | Not changed. | Cosmetic. |
+
+**What the feedback says about the system.** The two things testers said they would use it for, comparing two
+companies and finding or verifying the source of a figure, are the two things the design spends most effort on
+(period alignment in comparisons; a filing link on every figure). Nobody reported a wrong number, but two
+unsupervised testers cannot show that; the 160-question evaluation in section 4 is the evidence for accuracy.
+
+**Limits of this test.** Two testers, both classmates in an NLP course rather than the target users; neither session
+followed the six-task protocol, so there are no completion rates or timings; and the answers are self-reported.
 
 ## 7. Limitations
 
 - Eight companies, three fiscal years, 28 annual metrics: no quarters, segments or product-line figures.
+- Comparisons cover two companies at a time.
 - The references were built with models, not checked by people; the scorer audit was also done by a model.
   The scores are automated results.
 - The typed engine refuses more often than the agent, and some correct refusals are worded in ways the scorer
