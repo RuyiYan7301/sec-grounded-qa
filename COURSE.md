@@ -27,7 +27,7 @@ the company guard) is listed under "Further work" and is not needed to evaluate 
 | 8 | Peer/user testing (2+ classmates) | Protocol and form: [docs/peer-testing.md](docs/peer-testing.md), [docs/peer-testing-form.csv](docs/peer-testing-form.csv). Summary and changes made: [docs/report.md, section 6](docs/report.md#6-peer-and-user-testing). Two testers, plus follow-up answers from both | done |
 | 9 | In-class presentation | Given in class; slides submitted on Canvas 2026-12-04 (`RuyiYan_Project_Presentation.pptx`, also in the submission ZIP) | done |
 | 10 | Project artifacts | Code: `src/secqa/`; tests: `tests/`; data: downloaded by `secqa setup` from SEC EDGAR (public), test questions in `data/eval/`; prompts and tool descriptions: [docs/prompts.md](docs/prompts.md); evaluation results: `results/` and item 6; safety results: item 7; setup: [Quick start](README.md#quick-start); executed notebook: [notebooks/demo.ipynb](notebooks/demo.ipynb) and [PDF](notebooks/demo.pdf) (9 representative questions run on qwen3:8b, plus the evaluation summary); report: [docs/report.md](docs/report.md) | done |
-| 11 | Demo recording | [TODO link] | **to do** |
+| 11 | Demo recording | [Demo video, 10 min, SJSU Google Drive](https://drive.google.com/file/d/1edRBT7pviearzAY5vZVPEOsB2TAu_BoJ/view?usp=sharing): use case, system walkthrough, representative queries, design choices, a failure case and limitations | done |
 
 ## Advanced areas
 

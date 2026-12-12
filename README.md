@@ -6,6 +6,8 @@
 
 **Live demo: [sec-filings-qa-sec-filings-qa.static.hf.space](https://sec-filings-qa-sec-filings-qa.static.hf.space)** (static build: precomputed answers on the Ask page, the Companies and 10-K changes pages complete)
 
+**Demo video (10 min, SJSU Google Drive, needs an SJSU account): [watch](https://drive.google.com/file/d/1edRBT7pviearzAY5vZVPEOsB2TAu_BoJ/view?usp=sharing)**
+
 A question-answering system over SEC 10-K filings that you can audit. Questions about figures
 go to a typed engine: a local model turns the question into a schema-validated plan, and code
 resolves each company's XBRL concept, aligns fiscal periods, tracks restatements and computes
