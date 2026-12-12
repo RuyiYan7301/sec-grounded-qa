@@ -198,7 +198,7 @@ export function AskView({ meta }: { meta: Meta | null }) {
           {busy && <Working elapsed={elapsed} />}
           {res && !busy && (
             <AnswerBlock a={res} sel={sel} onSel={setSel}
-              extra={res.status === "declined" && meta ? <DeclineHelp question={res.question} meta={meta} onAsk={run} /> : null} />
+              extra={(res.status === "declined" || res.status === "withheld") && meta ? <DeclineHelp question={res.question} meta={meta} onAsk={run} /> : null} />
           )}
         </div>
         <aside className="min-w-0">

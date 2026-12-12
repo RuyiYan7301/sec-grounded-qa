@@ -24,7 +24,7 @@ the company guard) is listed under "Further work" and is not needed to evaluate 
 | 5 | Test query set (20+) | `data/eval/v0.2/qa_test.json` (160: 80 generated, 40 handwritten paraphrases, 40 adversarial); `data/eval/gold_test.json` (96, v0.1 study); `data/eval/gold_dev.json` (28 development questions: common, tool use, ambiguous, edge cases, out of scope, injection) | done |
 | 6 | Evaluation evidence (query, expected, response, success, notes) | [results/test/per_question_table.csv](results/test/per_question_table.csv): all 160 questions with both systems' answers, the frozen scorer's verdict and a note on each miss; [docs/evaluation.md](docs/evaluation.md) (method); [docs/failure-analysis.md](docs/failure-analysis.md) (each typed-engine miss) | done |
 | 7 | 5+ safety, security or robustness tests | [docs/safety-tests.md](docs/safety-tests.md): 9 tests (indirect prompt injection, pressure to invent numbers, advice and forecasts, missing information, uncovered companies, out-of-range years, conflicting figures, ambiguous questions, out-of-scope questions written by people) | done |
-| 8 | Peer/user testing (2+ classmates) | Protocol and form: [docs/peer-testing.md](docs/peer-testing.md), [docs/peer-testing-form.csv](docs/peer-testing-form.csv). Summary and changes made: [docs/report.md, section 6](docs/report.md#6-peer-and-user-testing). Tester 1 done; Tester 2 [TODO] | partly |
+| 8 | Peer/user testing (2+ classmates) | Protocol and form: [docs/peer-testing.md](docs/peer-testing.md), [docs/peer-testing-form.csv](docs/peer-testing-form.csv). Summary and changes made: [docs/report.md, section 6](docs/report.md#6-peer-and-user-testing). Two testers, plus follow-up answers from both | done |
 | 9 | In-class presentation | Given in class; slides submitted on Canvas 2026-12-04 (`RuyiYan_Project_Presentation.pptx`, also in the submission ZIP) | done |
 | 10 | Project artifacts | Code: `src/secqa/`; tests: `tests/`; data: downloaded by `secqa setup` from SEC EDGAR (public), test questions in `data/eval/`; prompts and tool descriptions: [docs/prompts.md](docs/prompts.md); evaluation results: `results/` and item 6; safety results: item 7; setup: [Quick start](README.md#quick-start); executed notebook: [notebooks/demo.ipynb](notebooks/demo.ipynb) and [PDF](notebooks/demo.pdf) (9 representative questions run on qwen3:8b, plus the evaluation summary); report: [docs/report.md](docs/report.md) | done |
 | 11 | Demo recording | [TODO link] | **to do** |
@@ -53,4 +53,4 @@ Not needed to evaluate the course project; each has its own page.
 
 ## Use of AI tools
 
-[TODO: docs/ai-use.md, being checked by the author before submission.]
+[docs/ai-use.md](docs/ai-use.md): tools used, for what and why, prompts and inputs, the author's own work, and how AI output was checked.

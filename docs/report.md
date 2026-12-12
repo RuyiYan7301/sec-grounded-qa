@@ -67,6 +67,7 @@ Protocol written before any session: [peer-testing.md](peer-testing.md) (six tas
 app remotely over a temporary link, unsupervised, and sent written feedback, so there are no task counts or
 think-aloud notes. Reported:
 
+- Trust 5 out of 5 (asked after the session).
 - Liked the interface, the status labels and the response time; the figures-and-filings panel was clear.
 - Asked whether the separate loading spinners were tools running in parallel. They are per-panel loading states
   over one sequential pipeline. Not changed.
@@ -77,11 +78,21 @@ think-aloud notes. Reported:
   GPU sales, and a revenue comparison). The engine itself is unchanged, so the frozen test results stand.
 - Uneven spacing of the sample-question buttons. Cosmetic, not changed.
 
-**Tester 2.** [TODO: date, whether the protocol was followed, tasks completed, how often the source was found
-without help, issues and quotes.]
+**Tester 2** (classmate in CMPE 259, 2026-12-07). Also remote and unsupervised. I sent four of the protocol's
+tasks in writing (look up a figure and check its source, compare two companies, ask a question of their own, try
+to make it give a wrong answer) and asked for a trust rating. Reported:
 
-**Follow-up questions to both testers** (trust 1-5; would they use it instead of the 10-K or a search engine,
-and for what): [TODO].
+- Trust 5 out of 5, because the answers appear to be backed by evidence.
+- Tried to compare three companies; the system compares two at a time. Known scope limit (section 7).
+- It stayed on financial questions and declined unrelated ones.
+- The financial terms were confusing for a reader who does not know finance. Not changed.
+
+**Follow-up question to both testers** (would they use it instead of reading the 10-K or a search engine, and
+for what), asked in writing after the sessions:
+
+- One tester would use it mainly for comparisons: comparing two companies is much faster and easier than with a
+  Google search.
+- The other would use it to find the source they want in the filings and to verify figures.
 
 ## 7. Limitations
 
